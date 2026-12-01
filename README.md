@@ -13,9 +13,8 @@
 ---
 
 ## 1. Cadena Estructural del Núcleo / Core Structural Chain
+Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis / Ontesia ──▶ Ontesis G (Clausura) ──▶ Sistema Cian & MI* ──▶ Medición ECA & TGEO
 
-```text
-Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis / Ontesia ──▶ Ontesis G (Clausura) ──▶ Sistema Cian & MI*
 ```
 
 ---
@@ -54,6 +53,13 @@ Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis 
 | **El Problema P vs NP como Condición de Diseño** (2025) | ES | [`10.5281/zenodo.18076505`](https://doi.org) | Plantea la tratabilidad como restricción arquitectónica mediante acotación estructural ($\mathbf{MI}^*$). |
 | **MI\*-SAT v0.3: Standalone Educational SAT Solver with Incremental Structures** (2 nov 2026) | EN | [`10.5281/zenodo.23881112`](https://doi.org) | Código fuente en Python (`mi_star_sat_v0_3.py`) con análisis incremental de fórmulas CNF mediante grafos de dependencia y componentes de Tarjan. |
 ---
+### E. Medición Operativa, Operador `ECA` y Verificación de Corte (`TGEO`)
+
+| Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
+| :--- | :---: | :--- | :--- |
+| **Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos** (27 nov 2026) | ES | [`10.5281/zenodo.24584195`](https://doi.org) | Protocolo de medición dimensional ($[A] = [E]$) mediante observabilidad: régimen caja negra ($C_{\text{eff}} = A/E$) y caja blanca ($A_{\text{viable}} = C \cdot E$) en arquitecturas multinivel. |
+| **Marco metodológico aplicado: Operador $O_t(E_t, C_t, A_t)$, capas anidadas y estimaciones acotadas plausibles (v4)** (29 nov 2026) | ES | [`10.5281/zenodo.24635779`](https://doi.org) | Operador de estado $O_t(E_t, C_t, A_t)$ para recortes temporales y sistemas anidados ($O_0, O_{+1}, O_{+2}$), constancia del corte (*distinctum constans*) y banda de acotación condicionada. |
+| **Verificador de corte artificial (`contraste_acotacion_reajuste-v4.py`)** (1 dic 2026) | ES | [`10.5281/zenodo.24730090`](https://doi.org) | Experimento en Python que contrasta acotación rígida frente a reajuste de referencia con coste material, delimitando mecánica del cálculo frente a vida real. |
 
 ## 3. Estructura del Repositorio / Repository Structure
 
