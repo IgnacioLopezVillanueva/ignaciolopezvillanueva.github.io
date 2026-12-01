@@ -6,9 +6,9 @@
 [![Zenodo Community](https://shields.io)](https://zenodo.org)
 [![Zenodo Cyan System](https://shields.io)](https://zenodo.org)
 
-> **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV. Antes de leer los tratados formales, consulte la [**Nota Aclaratoria (`ACLARATORIA.md`)**](./ACLARATORIA.md) —donde se explicita el marco frente a Popper, Gödel y P ≠ NP— y el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
+> **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV. Antes de leer los tratados formales, consulte el [**Puente Conceptual y Guía de Lectura**](https://github.io#lectura) en el portal web y el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
 >
-> **🇬🇧 Quick Guide:** This repository serves as the **curated, bilingual canonical edition** of the IGLV Corpus. Before reading the formal treatises, please refer to the [**Methodological Note (`ACLARATORIA.md`)**](./ACLARATORIA.md)—which clarifies the framework regarding Popper, Gödel, and P ≠ NP—and the [**Canonical Glossary (`GLOSSARY.md`)**](./GLOSSARY.md).
+> **🇬🇧 Quick Guide:** This repository serves as the **curated, bilingual canonical edition** of the IGLV Corpus. Before reading the formal treatises, please refer to the [**Conceptual Bridge & Reading Guide**](https://github.io#lectura) on the web portal and the [**Canonical Glossary (`GLOSSARY.md`)**](./GLOSSARY.md).
 
 ---
 
@@ -38,7 +38,6 @@ Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis 
 | **ONTESIA: Teoría General de la Existencia Capaz y Simulador SCA** (12 jun 2026) | ES | [`10.5281/zenodo.20670809`](https://doi.org) | Derivación de la métrica como Hessiano de la Acción sobre un *poset* lógico y simulador reproducible de Sistemas Capaces (SCA). |
 | **Invariancia Estructural y Lectura Generativa del Límite de Gödel en Sistemas No‑Discretizables** (26 jun 2026) | GL | [`10.5281/zenodo.20916867`](https://doi.org) | Introduce el *umbral de apertura* y reformula la incompletitud como límite expresivo en sistemas generativos no discretizables. |
 | **Ontesis g** (28 jun 2026) | ES | [`10.5281/zenodo.21001680`](https://doi.org) | **Clausura ética y geométrica definitiva:** formaliza el *Principio G*, la *Métrica G* (Índice de Salud Constructiva) y el *Vector Humanista (H)*. |
-
 ### C. Arquitectura `Ignición` (Tres Estratos: Teoría Base + Iteración de Código + Motor Disipativo)
 
 | Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
@@ -47,7 +46,6 @@ Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis 
 | **Estrato 1 · El Operium y la Cascada de Extracción (Motor Ignición V5)** (17 nov 2026) | ES | [`10.5281/zenodo.24302409`](https://doi.org) | Implementación en Python de extracción estructural continua ($P_1 \to P_n$) desde campo infinito $C_1$ con reconfiguración `_metacierre`. |
 | **Estrato 2 · Ignición. Iteración de código v5, v6 y v7 (Unificado)** (1 nov 2026) | ES | [`10.5281/zenodo.23852880`](https://doi.org) | Cierre de la línea de iteración de código (`v1–v7`): verifica 6 invariantes, supera estrés $20\times$ (v6) y cierra los ejes $(\sigma, \tau)$ en malla $6 \times 6$ (residuo $2.69\%$, v7). |
 | **Estrato 3 · Motor Ignición v5: Especificación Formal** (3 nov 2026) | ES | [`10.5281/zenodo.23911868`](https://doi.org) | Culminación de la línea dinámica (`v3–v5`): sistema disipativo sin subsidio ($R_{\text{ingreso}}=0$) que convierte choques $ch[t]$ en recurso y demuestra cotas $S(T)$ y $T_m$ por Monte Carlo ($N=10.000$). |
-
 ### D. Sistema Cian, Lógica `LPAC` y Complejidad Computacional (`MI*`)
 
 | Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
@@ -55,13 +53,11 @@ Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis 
 | **Teoría Unificada de Coherencia Estructural — El Sistema Cian** (2 ene 2026) | ES | [`10.5281/zenodo.18128653`](https://doi.org) | Obra compilada (integra los Documentos 1–13): magnitudes $(G, R, B)$, 5 reglas de *Lógica Paraconsistente del Axioma Cian (LPAC)*, transiciones de fase y regulador $\mathbf{MI}^*$. |
 | **El Problema P vs NP como Condición de Diseño** (2025) | ES | [`10.5281/zenodo.18076505`](https://doi.org) | Plantea la tratabilidad como restricción arquitectónica mediante acotación estructural ($\mathbf{MI}^*$). |
 | **MI\*-SAT v0.3: Standalone Educational SAT Solver with Incremental Structures** (2 nov 2026) | EN | [`10.5281/zenodo.23881112`](https://doi.org) | Código fuente en Python (`mi_star_sat_v0_3.py`) con análisis incremental de fórmulas CNF mediante grafos de dependencia y componentes de Tarjan. |
-
 ---
 
 ## 3. Estructura del Repositorio / Repository Structure
 
-* [`index.html`](./index.html) — Portal web bilingüe (`ES / EN`) publicado en GitHub Pages.
-* [`ACLARATORIA.md`](./ACLARATORIA.md) — Puente epistemológico y técnico (Popper, Gödel, $P \neq NP$).
+* [`index.html`](./index.html) — Portal web bilingüe (`ES / EN`) publicado en GitHub Pages, incluyendo el *Puente Conceptual y Guía de Lectura* (Popper, Gödel, $P \neq NP$).
 * [`GLOSSARY.md`](./GLOSSARY.md) — Diccionario terminológico oficial español-inglés.
 * [`CITATION.cff`](./CITATION.cff) — Metadatos normalizados para citación académica.
 * [`docs/`](./docs) — Documentación complementaria y notas históricas de evolución.
@@ -73,9 +69,8 @@ Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis 
 
 * **Archivo Histórico Completo (Zenodo — Comunidad General):** [zenodo.org/communities/ignacio-lopez-villanueva](https://zenodo.org)
 * **Colección Monográfica Sistema Cian (Zenodo):** [zenodo.org/communities/corpus-ignaciano](https://zenodo.org)
-* **Archivo Exploratorio y Difusión Filosófica (PhilArchive / PhilPeople):** [philarchive.org/s/Ignacio López Villanueva](https://philarchive.org)
+* **Archivo Exploratorio y Difusión Filosófica (PhilArchive / PhilPeople):** [philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva](https://philarchive.org)
 
 ---
 
 **Autor / Author:** Ignacio López Villanueva · ORCID: [`0009-0008-4817-5228`](https://orcid.org) · A Coruña, España.
-
