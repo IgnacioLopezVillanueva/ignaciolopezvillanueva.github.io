@@ -27,6 +27,10 @@ keywords:
   - "Viability Theory"
   - "Negentropy"
   - "AI Safety"
+  - "TGEO"
+  - "Operador ECA"
+  - "Corte artificial"
+
 license: "CC-BY-4.0"
 version: "2026.12-canonical"
 date-released: "2026-12-01"
@@ -46,3 +50,13 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.18128653"
     description: "Teoría Unificada de Coherencia Estructural — El Sistema Cian"
+  - type: doi
+    value: "10.5281/zenodo.24730090"
+    description: "Verificador de corte artificial (contraste_acotacion_reajuste-v4)"
+  - type: doi
+    value: "10.5281/zenodo.24635779"
+    description: "Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t) (v4)"
+  - type: doi
+    value: "10.5281/zenodo.24584195"
+    description: "Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos"
+
