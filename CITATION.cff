@@ -13,8 +13,8 @@ url: "https://github.io"
 abstract: >-
   Edición canónica curada y bilingüe (ES/EN) del Corpus IGLV: arquitectura formal
   de viabilidad operativa, persistencia relacional (Cyber-synekia), clausura
-  ontésica (IGNATIUM–ONTESIS–ONTESIA–ONTESIS G), arquitectura Ignición en tres
-  estratos (teoría base y Operium, iteración de código v5–v7, motor disipativo v5)
+  ontésica (IGNATIUM-ONTESIS-ONTESIA-ONTESIS G), arquitectura Ignición en tres
+  estratos (teoría base y Operium, iteración de código v5-v7, motor disipativo v5)
   y coherencia estructural (Sistema Cian / LPAC / MI*).
 keywords:
   - "Corpus IGLV"
@@ -28,8 +28,8 @@ keywords:
   - "Negentropy"
   - "AI Safety"
 license: "CC-BY-4.0"
-version: "2026.11-canonical"
-date-released: "2026-11-22"
+version: "2026.12-canonical"
+date-released: "2026-12-01"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24302409"
