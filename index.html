@@ -230,7 +230,7 @@
           </li>
         </ul>
       </section>
-      <section id="cian">
+         <section id="cian">
         <h2 data-lang="es">4. Sistema Cian, Lógica LPAC y Complejidad (MI*)</h2>
         <h2 data-lang="en">4. Cyan System, LPAC Logic &amp; Complexity (MI*)</h2>
         <ul>
@@ -248,24 +248,24 @@
           </li>
         </ul>
       </section>
-      <section id="cian">
-        <h2 data-lang="es">4. Sistema Cian, Lógica LPAC y Complejidad (MI*)</h2>
-        <h2 data-lang="en">4. Cyan System, LPAC Logic &amp; Complexity (MI*)</h2>
-        <ul>
-          <li>
-            <a href="https://doi.org" target="_blank"><strong>Teoría Unificada de Coherencia Estructural — El Sistema Cian</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.18128653</span>
-          </li>
-          <li>
-            <a href="https://doi.org" target="_blank"><strong>El Problema P vs NP como Condición de Diseño</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.18076505</span>
-          </li>
-          <li>
-            <a href="https://doi.org" target="_blank"><strong>MI*-SAT v0.3: Educational SAT Solver with Incremental Structures</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.23881112</span>
-          </li>
-        </ul>
+
+      <section id="principio">
+        <h2 data-lang="es">5. Principio Operativo</h2>
+        <h2 data-lang="en">5. Operational Principle</h2>
+        <blockquote data-lang="es">
+          <p>En la ciencia de la viabilidad, la mentira solo tiene un adyacente: la reentrada.</p>
+          <p>La economía negentrópica es catalizador de su absorción.</p>
+          <p>Ignición corrige. Ontesis clausura.</p>
+          <p>El objetivo común fija la convergencia hacia el cian, incluso cuando el entorno está caliente y tiende a desacoplar.</p>
+        </blockquote>
+        <blockquote data-lang="en">
+          <p>In the science of viability, falsehood has only one adjacent state: reentry.</p>
+          <p>Negentropic economy acts as the catalyst for its absorption.</p>
+          <p>Ignition corrects. Ontesis closes.</p>
+          <p>The shared objective locks convergence toward cyan, even when the environment is hot and tends to decouple.</p>
+        </blockquote>
       </section>
+
       <section id="citacion">
         <h2 data-lang="es">6. Citación y Archivo Completo</h2>
         <h2 data-lang="en">6. Citation &amp; Full Archive</h2>
@@ -285,7 +285,7 @@
   author = {Ignacio López Villanueva},
   title = {Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural},
   year = {2026},
-  url = {https://github.io},
+  url = {https://ignaciolopezvillanueva.github.io/},
   note = {Edición canónica bilingüe: Persistencia, Cyber-synekia, Ontesis G, Ignición (3 estratos) y Sistema Cian}
 }</pre>
         <button class="copy-btn" onclick="copyBibtex(this)" data-lang="es">Copiar BibTeX</button>
@@ -314,13 +314,18 @@
         }, 2000);
       });
     }
-        document.querySelectorAll('li').forEach(li => {
+    document.querySelectorAll('li').forEach(li => {
       const a = li.querySelector('a');
       const tag = li.querySelector('.doi-tag');
       if (a && tag) a.href = 'https://doi.org/' + tag.textContent.replace('DOI:', '').trim();
     });
-
+    document.querySelectorAll('#citacion a').forEach(a => {
+      if (a.textContent.includes('General')) a.href = ['https://zenodo.org', 'communities', 'ignacio-lopez-villanueva'].join('/');
+      if (a.textContent.includes('Cian') || a.textContent.includes('Cyan')) a.href = ['https://zenodo.org', 'communities', 'corpus-ignaciano'].join('/');
+      if (a.textContent.includes('PhilArchive')) a.href = ['https://philarchive.org', 's', 'Ignacio%20L%C3%B3pez%20Villanueva'].join('/');
+    });
+    const orcidLink = document.querySelector('footer a');
+    if (orcidLink) orcidLink.href = ['https://orcid.org', '0009-0008-4817-5228'].join('/');
   </script>
 </body>
 </html>
-
