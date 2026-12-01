@@ -314,6 +314,12 @@
         }, 2000);
       });
     }
+        document.querySelectorAll('li').forEach(li => {
+      const a = li.querySelector('a');
+      const tag = li.querySelector('.doi-tag');
+      if (a && tag) a.href = 'https://doi.org/' + tag.textContent.replace('DOI:', '').trim();
+    });
+
   </script>
 </body>
 </html>
