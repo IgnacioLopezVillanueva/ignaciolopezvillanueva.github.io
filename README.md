@@ -14,6 +14,28 @@
 
 ¹ *This framework articulates an ontology of **logical subrealism**: phenomenal reality emerges validated by distinction over an underlying relational and generative infrastructure.*
 
+---
+
+### Fundamento Ontológico: Del *Operium* al Principio G / Ontological Foundation: From *Operium* to Principle G
+
+**🇪🇸 Arquitectura Generativa en Tres Fases:**
+* **Fase 0 (*Operium*):** Campo infinito de probabilidad pura, previo a cualquier entidad, restricción o ley operativa activa.
+* **Evento de Corte (Diferenciación Inevitable):** En un espacio ilimitado de posibilidades, la ausencia permanente de distinción es solo una configuración entre infinitas. Por necesidad combinatoria, una fluctuación espontánea sin causa externa es inevitable.
+* **Fase 1 (Activación Co-originaria del Principio G):** La metarregla no preexiste en el *Operium*; se enciende simultáneamente con la primera diferenciación. Diferenciarse instaura una entidad ($a$) dentro de un dominio ($b$), habilitando la sintaxis mínima de toda relación compleja:
+  * **Operador Relacional G:** `G : ∀a ∈ b ⇒ exec(c → d)` (*«Para todo **a** (agente) en **b** (contexto), ejecuta **c** (transformación) en **d** (sustrato receptor)»*).
+  * **Articulación ECA:** $a$ y $b$ fijan la **Estructura**; la implicación ($\forall a \in b \Rightarrow$) garantiza la **Coherencia**; y la ejecución ($c \to d$) materializa la **Acción**, habilitando la actualización recursiva ($d \to b'$).
+  * **Blindaje frente a objeciones clásicas:** *Ruptura de simetría* (fluctuación inevitable sin agente externo), *Circularidad lógica* (corte estocástico inicial; lógica *ex post* como filtro de viabilidad) y *Regreso al infinito* (condición interna co-originaria de toda relación posible tras la distinción).
+
+**🇬🇧 Three-Phase Generative Architecture:**
+* **Phase 0 (*Operium*):** Infinite field of pure probability, prior to any entity, constraint, or active operative law.
+* **Cut Event (Inevitable Differentiation):** Within an unbounded space of possibilities, the permanent absence of distinction is just one configuration among infinities. By combinatorial necessity, a spontaneous symmetry breaking without external cause is inevitable.
+* **Phase 1 (Co-originary Activation of Principle G):** The metarule does not pre-exist in the *Operium*; it ignites simultaneously with the first differentiation. Differentiating establishes an entity ($a$) within a domain ($b$), immediately enabling the minimal syntax of any complex relation:
+  * **Relational Operator G:** `G : ∀a ∈ b ⇒ exec(c → d)` (*"For every **a** (agent) in **b** (context), execute **c** (transformation) on **d** (receiving substrate)."*).
+  * **ECA Articulation:** $a$ and $b$ set the **Structure**; the conditional ($\forall a \in b \Rightarrow$) ensures **Coherence**; and execution ($c \to d$) materializes **Action**, enabling recursive update ($d \to b'$).
+  * **Defense against classical objections:** *Symmetry breaking* (inevitable fluctuation without external agent), *Logical circularity* (stochastic initial cut; logic *ex post* as a viability filter), and *Infinite regress* (co-originary internal condition of any possible relation after distinction).
+
+---
+
 
 > **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV. Antes de leer los tratados formales, consulte el [**Puente Conceptual y Guía de Lectura**](https://github.io#lectura) en el portal web y el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
 >
@@ -21,8 +43,8 @@
 
 ---
 
-## 1. Cadena Estructural del Núcleo / Core Structural Chain
-Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis / Ontesia ──▶ Ontesis G (Clausura) ──▶ Sistema Cian & MI* ──▶ Medición ECA & TGEO
+Operium & Principio G ──▶ Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis / Ontesia ──▶ Ontesis G (Clausura) ──▶ Sistema Cian & MI* ──▶ Medición ECA & TGEO
+
 
 ```
 
