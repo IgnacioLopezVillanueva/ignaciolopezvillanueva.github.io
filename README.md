@@ -6,6 +6,10 @@
 [![Zenodo Community](https://shields.io)](https://zenodo.org)
 [![Zenodo Cyan System](https://shields.io)](https://zenodo.org)
 
+> «El Corpus IGLV plantea la totalidad de lo existente como un sistema generativo de actualización recursiva¹ desde el *Operium* original: un campo de probabilidad —infinito por naturaleza— del que se extraen, **a través de la diferenciación**, unidades ontológicas que cumplen la tríada **ECA** (Estructura o componentes, Coherencia o lógica, y su capacidad consecuente, implícita o potencial, de Acción)».
+
+¹ *Este marco articula una ontología de **subrealismo lógico**: la realidad fenoménica emerge validada por distinción sobre una infraestructura relacional y generativa subyacente.*
+
 > **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV. Antes de leer los tratados formales, consulte el [**Puente Conceptual y Guía de Lectura**](https://github.io#lectura) en el portal web y el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
 >
 > **🇬🇧 Quick Guide:** This repository serves as the **curated, bilingual canonical edition** of the IGLV Corpus. Before reading the formal treatises, please refer to the [**Conceptual Bridge & Reading Guide**](https://github.io#lectura) on the web portal and the [**Canonical Glossary (`GLOSSARY.md`)**](./GLOSSARY.md).
