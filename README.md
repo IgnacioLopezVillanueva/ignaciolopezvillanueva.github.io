@@ -10,6 +10,11 @@
 
 ¹ *Este marco articula una ontología de **subrealismo lógico**: la realidad fenoménica emerge validada por distinción sobre una infraestructura relacional y generativa subyacente.*
 
+> «The IGLV Corpus conceives the totality of what exists as a generative system of recursive update¹ from the original *Operium*: a probability field —infinite by nature— from which ontological units fulfilling the **ECA** triad (Structure or components, Coherence or logic, and their consequent —implicit or potential— capacity for Action) are extracted **through differentiation**».
+
+¹ *This framework articulates an ontology of **logical subrealism**: phenomenal reality emerges validated by distinction over an underlying relational and generative infrastructure.*
+
+
 > **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV. Antes de leer los tratados formales, consulte el [**Puente Conceptual y Guía de Lectura**](https://github.io#lectura) en el portal web y el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
 >
 > **🇬🇧 Quick Guide:** This repository serves as the **curated, bilingual canonical edition** of the IGLV Corpus. Before reading the formal treatises, please refer to the [**Conceptual Bridge & Reading Guide**](https://github.io#lectura) on the web portal and the [**Canonical Glossary (`GLOSSARY.md`)**](./GLOSSARY.md).
