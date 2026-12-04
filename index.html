@@ -1,1 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --bg-panel: #ffffff;
+      --border: #d0d4dd;
+      --text: #1f2430;
+      --text-soft: #4b5263;
+      --accent: #1f7ae0;
+      --accent-soft: #e3f0ff;
+      --cyan: #007a7a;
+      --cyan-soft: #e0f5f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .page { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+    header { margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.8rem; }
+    .badge { padding: 3px 9px; border-radius: 999px; background: var(--cyan-soft); color: var(--cyan); border: 1px solid #b2e0e0; font-weight: 600; }
+    .lang-switch { display: flex; gap: 6px; }
+    .lang-btn { padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-panel); color: var(--text); font-weight: 600; font-size: 0.85rem; cursor: pointer; }
+    .lang-btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    header h1 { margin: 0 0 8px; font-size: 1.85rem; }
+    header p { margin: 0; color: var(--text-soft); max-width: 780px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    nav a { padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border); text-decoration: none; font-size: 0.88rem; color: var(--text-soft); background: var(--bg-panel); transition: 0.15s ease; }
+    nav a:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+    main section { margin-bottom: 22px; padding: 18px; background: var(--bg-panel); border-radius: 10px; border: 1px solid var(--border); }
+    main section h2 { margin: 0 0 12px; font-size: 1.2rem; }
+    ul { margin: 8px 0 0; padding-left: 18px; }
+    li { margin: 9px 0; color: var(--text-soft); }
+    .doi-tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; background: #eef2f7; padding: 2px 6px; border-radius: 4px; color: #2c3545; }
+    .notice-box { background: #f8fafc; border-left: 3px solid var(--cyan); padding: 12px 14px; border-radius: 6px; margin: 12px 0; font-size: 0.94rem; color: var(--text-soft); }
+    .notice-box p { margin: 0 0 8px; }
+    .notice-box p:last-child { margin-bottom: 0; }
+    details.guide-details { margin-top: 14px; border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; background: #fafbfd; }
+    details.guide-details summary { cursor: pointer; font-weight: 600; color: var(--accent); outline: none; }
+    details.guide-details h3 { margin: 16px 0 6px; font-size: 1.02rem; color: var(--text); }
+    .example-note { margin-top: 8px; padding: 8px 12px; background: var(--accent-soft); border-radius: 6px; font-size: 0.9rem; color: var(--text); }
+    pre { background: #f8fafc; border: 1px solid var(--border); border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 0.84rem; color: var(--text); }
+    .copy-btn { margin-top: 6px; padding: 5px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg-panel); color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+    .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--text-soft); }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="es"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="top-bar">
+        <div class="badges">
+          <span class="badge">Edición Canónica 2026</span>
+          <span class="badge">ORCID: 0009-0008-4817-5228</span>
+        </div>
+        <div class="lang-switch">
+          <button id="btn-es" class="lang-btn active" onclick="setLang('es')">ES</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+      <h1 data-lang="es">Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural</h1>
+      <h1 data-lang="en">IGLV Corpus — Formal Architecture for Viability &amp; Structural Coherence</h1>
+      <p data-lang="es">Edición canónica curada y bilingüe de la obra de <strong>Ignacio López Villanueva</strong>: arquitectura cerrada de ingeniería ontológica, persistencia relacional, viabilidad disipativa (<strong>Ignición</strong>) y coherencia estructural (<strong>Sistema Cian / LPAC</strong>).</p>
+      <p data-lang="en">Curated bilingual canonical edition of the work of <strong>Ignacio López Villanueva</strong>: closed architecture for ontological engineering, relational persistence, dissipative viability (<strong>Ignition</strong>), and structural coherence (<strong>Cyan System / LPAC</strong>).</p>
+      <nav>
+        <a href="#lectura" data-lang="es">Guía de Lectura</a><a href="#lectura" data-lang="en">Reading Guide</a>
+        <a href="#cimientos" data-lang="es">Cimientos</a><a href="#cimientos" data-lang="en">Foundations</a>
+        <a href="#ontesia" data-lang="es">Núcleo Ontésico</a><a href="#ontesia" data-lang="en">Ontesic Core</a>
+        <a href="#ignicion" data-lang="es">Ignición</a><a href="#ignicion" data-lang="en">Ignition</a>
+        <a href="#cian" data-lang="es">Sistema Cian</a><a href="#cian" data-lang="en">Cyan System</a> 
+        <a href="#eca" data-lang="es">Operador ECA</a><a href="#eca" data-lang="en">ECA Operator</a> 
+        <a href="#citacion" data-lang="es">Citación</a><a href="#citacion" data-lang="en">Citation</a>
+      </nav>
+    </header>
+    <main>
+      <section class="corpus-quote" aria-label="Declaración del Corpus IGLV">
+  <blockquote>
+    <p lang="es">«El Corpus IGLV plantea la totalidad de lo existente como un sistema generativo de actualización recursiva<sup>1</sup> desde el <em>Operium</em> original: un campo de probabilidad —infinito por naturaleza— del que se extraen, <strong>a través de la diferenciación</strong>, unidades ontológicas que cumplen la tríada <strong>ECA</strong> (Estructura o componentes, Coherencia o lógica, y su capacidad consecuente, implícita o potencial, de Acción)».</p>
+    <p class="footnote" lang="es"><sup>1</sup> <em>Este marco articula una ontología de <strong>subrealismo lógico</strong>: la realidad fenoménica emerge validada por distinción sobre una infraestructura relacional y generativa subyacente.</em></p>
+  </blockquote>
 
+  <blockquote>
+    <p lang="en">«The IGLV Corpus conceives the totality of what exists as a generative system of recursive update<sup>1</sup> from the original <em>Operium</em>: a probability field —infinite by nature— from which ontological units fulfilling the <strong>ECA</strong> triad (Structure or components, Coherence or logic, and their consequent —implicit or potential— capacity for Action) are extracted <strong>through differentiation</strong>».</p>
+    <p class="footnote" lang="en"><sup>1</sup> <em>This framework articulates an ontology of <strong>logical subrealism</strong>: phenomenal reality emerges validated by distinction over an underlying relational and generative infrastructure.</em></p>
+  </blockquote>
+      </section>
+      
+      <section id="lectura">
+        <h2 data-lang="es">0. Puente Conceptual y Guía de Lectura</h2>
+        <h2 data-lang="en">0. Conceptual Bridge &amp; Reading Guide</h2>
+
+        <!-- BLOQUE ESPAÑOL -->
+        <div data-lang="es">
+          <div class="notice-box">
+            <p><strong>Nota de honestidad intelectual y voluntad de diálogo:</strong> Todo este trabajo nace de una intuición personal y de una investigación desarrollada en solitario, al margen de los circuitos académicos institucionales y sin una formación formal estándar en todas las disciplinas que aquí se cruzan.</p>
+            <p>Por ello, pido al lector distinguir entre el <strong>núcleo conceptual</strong> de la propuesta y su <strong>exposición formal</strong>. En la formulación técnica o en el uso de términos heredados de otras tradiciones puedo cometer —y cometo— imprecisiones. No pretendo trasladar al lector la carga de adivinar lo que quise decir más allá de lo que está escrito, ni justificar errores expositivos bajo la ambigüedad. Sin embargo, por encima de cualquier rigorismo terminológico pesa aquí la <strong>voluntad genuina de diálogo, contraste y entendimiento</strong>. Bajo el espíritu del <em>Sapere aude</em>, este corpus se ofrece abierto a la revisión, la precisión y el debate honesto.</p>
+          </div>
+
+          <ul>
+            <li><strong>Superación no es invalidación:</strong> Cuando en este marco se habla de <em>superar</em> un límite clásico (como Gödel, Tarski o Popper), no se pretende refutar ni anular la validez de dichos teoremas dentro de su dominio formal discreto. <em>Superar</em> se emplea en sentido evolutivo y operativo: integrar el límite, acotar un dominio viable y desplazar la operación a un régimen dinámico donde ese límite no paralice el sistema.</li>
+            <li><strong>Cierre no es completitud matemática absoluta:</strong> La <em>clausura</em> o <em>cierre estructural</em> no afirma abarcar la totalidad infinita sin resto, sino la capacidad de un sistema delimitado para sostener su estabilidad, coherencia y autonomía operativa dentro de su frontera acotada.</li>
+          </ul>
+
+          <details class="guide-details">
+            <summary>Desplegar marco metodológico completo (Popper, Gödel, P ≠ NP y Estratificación)</summary>
+
+            <h3>1. Epistemología: Verdad contextual frente a Popper</h3>
+            <ul>
+              <li><strong>Principio G:</strong> Complementando al falsacionismo clásico (que evalúa cuándo una hipótesis es refutada por los hechos), define la validez como viabilidad operativa dentro de un régimen acotado (<code>Contexto 1.0</code>). Al mutar las condiciones o ampliar la resolución (<code>Contexto 2.0</code>), el modelo exige una reformulación adaptativa.</li>
+              <li><strong>Evolución de paradigmas en ciencia:</strong> Se ilustra mediante el paso histórico desde el fluido calórico de Carnot hasta la mecánica estadística de Boltzmann y el principio de Landauer sobre el coste de borrado de información, mostrando cómo el valor explicativo de un fenómeno muta al ampliar su contexto.</li>
+            </ul>
+
+            <h3>2. Metamatemática: Infinito interior y Operium frente a Gödel</h3>
+            <ul>
+              <li><strong>Acotación frente a incompletitud estática:</strong> Frente a las limitaciones de los sistemas axiomáticos estáticos descritas por Gödel (donde la existencia del límite es binaria), el modelo reconoce la persistencia de un resto pero acota un infinito interior con resolución operativa pendiente, permitiendo reducir el impacto práctico de ese resto mediante ajuste dinámico continuo.</li>
+              <li><strong>Arquitectura Operium:</strong> Transforma la incompletitud en capacidad adaptativa continua: su frontera externa es finita, pero su profundidad interna es explorable dinámicamente sin colapso.</li>
+            </ul>
+            <div class="example-note">
+              <strong>Ejemplo operativo (la paradoja del mentiroso):</strong> Ante la afirmación aislada <em>«todos los cretenses son mentirosos»</em>, la lógica estática choca contra un muro autorreferencial sin salida. Al desplazar el foco hacia el emisor y su contexto (<em>«¿tú eres cretense?»</em>), el bloqueo desaparece y la paradoja se transforma en información operable sobre la frontera y la fiabilidad de la fuente.
+            </div>
+
+            <h3>3. Complejidad Computacional: P ≠ NP como ley de diseño</h3>
+            <ul>
+              <li><strong>Asimetría estructural:</strong> Se asume desde la partida que <strong>P ≠ NP</strong> (verificar no es descubrir): la búsqueda a ciegas en espacios desordenados es intratable, mientras que la verificación sobre estructuras ordenadas es eficiente.</li>
+              <li><strong>Tratabilidad por diseño:</strong> Los sistemas organizan su espacio de estados mediante reducción de fricción y descomposición incremental (ejemplificado en <code>MI*-SAT v0.3</code>) para operar dentro de regímenes ya estructurados con un coste cercano al de verificación, sin violar el límite teórico en espacios puramente aleatorios.</li>
+            </ul>
+
+            <h3>4. Estratificación y Ecosistema</h3>
+            <ul>
+              <li><a href="https://doi.org" target="_blank"><strong>Estrato 1 (Génesis y Extracción):</strong> Marco teórico base (Ignición)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org" target="_blank"><strong>Estrato 1 (Arquitectura):</strong> El Operium y la Cascada de Extracción</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org" target="_blank"><strong>Estrato 2 (Invariantes):</strong> Iteraciones de código v5, v6 y v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org" target="_blank"><strong>Estrato 3 (Dinámica Disipativa):</strong> Motor Ignición v5 sin subsidio externo</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+            </ul>
+          </details>
+
+          <p style="margin-top: 12px;">Consulte también el <a href="https://github.com" target="_blank"><strong>Glosario Canónico ES/EN (GLOSSARY.md)</strong></a>.</p>
+        </div>
+        <!-- ENGLISH BLOCK -->
+        <div data-lang="en">
+          <div class="notice-box">
+            <p><strong>Note on intellectual honesty and commitment to dialogue:</strong> All of this work stems from personal intuition and independent research conducted outside institutional academic circuits, without standard formal training across all the disciplines intersecting here.</p>
+            <p>Therefore, I ask the reader to distinguish between the <strong>conceptual core</strong> of the proposal and its <strong>formal exposition</strong>. In technical phrasing or when borrowing terms from established traditions, I can—and do—make imprecisions. I do not wish to place upon the reader the burden of guessing what I meant beyond what is written, nor excuse expositional flaws through ambiguity. Above any terminological strictness, however, stands a <strong>genuine commitment to dialogue, scrutiny, and mutual understanding</strong>. In the spirit of <em>Sapere aude</em>, this corpus is offered openly for review, refinement, and honest debate.</p>
+          </div>
+
+          <ul>
+            <li><strong>Transcendence (<em>Superación</em>) is not invalidation:</strong> When this framework speaks of transcending or going beyond classical limits (such as Gödel, Tarski, or Popper), it does not claim to refute or invalidate those theorems within their discrete formal domains. Rather, it is used in an evolutionary and operational sense: integrating the limit, bounding a viable domain, and shifting operation to a dynamic regime where that limit no longer stalls the system.</li>
+            <li><strong>Closure (<em>Cierre</em>) is not absolute mathematical completeness:</strong> Structural closure does not claim to encompass an infinite totality without remainder, but rather the capacity of a bounded system to sustain operational stability, coherence, and autonomy within its boundary.</li>
+          </ul>
+
+          <details class="guide-details">
+            <summary>Expand full methodological framework (Popper, Gödel, P ≠ NP &amp; Stratification)</summary>
+
+            <h3>1. Epistemology: Contextual Truth vs. Popper</h3>
+            <ul>
+              <li><strong>Principle G:</strong> Complementing classical falsificationism (which evaluates when a hypothesis is refuted by empirical facts), validity is defined as operational viability within a bounded regime (<code>Context 1.0</code>). When conditions shift or resolution expands (<code>Context 2.0</code>), the model requires adaptive reformulation.</li>
+              <li><strong>Paradigm evolution in science:</strong> Illustrated through the historical transition from Carnot's caloric fluid to Boltzmann's statistical mechanics and Landauer's principle on the thermodynamic cost of information erasure, showing how the explanatory value of a phenomenon shifts as its context widens.</li>
+            </ul>
+
+            <h3>2. Metamathematics: Interior Infinity &amp; Operium vs. Gödel</h3>
+            <ul>
+              <li><strong>Bounding vs. static incompleteness:</strong> Addressing the limitations of static axiomatic systems described by Gödel (where the existence of the limit is binary), the model acknowledges a persistent remainder while bounding an interior infinity with pending operational resolution, progressively reducing the practical weight of that remainder through continuous dynamic adjustment.</li>
+              <li><strong>Operium Architecture:</strong> Turns incompleteness into continuous adaptive capacity: its outer boundary is finite, while its inner depth remains dynamically explorable without collapse.</li>
+            </ul>
+            <div class="example-note">
+              <strong>Operational example (the liar paradox):</strong> Faced with the isolated statement <em>"all Cretans are liars,"</em> static logic hits a self-referential dead end. By shifting focus toward the emitter and its context (<em>"are you a Cretan?"</em>), the deadlock dissolves and the paradox becomes actionable diagnostic information regarding the source's boundary and reliability.
+            </div>
+
+            <h3>3. Computational Complexity: P ≠ NP as a Design Law</h3>
+            <ul>
+              <li><strong>Structural asymmetry:</strong> Assumes from the outset that <strong>P ≠ NP</strong> (verifying is not discovering): blind search in disordered spaces is intractable, whereas verification over ordered structures is efficient.</li>
+              <li><strong>Tractability by design:</strong> Systems organize their state space via friction reduction and incremental decomposition (exemplified in <code>MI*-SAT v0.3</code>) so that, within already structured regimes, the system operates thereafter at a cost close to verification, without violating the theoretical limit in purely random search spaces.</li>
+            </ul>
+
+            <h3>4. Stratification &amp; Ecosystem</h3>
+            <ul>
+              <li><a href="https://doi.org" target="_blank"><strong>Layer 1 (Genesis &amp; Extraction):</strong> Foundational theoretical framework (Ignition)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org" target="_blank"><strong>Layer 1 (Architecture):</strong> The Operium and Extraction Cascade</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org" target="_blank"><strong>Layer 2 (Invariants):</strong> Code iterations v5, v6 &amp; v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org" target="_blank"><strong>Layer 3 (Dissipative Dynamics):</strong> Ignition Engine v5 without external subsidy</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+            </ul>
+          </details>
+
+          <p style="margin-top: 12px;">Consult also the <a href="https://github.com" target="_blank"><strong>Canonical ES/EN Glossary (GLOSSARY.md)</strong></a>.</p>
+        </div>
+      </section>
+      <section id="cimientos">
+        <h2 data-lang="es">1. Cimientos Formales y Persistencia</h2>
+        <h2 data-lang="en">1. Formal Foundations &amp; Persistence</h2>
+        <ul>
+          <li><a href="https://doi.org" target="_blank"><strong>Persistencia.</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23458503</span></li>
+          <li><a href="https://doi.org" target="_blank"><strong>Cyber-synekia: Tratado de Persistencia Relacional</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23853133</span></li>
+          <li><a href="https://doi.org" target="_blank"><strong>Separabilidad aditiva</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852995</span></li>
+        </ul>
+      </section>
+
+      <section id="ontesia">
+        <h2 data-lang="es">2. Núcleo Ontésico y Clausura Ético-Geométrica</h2>
+        <h2 data-lang="en">2. Ontesic Core &amp; Ethical-Geometric Closure</h2>
+        <ul>
+          <li><a href="https://doi.org" target="_blank"><strong>IGNATIUM LEX EXISTENTIAE</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20527435</span></li>
+          <li><a href="https://doi.org" target="_blank"><strong>ONTESIA: Teoría General de la Existencia Capaz</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20670809</span></li>
+          <li><a href="https://doi.org" target="_blank"><strong>Invariancia Estructural y Lectura Generativa del Límite de Gödel</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20916867</span></li>
+          <li><a href="https://doi.org" target="_blank"><strong>Ontesis g</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21001680</span></li>
+        </ul>
+      </section>
+      <section id="ignicion">
+        <h2 data-lang="es">3. Arquitectura Ignición (Tres Estratos) y Operium</h2>
+        <h2 data-lang="en">3. Ignition Architecture (Three Layers) &amp; Operium</h2>
+        <ul>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Estrato 1 · IGNICIÓN — Teoría consolidada (Libros I–IV)</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Estrato 1 · El Operium y la Cascada de Extracción (Motor V5)</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Estrato 2 · Ignición. Iteración de código v5, v6 y v7 (Unificado)</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Estrato 3 · Motor Ignición v5: Especificación Formal</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span>
+          </li>
+        </ul>
+      </section>
+         <section id="cian">
+        <h2 data-lang="es">4. Sistema Cian, Lógica LPAC y Complejidad (MI*)</h2>
+        <h2 data-lang="en">4. Cyan System, LPAC Logic &amp; Complexity (MI*)</h2>
+        <ul>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Teoría Unificada de Coherencia Estructural — El Sistema Cian</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.18128653</span>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>El Problema P vs NP como Condición de Diseño</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.18076505</span>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>MI*-SAT v0.3: Educational SAT Solver with Incremental Structures</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.23881112</span>
+          </li>
+        </ul>
+      </section>
+      <section id="eca">
+        <h2 data-lang="es">5. Medición Operativa, Operador ECA y Verificación de Corte (TGEO)</h2>
+        <h2 data-lang="en">5. Operational Measurement, ECA Operator &amp; Cut Verification (TGEO)</h2>
+        <ul>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.24584195</span>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.24635779</span>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank"><strong>Verificador de corte artificial (contraste_acotacion_reajuste-v4)</strong></a>
+            <span class="doi-tag">DOI: 10.5281/zenodo.24730090</span>
+          </li>
+        </ul>
+      </section>
+      
+      <section id="principio">
+        <h2 data-lang="es">6. Principio Operativo</h2>
+        <h2 data-lang="en">6. Operational Principle</h2>
+        <blockquote data-lang="es">
+          <p>En la ciencia de la viabilidad, la mentira solo tiene un adyacente: la reentrada.</p>
+          <p>La economía negentrópica es catalizador de su absorción.</p>
+          <p>Ignición corrige. Ontesis clausura.</p>
+          <p>El objetivo común fija la convergencia hacia el cian, incluso cuando el entorno está caliente y tiende a desacoplar.</p>
+        </blockquote>
+        <blockquote data-lang="en">
+          <p>In the science of viability, falsehood has only one adjacent state: reentry.</p>
+          <p>Negentropic economy acts as the catalyst for its absorption.</p>
+          <p>Ignition corrects. Ontesis closes.</p>
+          <p>The shared objective locks convergence toward cyan, even when the environment is hot and tends to decouple.</p>
+        </blockquote>
+      </section>
+
+      <section id="citacion">
+        <h2 data-lang="es">7. Citación y Archivo Completo</h2>
+        <h2 data-lang="en">7. Citation &amp; Full Archive</h2>
+        <p data-lang="es">
+          Archivo histórico completo:
+          <a href="https://zenodo.org" target="_blank">Zenodo (General)</a> ·
+          <a href="https://zenodo.org" target="_blank">Zenodo (Sistema Cian)</a> ·
+          <a href="https://philarchive.org" target="_blank">PhilArchive</a>
+        </p>
+        <p data-lang="en">
+          Full historical archive:
+          <a href="https://zenodo.org" target="_blank">Zenodo (General)</a> ·
+          <a href="https://zenodo.org" target="_blank">Zenodo (Cyan System)</a> ·
+          <a href="https://philarchive.org" target="_blank">PhilArchive</a>
+        </p>
+        <pre id="bibtex-code">@misc{IGLV2026,
+  author = {Ignacio López Villanueva},
+  title = {Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural},
+  year = {2026},
+  url = {https://ignaciolopezvillanueva.github.io/},
+  note = {Edición canónica bilingüe: Persistencia, Cyber-synekia, Ontesis G, Ignición (3 estratos) y Sistema Cian}
+}</pre>
+        <button class="copy-btn" onclick="copyBibtex(this)" data-lang="es">Copiar BibTeX</button>
+        <button class="copy-btn" onclick="copyBibtex(this)" data-lang="en">Copy BibTeX</button>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>Ignacio López Villanueva</strong> · ORCID: <a href="https://orcid.org" target="_blank">0009-0008-4817-5228</a> · A Coruña, España.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+    }
+    function copyBibtex(btn) {
+      const code = document.getElementById('bibtex-code').textContent;
+      navigator.clipboard.writeText(code).then(() => {
+        const isEn = btn.getAttribute('data-lang') === 'en';
+        btn.textContent = isEn ? 'Copied!' : '¡Copiado!';
+        setTimeout(() => {
+          btn.textContent = isEn ? 'Copy BibTeX' : 'Copiar BibTeX';
+        }, 2000);
+      });
+    }
+    document.querySelectorAll('li').forEach(li => {
+      const a = li.querySelector('a');
+      const tag = li.querySelector('.doi-tag');
+      if (a && tag) a.href = 'https://doi.org/' + tag.textContent.replace('DOI:', '').trim();
+    });
+    document.querySelectorAll('#citacion a').forEach(a => {
+      if (a.textContent.includes('General')) a.href = ['https://zenodo.org', 'communities', 'ignacio-lopez-villanueva'].join('/');
+      if (a.textContent.includes('Cian') || a.textContent.includes('Cyan')) a.href = ['https://zenodo.org', 'communities', 'corpus-ignaciano'].join('/');
+      if (a.textContent.includes('PhilArchive')) a.href = ['https://philarchive.org', 's', 'Ignacio%20L%C3%B3pez%20Villanueva'].join('/');
+    });
+    const orcidLink = document.querySelector('footer a');
+    if (orcidLink) orcidLink.href = ['https://orcid.org', '0009-0008-4817-5228'].join('/');
+  </script>
+</body>
+</html>
