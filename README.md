@@ -92,7 +92,8 @@
 #### Utilidad práctica y límites honestos — Fase A (`v2`)
 * **Anticipación útil:** ante desgaste interno acumulado o cortes de entrada (como la sequía del escenario D), estimar el horizonte ($t^*$) y reajustar el estado (`_metacierre`) ayuda a sostener mejor la viabilidad que esperar a un umbral tardío o seguir una rutina fija.
 * **Límite honesto del coste:** cuando cada intervención sale cara (`reg_cost` alto), el coste acumulado de regular se come la ganancia; ubicar ese punto de cruce evita aplicar ajustes costosos donde no compensan.
-* **Alcance del modelo:** funciona como herramienta de contraste y criterio de regulación acotada, no como garantía absoluta frente a entornos sin reposición o choques extremos[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span).
+* **Alcance del modelo:** funciona como herramienta de contraste y criterio de regulación acotada, no como garantía absoluta frente a entornos sin reposición o choques extremos.
+* 
 * ## 3. Estructura del Repositorio / Repository Structure
 
 * [`index.html`](./index.html) — Portal web bilingüe (`ES / EN`) publicado en GitHub Pages, incluyendo el *Puente Conceptual y Guía de Lectura* (Popper, Gödel, $P \neq NP$).
