@@ -11,13 +11,16 @@ authors:
 repository-code: "https://github.com/IgnacioLopezVillanueva/ignaciolopezvillanueva.github.io"
 url: "https://ignaciolopezvillanueva.github.io/"
 abstract: >-
-  Edición canónica curada y bilingüe (ES/EN) del Corpus IGLV: arquitectura formal
-  de viabilidad operativa, persistencia relacional (Cyber-synekia), clausura
-  ontésica (IGNATIUM-ONTESIS-ONTESIA-ONTESIS G), arquitectura Ignición en tres
-  estratos (teoría base y Operium, iteración de código v5-v7, motor disipativo v5)
-  y coherencia estructural (Sistema Cian / LPAC / MI*).
+  Edición canónica curada y bilingüe (ES/EN) del Corpus IGLV, articulada en torno
+  a Lo común a todo lo diferenciado (evolución de Una teoría de todo. Operativa.
+  Desde dentro): arquitectura formal de viabilidad operativa, persistencia relacional
+  (Cyber-synekia), clausura ontésica (IGNATIUM-ONTESIS-ONTESIA-ONTESIS G),
+  arquitectura Ignición en tres estratos (teoría base y Operium, iteración de código
+  v5-v7, motor disipativo v5), coherencia estructural (Sistema Cian / LPAC / MI*)
+  y medición operativa (TGEO / Operador ECA / Fase A con benchmark_tgeo_ignicion_v5.py).
 keywords:
   - "Corpus IGLV"
+  - "Lo común a todo lo diferenciado"
   - "Ontesis G"
   - "Ignición"
   - "Operium"
@@ -30,11 +33,24 @@ keywords:
   - "TGEO"
   - "Operador ECA"
   - "Corte artificial"
+  - "Fase A"
 
 license: "CC-BY-4.0"
 version: "2026.12-canonical"
-date-released: "2026-12-01"
+date-released: "2026-12-05"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24858950"
+    description: "Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (benchmark_tgeo_ignicion_v5.py + PDF, CC BY-NC 4.0)"
+  - type: doi
+    value: "10.5281/zenodo.24730090"
+    description: "Verificador de corte artificial (contraste_acotacion_reajuste-v4)"
+  - type: doi
+    value: "10.5281/zenodo.24635779"
+    description: "Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t) (v4)"
+  - type: doi
+    value: "10.5281/zenodo.24584195"
+    description: "Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos"
   - type: doi
     value: "10.5281/zenodo.24302409"
     description: "El Operium y la Cascada de Extracción (Motor Ignición V5)"
@@ -50,13 +66,3 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.18128653"
     description: "Teoría Unificada de Coherencia Estructural — El Sistema Cian"
-  - type: doi
-    value: "10.5281/zenodo.24730090"
-    description: "Verificador de corte artificial (contraste_acotacion_reajuste-v4)"
-  - type: doi
-    value: "10.5281/zenodo.24635779"
-    description: "Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t) (v4)"
-  - type: doi
-    value: "10.5281/zenodo.24584195"
-    description: "Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos"
-
