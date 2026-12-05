@@ -42,9 +42,6 @@
 ---
 
 `Operium & Principio G ──▶ Persistencia & Cyber-synekia ──▶ Ignición (3 Estratos) ──▶ Ontesis / Ontesia ──▶ Ontesis G (Clausura) ──▶ Sistema Cian & MI* ──▶ Medición ECA, TGEO & Fase A`
-
----
-
 ## 2. Índice Maestro de Piezas Verificadas (DOIs Zenodo) / Master Index of Verified Works
 
 ### A. Cimientos Formales y Persistencia / Formal Foundations & Persistence
@@ -90,17 +87,19 @@
 | **Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos** (27 nov 2026) | ES | [`10.5281/zenodo.24584195`](https://doi.org/10.5281/zenodo.24584195) | Protocolo de medición dimensional ($[A] = [E]$) mediante observabilidad: régimen caja negra ($C_{\text{eff}} = A/E$) y caja blanca ($A_{\text{viable}} = C \cdot E$) en arquitecturas multinivel. |
 | **Marco metodológico aplicado: Operador $O_t(E_t, C_t, A_t)$, capas anidadas y estimaciones acotadas plausibles (v4)** (29 nov 2026) | ES | [`10.5281/zenodo.24635779`](https://doi.org/10.5281/zenodo.24635779) | Operador de estado $O_t(E_t, C_t, A_t)$ para recortes temporales y sistemas anidados ($O_0, O_{+1}, O_{+2}$), constancia del corte (*distinctum constans*) y banda de acotación condicionada. |
 | **Verificador de corte artificial (`contraste_acotacion_reajuste-v4.py`)** (1 dic 2026) | ES | [`10.5281/zenodo.24730090`](https://doi.org/10.5281/zenodo.24730090) | Experimento en Python que contrasta acotación rígida frente a reajuste de referencia con coste material, delimitando mecánica del cálculo frente a vida real. |
-| **Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada** (5 dic 2026) | ES | [`10.5281/zenodo.24858950`](https://doi.org/10.5281/zenodo.24858950) | Simulación Monte Carlo ($N=500$, $T=300$, `seed=42`) del acoplamiento TGEO + `Motor Ignición v5` (`_metacierre`, $t^*$, $\Omega_{\text{irr}}$, $R_{\text{ingreso}}=4.2$ y barrido de `reg_cost` de `0.00` a `6.00`) frente a vigilancia reactiva y regla fija, con `benchmark_tgeo_ignicion_v5.py` y PDF adjuntos bajo `CC BY-NC 4.0`. |
+| **Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada** (`v1`: 5 dic 2026 · `v2`: 5 dic 2026) | ES | [`10.5281/zenodo.24858950`](https://doi.org/10.5281/zenodo.24858950) (`v1`) · [`10.5281/zenodo.24861393`](https://doi.org/10.5281/zenodo.24861393) (`v2`) | Simulación Monte Carlo ($N=500$, $T=300$, `seed=42`) del acoplamiento TGEO + `Motor Ignición v5` (`_metacierre`, $t^*$, $\Omega_{\text{irr}}$, $R_{\text{ingreso}}=4.2$ y barrido de `reg_cost` de `0.00` a `6.00`) frente a vigilancia reactiva, regla fija y alarma simple; la `v2` (`benchmark_tgeo_ignicion_v5_v2.py`) incorpora lectura didáctica centrada en la utilidad, exportación a CSV y licencia `CC BY-NC 4.0`. |
 
----
-
-## 3. Estructura del Repositorio / Repository Structure
+#### Utilidad práctica y límites honestos — Fase A (`v2`)
+* **Anticipación útil:** ante desgaste interno acumulado o cortes de entrada (como la sequía del escenario D), estimar el horizonte ($t^*$) y reajustar el estado (`_metacierre`) ayuda a sostener mejor la viabilidad que esperar a un umbral tardío o seguir una rutina fija.
+* **Límite honesto del coste:** cuando cada intervención sale cara (`reg_cost` alto), el coste acumulado de regular se come la ganancia; ubicar ese punto de cruce evita aplicar ajustes costosos donde no compensan.
+* **Alcance del modelo:** funciona como herramienta de contraste y criterio de regulación acotada, no como garantía absoluta frente a entornos sin reposición o choques extremos[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span).
+* ## 3. Estructura del Repositorio / Repository Structure
 
 * [`index.html`](./index.html) — Portal web bilingüe (`ES / EN`) publicado en GitHub Pages, incluyendo el *Puente Conceptual y Guía de Lectura* (Popper, Gödel, $P \neq NP$).
 * [`GLOSSARY.md`](./GLOSSARY.md) — Diccionario terminológico oficial español-inglés.
 * [`CITATION.cff`](./CITATION.cff) — Metadatos normalizados para citación académica.
 * [`docs/`](./docs) — Documentación complementaria y notas históricas de evolución.
-* [`src/`](./src) — Espacio reservado para scripts ejecutables y *benchmarks* reproducibles en Python.
+* [`src/`](./src) — Scripts ejecutables y *benchmarks* reproducibles en Python (incluido `benchmark_tgeo_ignicion_v5_v2.py` con lectura didáctica de utilidad y exportación a CSV bajo `CC BY-NC 4.0`).
 
 ---
 
@@ -113,4 +112,3 @@
 ---
 
 **Autor / Author:** Ignacio López Villanueva · ORCID: [`0009-0008-4817-5228`](https://orcid.org/0009-0008-4817-5228) · A Coruña, España.
-
