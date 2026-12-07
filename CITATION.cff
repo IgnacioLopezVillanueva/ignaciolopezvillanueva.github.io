@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural"
-message: "Si utiliza este corpus, sus especificaciones formales o sus implementaciones en código, por favor cítelo utilizando los siguientes metadatos."
+message: "Si utiliza este corpus, sus marcos conceptuales, sus especificaciones o sus scripts de simulación, por favor cítelo utilizando los siguientes metadatos."
 type: software
 authors:
   - family-names: "López Villanueva"
@@ -13,11 +13,11 @@ url: "https://ignaciolopezvillanueva.github.io/"
 abstract: >-
   Edición canónica curada y bilingüe (ES/EN) del Corpus IGLV, articulada en torno
   a Lo común a todo lo diferenciado (evolución de Una teoría de todo. Operativa.
-  Desde dentro): arquitectura formal de viabilidad operativa, persistencia relacional
-  (Cyber-synekia), clausura ontésica (IGNATIUM-ONTESIS-ONTESIA-ONTESIS G),
-  arquitectura Ignición en tres estratos (teoría base y Operium, iteración de código
-  v5-v7, motor disipativo v5), coherencia estructural (Sistema Cian / LPAC / MI*)
-  y medición operativa (TGEO / Operador ECA / Fase A con benchmark_tgeo_ignicion_v5.py).
+  Desde dentro): realidad operativa acotada, espacio generativo no clausurado
+  (Operium), criterio funcional ECA, persistencia relacional (Cyber-synekia),
+  clausura ontésica (IGNATIUM-ONTESIS-ONTESIA-ONTESIS G), arquitectura Ignición
+  en tres estratos, coherencia estructural (Sistema Cian / LPAC / MI*) y medición
+  y contraste operativo (TGEO / Operador ECA / corte artificial / Fase A v2).
 keywords:
   - "Corpus IGLV"
   - "Lo común a todo lo diferenciado"
@@ -34,20 +34,19 @@ keywords:
   - "Operador ECA"
   - "Corte artificial"
   - "Fase A"
-
 license: "CC-BY-4.0"
 version: "2026.12-canonical"
-date-released: "2026-12-05"
+date-released: "2026-12-07"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24858950"
-    description: "Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (benchmark_tgeo_ignicion_v5.py + PDF, CC BY-NC 4.0)"
+    value: "10.5281/zenodo.24861393"
+    description: "Corpus IGLV — Fase A (v2): Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (benchmark_tgeo_ignicion_v5_v2.py, CC BY-NC 4.0; v1: 10.5281/zenodo.24858950)"
   - type: doi
     value: "10.5281/zenodo.24730090"
-    description: "Verificador de corte artificial (contraste_acotacion_reajuste-v4)"
+    description: "Verificador de corte artificial (contraste_acotacion_reajuste-v4.py)"
   - type: doi
     value: "10.5281/zenodo.24635779"
-    description: "Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t) (v4)"
+    description: "Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)"
   - type: doi
     value: "10.5281/zenodo.24584195"
     description: "Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos"
