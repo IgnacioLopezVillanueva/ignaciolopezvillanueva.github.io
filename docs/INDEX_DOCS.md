@@ -1,29 +1,31 @@
-# Archivo Complementario Local (`docs/`) / Local Supplementary Archive (ES / EN)
+# Índice de Documentación (`docs/`) — Corpus IGLV
+# Documentation Index (`docs/`) — IGLV Corpus (ES / EN)
 
-Esta carpeta conserva documentos de trabajo, notas matemáticas exploratorias y borradores históricos previos a la consolidación canónica del **Corpus IGLV** (2026, centrada en *Lo común a todo lo diferenciado*, evolución de *Una teoría de todo. Operativa. Desde dentro*).
+Este directorio reúne las notas técnicas, guías de lectura, marcos metodológicos y documentos de apoyo del **Corpus IGLV** (*Lo común a todo lo diferenciado* / *What Is Common to Everything Differentiated*). Su función es complementar el recorrido principal en [`index.html`](../index.html), [`README.md`](../README.md) y [`GLOSSARY.md`](../GLOSSARY.md) manteniendo la separación entre postulados, modelos/simulaciones y contrastes o mediciones.
 
-Para citas académicas, especificaciones formales definitivas, validación de **Fase A** (`10.5281/zenodo.24858950` / `benchmark_tgeo_ignicion_v5.py`) y código ejecutable, utilice siempre:
-* El índice maestro con DOIs certificados en Zenodo en `README.md`.
-* El portal público bilingüe `ignaciolopezvillanueva.github.io`.
-* El glosario canónico bilingüe en `GLOSSARY.md`.
-
-*This folder preserves working drafts, exploratory mathematical notes, and historical precursors prior to the canonical consolidation of the **IGLV Corpus** (2026, centered on Lo común a todo lo diferenciado, evolved from Una teoría de todo. Operativa. Desde dentro).*
-
-*For academic citations, definitive formal specifications, **Phase A** validation (`10.5281/zenodo.24858950` / `benchmark_tgeo_ignicion_v5.py`), and executable code, always refer to:*
-* *The master index with DOI-certified Zenodo records in `README.md`.*
-* *The public bilingual portal `ignaciolopezvillanueva.github.io`.*
-* *The canonical bilingual glossary in `GLOSSARY.md`.*
+*This directory brings together technical notes, reading guides, methodological frameworks, and supporting documents for the **IGLV Corpus** (Lo común a todo lo diferenciado / What Is Common to Everything Differentiated). It complements the main path in [`index.html`](../index.html), [`README.md`](../README.md), and [`GLOSSARY.md`](../GLOSSARY.md) while keeping postulates, models/simulations, and tests or measurements distinct.*
 
 ---
 
-## Contenido Conservado en `docs/` / Preserved Local Items
+## 1. Organización de Referencia / Reference Organization
 
-* `IGNATIUM_LEX_EXISTENTIAE-1 (2).pdf` — Precursor histórico (edición canónica: DOI: `10.5281/zenodo.20527435`).
-* `Ignicion_revisada (1).pdf` — Precursor histórico (edición canónica: DOI: `10.5281/zenodo.21670117`).
-* `ONTESIS (2).pdf` / `ontesia 2.pdf` / `ontesia- ontesis.pdf` — Precursores históricos del núcleo ontésico (ediciones canónicas: DOI: `10.5281/zenodo.20670809` y DOI: `10.5281/zenodo.21001680`).
-* `RompeRaif.pdf` — Notas sobre invariancia estructural y álgebra ontésica (edición canónica: DOI: `10.5281/zenodo.20916867`).
-* `GERMEN.pdf` — Especificación previa de seguridad estructural.
-* `Minisat.pdf` — Notas iniciales sobre inestabilidad estructural (implementación canónica `MI*-SAT v0.3`: DOI: `10.5281/zenodo.23881112`).
-* `Validacion.pdf` / `Validación_fase_2_y_fase_3.pdf` — Registros tempranos de validación.
-* `Génesis_matematica.pdf` / `La Mina de los Numeros Preciosos-1.pdf` / `matematica-bola-de-nieve.html` — Ensayos matemáticos exploratorios.
-* 
+| Área / Area | Contenido / Contents | Piezas y Scripts Vinculados / Linked Works & Scripts |
+| :--- | :--- | :--- |
+| **Ontología y Persistencia** (*Ontology & Persistence*) | Observador encapsulado, *Operium* (Fase 0), Evento de Corte, Principio G, persistencia sucesiva y relacional. | *Persistencia* (`10.5281/zenodo.23458503`), *Cyber-synekia* (`10.5281/zenodo.23853133`), *Separabilidad aditiva* (`10.5281/zenodo.23852995`). |
+| **Núcleo Ontésico y Metamatemática** (*Ontesic Core & Metamathematics*) | Clausura geométrica y ética, sistemas capaces, apertura expresiva y lectura operativa de límites formales (Gödel, Popper, $P \neq NP$). | *IGNATIUM LEX EXISTENTIAE* (`10.5281/zenodo.20527435`), *ONTESIA* (`10.5281/zenodo.20670809`), *Ontesis g* (`10.5281/zenodo.21001680`), `src/mi_star_sat_v0_3.py`. |
+| **Arquitectura `Ignición` (Estratos 1–3)** (*Ignition Architecture, Layers 1–3*) | Teoría consolidada, cascada de extracción desde el *Operium*, iteraciones de código `v1–v7` y motor disipativo sin subsidio ($R_{\text{ingreso}}=0$). | *Ignición* (`10.5281/zenodo.21670117`), *Operium y Cascada* (`10.5281/zenodo.24302409`), *Iteración v5–v7* (`10.5281/zenodo.23852880`), *Motor Ignición v5* (`10.5281/zenodo.23911868`), `src/operium_cascade.py`, `src/motor_ignicion_v5.py`. |
+| **Sistema Cian y Lógica `LPAC`** (*Cyan System & LPAC Logic*) | Magnitudes $(G, R, B)$, cinco reglas paraconsistentes y regulación adaptativa ($\mathbf{MI}^*$). | *El Sistema Cian* (`10.5281/zenodo.18128653`), *P vs NP como Condición de Diseño* (`10.5281/zenodo.18076505`), `src/cyber_synekia_normativa.py`. |
+| **Medición `TGEO`, Criterio `ECA` y `Fase A`** (*TGEO Measurement, ECA Criterion & Phase A*) | Consistencia dimensional ($[A]=[E]$), caja negra vs. caja blanca, operador $O_t(E_t, C_t, A_t)$, capas anidadas, contraste de corte y benchmarks Monte Carlo (`v1` / `v2`). | *TGEO* (`10.5281/zenodo.24584195`), *Operador $O_t$ v4* (`10.5281/zenodo.24635779`), *Verificador v4* (`10.5281/zenodo.24730090`), *Fase A v1/v2* (`10.5281/zenodo.24858950` / `10.5281/zenodo.24861393`), `src/contraste_acotacion_reajuste_v4.py`, `src/benchmark_tgeo_ignicion_v5_v2.py`. |
+
+---
+
+## 2. Criterios de Mantener los Documentos Sincronizados / Sync Guidelines
+
+* **Idioma y paridad:** cada ficha o nota relevante debe mantener equivalencia terminológica con [`GLOSSARY.md`](../GLOSSARY.md) en español e inglés.
+* **Trazabilidad:** toda referencia a una pieza publicada debe citar su DOI verificado de Zenodo o su archivo correspondiente en `src/` o `docs/`.
+* **Licenciamiento de código:** los scripts y benchmarks en `src/` se mantienen bajo licencia `CC BY-NC 4.0`, distinguiendo claramente simulaciones controladas y estimaciones acotadas de resultados empíricos externos.
+* **Orden del recorrido:** la navegación principal del sitio sigue la espiral **0. Observador → 1. Ontología → 2. Ciencia → 3. Laboratorio**, seguida de `#formalizacion` y `#publicaciones`.
+
+---
+
+**Autor / Author:** Ignacio López Villanueva · ORCID: [`0009-0008-4817-5228`](https://orcid.org/0009-0008-4817-5228)
