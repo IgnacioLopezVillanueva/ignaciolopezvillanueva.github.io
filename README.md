@@ -85,7 +85,7 @@
 | **Teoría Unificada de Coherencia Estructural — El Sistema Cian** (2 ene 2026) | ES | [`10.5281/zenodo.18128653`](https://doi.org/10.5281/zenodo.18128653) | Obra compilada (integra los Documentos 1–13): magnitudes $(G, R, B)$, 5 reglas de *Lógica Paraconsistente del Axioma Cian (LPAC)*, transiciones de fase y regulador $\mathbf{MI}^*$. |
 | **El Problema P vs NP como Condición de Diseño** (2025) | ES | [`10.5281/zenodo.18076505`](https://doi.org/10.5281/zenodo.18076505) | Plantea la tratabilidad como restricción arquitectónica mediante acotación estructural ($\mathbf{MI}^*$). |
 | **MI\*-SAT v0.3: Standalone Educational SAT Solver with Incremental Structures** (2 nov 2026) | EN | [`10.5281/zenodo.23881112`](https://doi.org/10.5281/zenodo.23881112) | Código fuente en Python (`mi_star_sat_v0_3.py`) con análisis incremental de fórmulas CNF mediante grafos de dependencia y componentes de Tarjan. |
-
+| **MI\*-SAT v0.4: Evaluación empírica y análisis de ramificación sobre fórmulas modulares permutadas** (8 dic 2026) | ES | [`10.5281/zenodo.24982054`](https://doi.org/10.5281/zenodo.24982054) | Prototipo DPLL puro sin CDCL (`docs/mi v4.py` e informe `docs/mi v4.pdf`, `CC BY-NC 4.0`) evaluado en 10 permutaciones (`shuffle_cnf`) sobre instancias modulares de 40–60 variables: con `cv_threshold = 0.27` sobre vecinos únicos, `adaptive` reduce un 65,4 % las llamadas a Tarjan frente a `mistar` (9,0 vs. 26,0), mientras `activity` mantiene el menor tiempo total (0,0179 s) por el coste de `_choose()` en Python puro. |
 ---
 ### E. Medición Operativa, Criterio/Operador `ECA` y Verificación de Corte (`TGEO`)
 
