@@ -20,8 +20,9 @@ abstract: >-
   (Lo común a todo lo diferenciado / What Is Common to Everything Differentiated),
   articulating an operational viability framework across Operium, Principle G,
   the ECA criterion/operator, Cyan System / LPAC / MI*, TGEO, Ignition, and
-  Phase A Monte Carlo benchmarks, with DOIs archived on Zenodo and notes on
-  PhilArchive.
+  Phase A Monte Carlo benchmarks, while distinguishing postulates, models/simulations,
+  and measurements/tests alongside explicit falsifiability criteria and DOIs
+  archived on Zenodo and notes on PhilArchive.
 keywords:
   - IGLV Corpus
   - structural coherence
@@ -34,6 +35,7 @@ keywords:
   - Cyan System
   - LPAC
   - Phase A
+  - falsifiability
 license: CC-BY-NC-4.0
 references:
   - type: article
