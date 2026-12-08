@@ -13,5 +13,5 @@ Esta carpeta aloja las implementaciones ejecutables en Python vinculadas a las e
 
 ## Requisitos / Requirements
 
-* Python 3.10+ (`numpy` para `operium_cascade.py`, `motor_ignicion_v5.py`, `benchmark_tgeo_ignicion_v5.py` y `benchmark_tgeo_ignicion_v5_v2.py`; librería estándar pura para `cyber_synekia_normativa.py`, `mi_star_sat_v0_3.py` y `contraste_acotacion_reajuste_v4.py`).
-* 
+- Python 3.10+ (`numpy` para `operium_cascade.py`, `motor_ignicion_v5.py` y `benchmark_tgeo_ignicion_v5_v2.py`; librería estándar pura para `cyber_synekia_normativa.py`, `mi_star_sat_v0_3.py` y `contraste_acotacion_reajuste_v4.py`).
+- Licencia de código en `src/`: **Creative Commons Attribution-NonCommercial 4.0 International (`CC BY-NC 4.0`)**.
