@@ -1,116 +1,61 @@
-# Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural
-# IGLV Corpus — Formal Architecture for Viability & Structural Coherence (ES / EN)
+# Corpus IGLV — Lo común a todo lo diferenciado (ES / EN)
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--4817--5228-A6CE39)](https://orcid.org/0009-0008-4817-5228)
-[![Portal Web](https://img.shields.io/badge/Portal-GitHub%20Pages-1f7ae0)](https://ignaciolopezvillanueva.github.io/)
-[![Zenodo Community](https://img.shields.io/badge/Zenodo-General%20Archive-007a7a)](https://zenodo.org/communities/ignacio-lopez-villanueva)
-[![Zenodo Cyan System](https://img.shields.io/badge/Zenodo-Cyan%20System-005f5f)](https://zenodo.org/communities/corpus-ignaciano)
+> **Nota — Página en evolución y corrección permanente:** este trabajo avanza en espiral y se revisa de forma continua. Aquí se corrige, se afina y se retira lo que no aguante el contraste, separando siempre lo que se postula, lo que se simula o modela y lo que se comprueba.
 
-> «El Corpus IGLV aborda la **realidad operativa** (el dominio acotado de lo existente que persiste y actúa ante un observador)¹ como un sistema relacionado, generativo y complejo ante el observador —emergente del propio sistema— que opera por actualización recursiva de causalidad subyacente desde el *Operium*: el espacio generativo no clausurado que sustenta la posibilidad previa a la actualización efectiva (sin clausura fija a priori ni equivalencia trivial a "todo vale"), del cual se extraen o delimitan, mediante diferenciación y acotación, unidades que satisfacen el criterio funcional **ECA** (Estructura o soporte, Coherencia o regla interna, y capacidad consecuente, latente o activa, de Acción)».
+*This work advances in a spiral and is revised continuously. Whatever does not hold up under scrutiny is corrected, refined, or withdrawn, keeping postulates, models/simulations, and tests or measurements clearly separated.*
 
-¹ *Este marco articula una ontología de **subrealismo lógico**: la realidad operativa o fenoménica emerge validada por distinción y acotación sobre una infraestructura relacional y generativa subyacente.*
+Edición canónica curada y bilingüe de la obra de **Ignacio López Villanueva** ([ORCID: `0009-0008-4817-5228`](https://orcid.org/0009-0008-4817-5228)), centrada en **Lo común a todo lo diferenciado** (evolución de *Una teoría de todo. Operativa. Desde dentro*). El punto de partida es directo: no observamos el sistema desde un exterior absoluto ni abarcamos la totalidad desde una parte; operamos desde dentro de nuestro propio recorte o cápsula, creciendo por dentro para actuar después hacia fuera con mayor precisión en un ciclo en espiral.
 
-> «The IGLV Corpus addresses **operational reality** (the bounded domain of what exists that persists and acts before an observer)¹ as a relational, generative, and complex system before the observer —emergent from the system itself— operating via recursive updates of underlying causality from the *Operium*: the non-closed generative space sustaining prior possibility before effective actualization (without fixed prior closure or trivial equivalence to "anything goes"), from which units satisfying the functional **ECA** criterion (Structure or support, Coherence or internal rule, and consequent —latent or active— capacity for Action) are extracted or delimited through differentiation and bounding».
-
-¹ *This framework articulates an ontology of **logical subrealism**: operational or phenomenal reality emerges validated by distinction and bounding over an underlying relational and generative infrastructure.*
+*Curated bilingual canonical edition of the work of **Ignacio López Villanueva** ([ORCID: `0009-0008-4817-5228`](https://orcid.org/0009-0008-4817-5228)), centered on **Lo común a todo lo diferenciado** (evolved from Una teoría de todo. Operativa. Desde dentro). The starting point is direct: we do not observe the system from an absolute outside nor grasp the totality from a single part; we operate from within our own bounding or capsule, growing inward so we can act outward with greater precision in a spiral cycle.*
 
 ---
 
-## 1. Fundamento Ontológico: Del *Operium* al Principio G / Ontological Foundation: From *Operium* to Principle G
+## 1. Arquitectura y Recorrido en Espiral / Architecture & Spiral Path (`0 → 1 → 2 → 3`)
 
-`Operium ──▶ ↷ 1.ª ECA (1.ª diferencia) ──▶ ↷ ECAs ──▶ ↷ Observador`
+El marco articula ontología operativa, persistencia relacional, dinámica disipativa, lógica paraconsistente y medición/simulación:
 
-**🇪🇸 Arquitectura Generativa en Tres Fases (Postulados e Hipótesis de Partida):**
-* **Fase 0 (*Operium*):** Espacio generativo no clausurado previo a las entidades, restricciones o leyes activas de un régimen determinado.
-* **Evento de Corte (Diferenciación):** En un espacio amplio de configuraciones posibles sin clausura fija, la ausencia permanente de distinción es solo una configuración entre muchas; bajo las condiciones del modelo, la aparición de una primera distinción activa el proceso.
-* **Fase 1 (Activación Co-originaria del Principio G):** Con la primera diferenciación (1.ª ECA) se instaura una distinción o agente ($a$) dentro de un dominio o contexto ($b$), habilitando la sintaxis mínima de relación:
-  * **Operador Relacional G:** `G : ∀a ∈ b ⇒ exec(c → d)` (*«Para todo **a** (agente/elemento) en **b** (contexto/dominio), ejecuta **c** (transformación) sobre **d** (sustrato receptor)»*).
-  * **Lectura ECA como criterio funcional:** $a$ y $b$ aportan la **Estructura** (soporte/componentes); la implicación ($\forall a \in b \Rightarrow$) expresa la **Coherencia** (consistencia de regla); y la ejecución ($c \to d$) representa la **Acción** (transformación/respuesta), habilitando la actualización recursiva ($d \to b'$).
-  * **Distinción de niveles:** conviene separar siempre *postulados/hipótesis* de partida, *modelos formales o simulaciones* y *mediciones o contrastes* específicos, evitando tomar un recorte o un parámetro de intervención por la totalidad del sistema.
-
-**🇬🇧 Three-Phase Generative Architecture (Postulates & Starting Hypotheses):**
-* **Phase 0 (*Operium*):** Non-closed generative space prior to entities, constraints, or active laws of a given regime.
-* **Cut Event (Differentiation):** Within a wide space of possible configurations without fixed closure, permanent absence of distinction is merely one configuration among many; under model conditions, a first distinction initiates the process.
-* **Phase 1 (Co-originary Activation of Principle G):** With the first differentiation (1st ECA), a distinction or agent ($a$) is established within a domain or context ($b$), enabling minimal relational syntax:
-  * **Relational Operator G:** `G : ∀a ∈ b ⇒ exec(c → d)` (*"For every **a** (agent/element) in **b** (context/domain), execute **c** (transformation) on **d** (receiving substrate)."*).
-  * **ECA reading as functional criterion:** $a$ and $b$ provide **Structure** (support/components); the conditional ($\forall a \in b \Rightarrow$) expresses **Coherence** (rule consistency); and execution ($c \to d$) represents **Action** (transformation/response), enabling recursive update ($d \to b'$).
-  * **Level separation:** always distinguish starting *postulates/hypotheses*, *formal models or simulations*, and specific *measurements or tests*, avoiding mistaking a cut or intervention parameter for the whole system.
-
----
-> **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV, articulado en torno a *Lo común a todo lo diferenciado* (evolución de *Una teoría de todo. Operativa. Desde dentro*). El portal web ([`index.html`](https://ignaciolopezvillanueva.github.io/)) organiza el recorrido en espiral (**0. Observador → 1. Ontología → 2. Ciencia → 3. Laboratorio**), la formalización desplegable (`#formalizacion`) y el catálogo de DOIs (`#publicaciones`). Consulte también el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
->
-> **🇬🇧 Quick Guide:** This repository serves as the **curated, bilingual canonical edition** of the IGLV Corpus, centered on *Lo común a todo lo diferenciado* (evolved from *Una teoría de todo. Operativa. Desde dentro*). The web portal ([`index.html`](https://ignaciolopezvillanueva.github.io/)) structures a spiral path (**0. Observer → 1. Ontology → 2. Science → 3. Laboratory**), expandable formalization (`#formalizacion`), and the DOI catalog (`#publicaciones`). Please also refer to the [**Canonical Glossary (`GLOSSARY.md`)**](./GLOSSARY.md).
----
-
-## 2. Índice Maestro de Piezas Verificadas (DOIs Zenodo) / Master Index of Verified Works
-
-### A. Cimientos Formales y Persistencia / Formal Foundations & Persistence
-
-| Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
-| :--- | :---: | :--- | :--- |
-| **Persistencia.** (18 oct 2026) | ES | [`10.5281/zenodo.23458503`](https://doi.org/10.5281/zenodo.23458503) | Formulación conjuntista de continuidad entre estados sucesivos ($S_t \cap S_{t+1} \neq \emptyset$) frente a identidad fija invariante. |
-| **Cyber-synekia: Tratado de Persistencia Relacional y Máquina de Persistencia en la Dinámica C** (1 nov 2026) | ES | [`10.5281/zenodo.23853133`](https://doi.org/10.5281/zenodo.23853133) | *Teorema de la Bifurcación Relacional* (preservación normativa frente a pérdida de viabilidad/muerte ontológica) + implementación en Python de la *Máquina de Persistencia*. |
-| **Separabilidad aditiva** (1 nov 2026) | ES | [`10.5281/zenodo.23852995`](https://doi.org/10.5281/zenodo.23852995) | Criterio diferencial necesario y suficiente e integrabilidad para desacoplar una acción común de funciones de estado interno. |
-
-### B. Núcleo Ontésico y Metamatemática / Ontesic Core & Metamathematics
-
-| Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
-| :--- | :---: | :--- | :--- |
-| **IGNATIUM LEX EXISTENTIAE: Clausura Ontésica e Unificación do Espazo de Estados** (3 jun 2026) | GL | [`10.5281/zenodo.20527435`](https://doi.org/10.5281/zenodo.20527435) | Clausura geométrica mediante flujo gradiente endógeno sobre la Forma Canónica de 7 componentes y métrica Hessiana natural. |
-| **ONTESIA: Teoría General de la Existencia Capaz y Simulador SCA** (12 jun 2026) | ES | [`10.5281/zenodo.20670809`](https://doi.org/10.5281/zenodo.20670809) | Derivación de la métrica como Hessiano de la Acción sobre un *poset* lógico y simulador reproducible de Sistemas Capaces (SCA). |
-| **Invariancia Estructural y Lectura Generativa del Límite de Gödel en Sistemas No‑Discretizables** (26 jun 2026) | GL | [`10.5281/zenodo.20916867`](https://doi.org/10.5281/zenodo.20916867) | Introduce el *umbral de apertura* y reformula la incompletitud como límite expresivo en sistemas generativos no discretizables, ampliando el manejo operativo sin invalidar resultados formales en su dominio discreto. |
-| **Ontesis g** (28 jun 2026) | ES | [`10.5281/zenodo.21001680`](https://doi.org/10.5281/zenodo.21001680) | **Clausura ética y geométrica:** formaliza el *Principio G*, la *Métrica G* (Índice de Salud Constructiva) y el *Vector Humanista (H)*. |
-
----
-### C. Arquitectura `Ignición` (Tres Estratos: Teoría Base + Iteración de Código + Motor Disipativo)
-
-| Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
-| :--- | :---: | :--- | :--- |
-| **Estrato 1 · IGNICIÓN — Teoría consolidada (Libros I–IV)** (29 jul 2026) | ES | [`10.5281/zenodo.21670117`](https://doi.org/10.5281/zenodo.21670117) | Marco teórico base (Libros I–IV): ontología operacional, lógica de la distinción, reentrada, ciclo TCV/RGB y ciencia de la viabilidad. |
-| **Estrato 1 · El Operium y la Cascada de Extracción (Motor Ignición V5)** (17 nov 2026) | ES | [`10.5281/zenodo.24302409`](https://doi.org/10.5281/zenodo.24302409) | Implementación en Python de extracción estructural continua ($P_1 \to P_n$) desde espacio generativo $C_1$ con reconfiguración `_metacierre`. |
-| **Estrato 2 · Ignición. Iteración de código v5, v6 y v7 (Unificado)** (1 nov 2026) | ES | [`10.5281/zenodo.23852880`](https://doi.org/10.5281/zenodo.23852880) | Cierre de la línea de iteración de código (`v1–v7`): verifica 6 invariantes, supera pruebas de estrés $20\times$ en simulación (v6) y ajusta los ejes $(\sigma, \tau)$ en malla $6 \times 6$ (residuo $2.69\%$, v7). |
-| **Estrato 3 · Motor Ignición v5: Especificación Formal** (3 nov 2026) | ES | [`10.5281/zenodo.23911868`](https://doi.org/10.5281/zenodo.23911868) | Culminación de la línea dinámica (`v3–v5`): simulador de sistema disipativo sin subsidio ($R_{\text{ingreso}}=0$) que convierte choques $ch[t]$ en recurso y estima cotas $S(T)$ y $T_m$ por Monte Carlo ($N=10.000$). |
-
-### D. Sistema Cian, Lógica `LPAC` y Complejidad Computacional (`MI*`)
-
-| Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
-| :--- | :---: | :--- | :--- |
-| **Teoría Unificada de Coherencia Estructural — El Sistema Cian** (2 ene 2026) | ES | [`10.5281/zenodo.18128653`](https://doi.org/10.5281/zenodo.18128653) | Obra compilada (integra los Documentos 1–13): magnitudes $(G, R, B)$, 5 reglas de *Lógica Paraconsistente del Axioma Cian (LPAC)*, transiciones de fase y regulador $\mathbf{MI}^*$. |
-| **El Problema P vs NP como Condición de Diseño** (2025) | ES | [`10.5281/zenodo.18076505`](https://doi.org/10.5281/zenodo.18076505) | Plantea la tratabilidad como restricción arquitectónica mediante acotación estructural ($\mathbf{MI}^*$). |
-| **MI\*-SAT v0.3: Standalone Educational SAT Solver with Incremental Structures** (2 nov 2026) | EN | [`10.5281/zenodo.23881112`](https://doi.org/10.5281/zenodo.23881112) | Código fuente en Python (`mi_star_sat_v0_3.py`) con análisis incremental de fórmulas CNF mediante grafos de dependencia y componentes de Tarjan. |
-
----
-### E. Medición Operativa, Criterio/Operador `ECA` y Verificación de Corte (`TGEO`)
-
-| Obra / Work | Idioma Original | DOI Verificado | Aportación Estructural / Structural Contribution |
-| :--- | :---: | :--- | :--- |
-| **Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos** (27 nov 2026) | ES | [`10.5281/zenodo.24584195`](https://doi.org/10.5281/zenodo.24584195) | Protocolo de medición dimensional ($[A] = [E]$) mediante observabilidad: régimen caja negra ($C_{\text{eff}} = A/E$) y caja blanca ($A_{\text{viable}} = C \cdot E$) en arquitecturas multinivel. |
-| **Marco metodológico aplicado: Operador $O_t(E_t, C_t, A_t)$, capas anidadas y estimaciones acotadas plausibles (v4)** (29 nov 2026) | ES | [`10.5281/zenodo.24635779`](https://doi.org/10.5281/zenodo.24635779) | Operador de estado $O_t(E_t, C_t, A_t)$ para recortes temporales y sistemas anidados ($O_0, O_{+1}, O_{+2}$), constancia del corte (*distinctum constans*) y banda de acotación condicionada. |
-| **Verificador de corte artificial (`contraste_acotacion_reajuste-v4.py`)** (1 dic 2026) | ES | [`10.5281/zenodo.24730090`](https://doi.org/10.5281/zenodo.24730090) | Experimento en Python que contrasta acotación rígida frente a reajuste de referencia con coste material, delimitando mecánica del cálculo frente a vida real. |
-| **Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada** (`v1`: 5 dic 2026 · `v2`: 5 dic 2026) | ES | [`10.5281/zenodo.24858950`](https://doi.org/10.5281/zenodo.24858950) (`v1`) · [`10.5281/zenodo.24861393`](https://doi.org/10.5281/zenodo.24861393) (`v2`) | Simulación Monte Carlo ($N=500$, $T=300$, `seed=42`) del acoplamiento TGEO + `Motor Ignición v5` (`_metacierre`, $t^*$, $\Omega_{\text{irr}}$, $R_{\text{ingreso}}=4.2$ y barrido de `reg_cost` de `0.00` a `6.00`) frente a vigilancia reactiva, regla fija y alarma simple; la `v2` (`benchmark_tgeo_ignicion_v5_v2.py`) incorpora lectura didáctica centrada en la utilidad, exportación a CSV y licencia `CC BY-NC 4.0`. |
-
-#### Utilidad práctica y límites honestos — Fase A (`v2`)
-* **Anticipación útil:** ante desgaste interno acumulado o cortes de entrada (como la sequía del escenario D), estimar el horizonte ($t^*$) y reajustar el estado (`_metacierre`) ayuda a sostener mejor la viabilidad que esperar a un umbral tardío o seguir una rutina fija.
-* **Límite honesto del coste:** cuando cada intervención sale cara (`reg_cost` alto), el coste acumulado de regular se come la ganancia; ubicar ese punto de cruce evita aplicar ajustes costosos donde no compensan.
-* **Alcance del modelo:** funciona como herramienta de contraste y criterio de regulación acotada, no como garantía absoluta frente a entornos sin reposición o choques extremos.
----
-
-## 3. Estructura del Repositorio / Repository Structure
-
-* [`index.html`](./index.html) — Portal web bilingüe (`ES / EN`) publicado en GitHub Pages, organizado en recorrido en espiral (**0. Observador → 1. Ontología → 2. Ciencia → 3. Laboratorio**), formalización desplegable (`#formalizacion` con Operador G, Popper, Gödel, $P \neq NP$ y Notas 1–7) y catálogo de DOIs (`#publicaciones`).
-* [`GLOSSARY.md`](./GLOSSARY.md) — Diccionario terminológico oficial español-inglés.
-* [`CITATION.cff`](./CITATION.cff) — Metadatos normalizados para citación académica.
-* [`docs/`](./docs) — Documentación complementaria, notas históricas y materiales de referencia (incluido `INDEX_DOCS.md`).
-* [`src/`](./src) — Scripts ejecutables y *benchmarks* reproducibles en Python (`operium_cascade.py`, `motor_ignicion_v5.py`, `cyber_synekia_normativa.py`, `mi_star_sat_v0_3.py`, `contraste_acotacion_reajuste_v4.py` y `benchmark_tgeo_ignicion_v5_v2.py` bajo `CC BY-NC 4.0`).
+* **0. El observador encapsulado (*The Encapsulated Observer*):** cada observador opera desde dentro de su propio encapsulado a su escala —recortando y ordenando lo que cruza su frontera— sin pretender una visión total desde fuera ni confundir su recorte local con el todo.
+* **1. Ontología (*Ontology*):** el *Operium* actúa como espacio generativo no clausurado de posibilidad previa (sin clausura fija a priori ni equivalencia trivial a «todo vale»), del cual emergen unidades que sostienen viabilidad operativa bajo el criterio **ECA** (**E**structura o soporte, **C**oherencia o regla interna y **A**cción, latente o activa). Su despliegue recursivo (*Principio G*) implica que el presente es una acotación condicionada por el pasado, el futuro es un horizonte abierto de posibilidades y todo resultado es una resultante acoplada sin control absoluto.
+* **2. Filosofía de la Ciencia (*Philosophy of Science*):** la validez no se trata como dogma cerrado ni como refutación trivial de límites formales clásicos (Gödel, Tarski, Popper), sino como viabilidad operativa ligada al contexto, exigiendo separar *postulados/hipótesis*, *modelos formales o simulaciones* y *mediciones/contrastes*, y exponiendo el marco a criterios explícitos de refutación.
+* **3. Ciencia e Ingeniería (*Science & Engineering*):** traducción del marco a sintaxis relacional (`Principio G`, `Sistema Cian`, `LPAC`, `MI*-SAT`), estratos de viabilidad disipativa sin subsidio infinito (`Ignición`) y métricas o simulaciones (`TGEO`, operador $O_t(E_t, C_t, A_t)$ y `Fase A`).
 
 ---
 
-## 4. Ecosistema Completo / Full Ecosystem
+## 2. Piezas Clave, Código y Archivo / Key Works, Code & Archive
 
-* **Archivo Histórico Completo (Zenodo — Comunidad General):** [zenodo.org/communities/ignacio-lopez-villanueva](https://zenodo.org/communities/ignacio-lopez-villanueva)
-* **Colección Monográfica Sistema Cian (Zenodo):** [zenodo.org/communities/corpus-ignaciano](https://zenodo.org/communities/corpus-ignaciano)
-* **Archivo Exploratorio y Difusión Filosófica (PhilArchive / PhilPeople):** [philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva](https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva)
+* **Portal web bilingüe:** [`index.html`](./index.html) · **Glosario:** [`GLOSSARY.md`](./GLOSSARY.md) · **Citación:** [`CITATION.cff`](./CITATION.cff) · **Índice de documentación:** [`docs/INDEX_DOCS.md`](./docs/INDEX_DOCS.md) · **Código fuente:** [`src/README.md`](./src/README.md).
+* **Cimientos y persistencia:** *Persistencia* (`10.5281/zenodo.23458503`), *Cyber-synekia* (`10.5281/zenodo.23853133`), *Separabilidad aditiva* (`10.5281/zenodo.23852995`).
+* **Núcleo ontésico y metamatemática:** *IGNATIUM LEX EXISTENTIAE* (`10.5281/zenodo.20527435`), *ONTESIA* (`10.5281/zenodo.20670809`), *Invariancia Estructural y Lectura Generativa del Límite de Gödel* (`10.5281/zenodo.20916867`), *Ontesis g* (`10.5281/zenodo.21001680`).
+* **Ignición (tres estratos) y Operium:** *Ignición — Teoría consolidada* (`10.5281/zenodo.21670117`), *El Operium y la Cascada de Extracción* (`10.5281/zenodo.24302409` · `src/operium_cascada.py`), *Iteraciones de código v5, v6 y v7* (`10.5281/zenodo.23852880`), *Motor Ignición v5* (`10.5281/zenodo.23911868` · `src/motor_ignicion_v5.py`).
+* **Sistema Cian, LPAC y MI\*:** *El Sistema Cian* (`10.5281/zenodo.18128653`), *P vs NP como Condición de Diseño* (`10.5281/zenodo.18076505`), *MI\*-SAT v0.3* (`10.5281/zenodo.23881112` · `src/mi_star_sat_v0_3.py`).
+* **TGEO, ECA, reajuste y Fase A (`v2`):** *Medición TGEO* (`10.5281/zenodo.24584195`), *Operador $O_t(E_t, C_t, A_t)$ v4* (`10.5281/zenodo.24635779`), *Verificador de corte artificial* (`10.5281/zenodo.24730090` · `src/contraste_acotacion_reajuste_v4.py`), y **Fase A `v2`** (`10.5281/zenodo.24861393` · `src/benchmark_tgeo_ignicion_v5_v2.py`, con DOI `v1`: `10.5281/zenodo.24858950`; licencia de código `CC BY-NC 4.0`).
 
 ---
 
-**Autor / Author:** Ignacio López Villanueva · ORCID: [`0009-0008-4817-5228`](https://orcid.org/0009-0008-4817-5228) · A Coruña, España.
+## 3. Utilidad Práctica y Límites — Fase A (`v2`) / Practical Utility & Limits — Phase A (`v2`)
+
+En **Fase A (`v2`)** (`src/benchmark_tgeo_ignicion_v5_v2.py`, Monte Carlo con $N = 500$, $T = 300$, `seed=42`, $R_{\text{ingreso}} = 4.2$ y barrido de `reg_cost` de `0.00` a `6.00`), el interés principal no reside en vender una fórmula mágica, sino en comparar cómo responde la autorregulación acotada frente a vigilancia reactiva, regla fija y alarma simple, evaluando su utilidad neta y su límite de coste.
+
+* **Cuándo aporta valor:** cuando el coste de regulación permanece dentro de un margen viable y anticipar la degradación o el horizonte de colapso ($t^*$) permite reajustar antes de que el margen se agote.
+* **Cuándo pierde ventaja o deja de ser viable:** cuando el coste de regulación (`reg_cost`) sube por encima de lo que compensa el margen ganado, o en entornos sin reposición ni margen suficiente donde ninguna regla interna evita el desgaste.
+* **Límite de alcance:** es una simulación controlada en un dominio acotado; sirve para contrastar mecanismos y márgenes, no para sustituir datos empíricos reales ni garantizar inmunidad frente a choques extremos.
+
+---
+
+## 4. Criterios de Falsabilidad y Contraejemplos / Falsifiability Criteria & Counterexamples
+
+Para evitar blindajes retóricos y someter el marco a contraste real, este planteamiento queda delimitado o refutado si se dan escenarios como estos:
+
+* **Persistencia sin base ECA:** un sistema o fenómeno que muestre persistencia operativa estable y verificable en el tiempo sin estructura o soporte ($E$), sin coherencia interna ($C$) ni capacidad consecuente —latente o activa— de acción ($A$), sin trucos de escala ni redefiniciones *ad hoc*.
+* **Control sin coste ni acoplamiento:** un observador o regulador interno que fije salidas exactas de forma determinista, sin coste ni acoplamiento, pese a perturbaciones no observables del entorno o restricciones reales.
+* **Estado desligado de trayectoria y acotación:** un proceso operativo cuyo estado presente sea totalmente independiente de su historial y de cualquier acotación, manteniendo viabilidad estable en todo régimen.
+* **Contradicción sistemática en contraste o simulación:** resultados empíricos o simulaciones reproducibles que contradigan de manera consistente las predicciones, márgenes de viabilidad o comportamientos formulados por los modelos del Corpus (como *Ignición*, *TGEO* o *Fase A*).
+
+---
+
+## 5. Honestidad Intelectual y Colaboración / Intellectual Honesty & Collaboration
+
+Este corpus nace de una investigación independiente desarrollada en solitario, fuera de los circuitos académicos institucionales. Por ello avanza en espiral, distingue de forma explícita entre el núcleo conceptual, las simulaciones y los contrastes, y se ofrece abierto a revisión, crítica o contraste con datos reales.
+
+* **Comunidades Zenodo:** [`ignacio-lopez-villanueva`](https://zenodo.org/communities/ignacio-lopez-villanueva) · [`corpus-ignaciano`](https://zenodo.org/communities/corpus-ignaciano)
+* **Perfil PhilArchive:** [`Ignacio López Villanueva`](https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva)
