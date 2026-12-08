@@ -81,7 +81,17 @@
     details.guide-details h3 { margin: 16px 0 6px; font-size: 1.02rem; color: var(--text); }
     .example-note { margin-top: 10px; padding: 10px 14px; background: var(--accent-soft); border-radius: 6px; font-size: 0.92rem; color: var(--text); }
     .reading-guide-list { font-size: 0.88rem; }
-    pre { background: #f8fafc; border: 1px solid var(--border); border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 0.84rem; color: var(--text); }
+    pre {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-size: 0.84rem;
+      color: var(--text);
+    }
     .copy-btn { margin-top: 6px; padding: 5px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg-panel); color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
     .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
     a { color: var(--accent); text-decoration: none; }
@@ -121,7 +131,7 @@
         <a href="#ontologia" data-lang="es">1. Ontología</a><a href="#ontologia" data-lang="en">1. Ontology</a>
         <a href="#filosofia-ciencia" data-lang="es">2. Ciencia y Falsabilidad</a><a href="#filosofia-ciencia" data-lang="en">2. Science &amp; Falsifiability</a>
         <a href="#ingenieria" data-lang="es">3. Laboratorio</a><a href="#ingenieria" data-lang="en">3. Lab</a>
-        <a href="#lectura" data-lang="es">Guía de Lectura</a><a href="#lectura" data-lang="en">Reading Guide</a>
+        <a href="#lectura" data-lang="es">Guía y Contraste</a><a href="#lectura" data-lang="en">Guide &amp; Contrast</a>
         <a href="#cimientos" data-lang="es">Cimientos</a><a href="#cimientos" data-lang="en">Foundations</a>
         <a href="#ontesia" data-lang="es">Núcleo Ontésico</a><a href="#ontesia" data-lang="en">Ontesic Core</a>
         <a href="#ignicion" data-lang="es">Ignición</a><a href="#ignicion" data-lang="en">Ignition</a>
@@ -240,7 +250,7 @@
             <li><strong>Apertura a la refutación:</strong> para no caer en argumentos circulares, cualquier afirmación debe exponerse al fallo. Este trabajo fija de antemano qué escenarios —teóricos, empíricos o computacionales— lo echarían abajo (por ejemplo, hallar un fenómeno que perdure sin soporte, sin regla interna ni capacidad de respuesta).</li>
           </ul>
 
-          <h3>Criterios de falsabilidad y contraejemplos (a la vista desde el principio)</h3>
+          <h3>Criterios de falsabilidad y contraejemplos</h3>
           <p>Para no blindar el marco con palabras ni esconder sus límites, estas son las situaciones que refutarían o acotarían este planteamiento:</p>
           <ul>
             <li><strong>Persistencia sin base ECA:</strong> un sistema que muestre persistencia operativa verificable en el tiempo sin estructura o soporte (<em>E</em>), sin coherencia interna (<em>C</em>) ni capacidad consecuente —latente o activa— de acción (<em>A</em>), sin trucos de escala ni redefiniciones <em>ad hoc</em>.</li>
@@ -260,7 +270,7 @@
             <li><strong>Openness to refutation:</strong> to avoid circularity, any claim must expose itself to failure. This work sets out in advance which scenarios —theoretical, empirical, or computational— would bring it down (for instance, finding a phenomenon that endures without support, internal rule, or response capacity).</li>
           </ul>
 
-          <h3>Falsifiability Criteria &amp; Counterexamples (Upfront)</h3>
+          <h3>Falsifiability Criteria &amp; Counterexamples</h3>
           <p>To avoid insulating the framework with rhetoric or hiding its limits, these are the conditions that would refute or bound this approach:</p>
           <ul>
             <li><strong>Persistence without an ECA basis:</strong> a system exhibiting verifiable operational persistence over time without structure or support (<em>E</em>), internal coherence (<em>C</em>), or consequent —latent or active— capacity for action (<em>A</em>), without scale tricks or <em>ad hoc</em> redefinitions.</li>
@@ -284,10 +294,6 @@
             <li><strong>Dinámica y desgaste (Ignición):</strong> a través de varios estratos teóricos y motores de cálculo, se analiza cómo un sistema acotado gestiona su energía e información para mantenerse viable frente a la disipación y el ruido externo sin depender de ayudas infinitas.</li>
             <li><strong>Medición y simulación (TGEO y Fase A):</strong> el criterio ECA se lleva a indicadores medibles mediante el operador <code>O_t(E_t, C_t, A_t)</code>. En los ensayos de Fase A, se someten distintos modelos a pruebas estadísticas de estrés en Python para anticipar el punto de colapso (<code>t*</code>) y comparar estrategias de autorregulación frente a la simple vigilancia pasiva.</li>
           </ul>
-
-          <div class="notice-box">
-            <p><strong>Nota de honestidad intelectual y archivo:</strong> Todo este recorrido es fruto de una investigación independiente desarrollada en solitario, fuera de los circuitos académicos habituales. Por eso, avanza en espiral y se ofrece abierto a revisión, crítica o contraste con datos reales por parte de cualquier investigador o desarrollador.</p>
-          </div>
         </div>
 
         <div data-lang="en">
@@ -297,10 +303,6 @@
             <li><strong>Dynamics and wear (Ignition):</strong> across multiple theoretical layers and calculation engines, it analyzes how a bounded system manages energy and information to remain viable against dissipation and external noise without relying on infinite subsidies.</li>
             <li><strong>Measurement and simulation (TGEO &amp; Phase A):</strong> the ECA criterion is translated into measurable indicators via the operator <code>O_t(E_t, C_t, A_t)</code>. In Phase A benchmarks, models undergo statistical stress tests in Python to anticipate the collapse horizon (<code>t*</code>) and compare self-regulation strategies against passive monitoring.</li>
           </ul>
-
-          <div class="notice-box">
-            <p><strong>Note on intellectual honesty and archive:</strong> This entire path comes from independent research carried out solo, outside standard academic circuits. That is why it advances in a spiral and is offered openly for review, critique, or testing against real data by any researcher or developer.</p>
-          </div>
         </div>
       </section>
 
@@ -322,21 +324,11 @@
 
           <!-- DESPLEGABLE 1 -->
           <details class="guide-details">
-            <summary>1. Declaraciones fuertes, implicaciones y caso límite (el azar)</summary>
-
-            <h3>Declaraciones fuertes y novedades del marco</h3>
+            <summary>1. Implicaciones operativas y caso límite (el azar)</summary>
             <ul>
-              <li><strong>Inmanencia y emergencia del observador:</strong> El observador no inspecciona el sistema desde un exterior absoluto; emerge dentro de él y su corte o parámetro de actuación forma parte de la actualización recursiva.</li>
-              <li><strong>Presente como acotación condicionada:</strong> Lo que opera en el presente no es una totalidad cerrada ni un dato neutral, sino una acotación viable condicionada por el pasado sobre un horizonte abierto.</li>
-              <li><strong>ECA como criterio funcional de viabilidad:</strong> La persistencia operativa de una unidad se evalúa por la articulación de Estructura (soporte/componentes), Coherencia (consistencia interna de regla) y Acción (capacidad de transformación latente o activa). Si falta o se degrada un eje, la viabilidad operativa se compromete: sin soporte estructural (E) no hay sustrato sostenido; sin coherencia interna (C) la dinámica se dispersa o contradice; sin capacidad de acción (A) no hay acoplamiento ni respuesta efectiva.</li>
-              <li><strong>Resultante acoplada y límite de control:</strong> Intervenir sobre el sistema no equivale a fijar unilateralmente el desenlace; el resultado es una resultante acoplada entre la intervención/corte del observador y la causalidad y restricciones del sistema.</li>
-            </ul>
-
-            <h3>Implicaciones operativas</h3>
-            <ul>
-              <li>El futuro, como horizonte abierto de posibilidades, no equivale a caos sin ley: permanece condicionado por la posibilidad previa y por las restricciones y coherencia causal subyacentes.</li>
-              <li>Tomar la acotación presente o una escala local por la totalidad del sistema constituye un error de escala.</li>
-              <li>La distinción entre <em>postulado/hipótesis</em>, <em>modelo formal o simulación</em> y <em>medición/contraste</em> es obligatoria para no confundir un marco generativo con un teorema cerrado.</li>
+              <li><strong>Ejes de ECA y degradación:</strong> Si falta o se degrada un eje, la viabilidad operativa se compromete: sin soporte estructural (E) no hay sustrato sostenido; sin coherencia interna (C) la dinámica se dispersa o contradice; sin capacidad de acción (A) no hay acoplamiento ni respuesta efectiva.</li>
+              <li><strong>Regla y margen en el horizonte abierto:</strong> El futuro, como horizonte abierto de posibilidades, no equivale a caos sin ley: permanece condicionado por la posibilidad previa y por las restricciones y coherencia causal subyacentes.</li>
+              <li><strong>Higiene de niveles:</strong> La distinción entre <em>postulado/hipótesis</em>, <em>modelo formal o simulación</em> y <em>medición/contraste</em> es obligatoria para no confundir un marco generativo con un teorema cerrado.</li>
             </ul>
 
             <div class="example-note">
@@ -358,19 +350,7 @@
 
           <!-- DESPLEGABLE 3 -->
           <details class="guide-details">
-            <summary>3. Criterios de falsabilidad y contraejemplos (puesta a prueba del marco)</summary>
-            <p style="font-size:0.92rem; color:var(--text-soft); margin:8px 0;">Para someter el marco a contraste real y evitar blindajes retóricos, estos son los contraejemplos —formales, empíricos o de simulación— que lo refutarían o acotarían su alcance:</p>
-            <ul>
-              <li><strong>Contraejemplo contra el filtro ECA:</strong> Exhibir un sistema o fenómeno que mantenga persistencia operativa estable y verificable en el tiempo careciendo por completo de soporte estructural (E), de coherencia interna (C) o de capacidad de acción (A, latente o activa), sin truco de escala ni redefinición <em>ad hoc</em>.</li>
-              <li><strong>Contraejemplo contra la resultante acoplada y el límite de control:</strong> Demostrar un caso real o simulado donde un observador o controlador interno fije salidas exactas de forma determinista y sin coste ni acoplamiento, a pesar de perturbaciones no observables del entorno o restricciones de acoplamiento.</li>
-              <li><strong>Contraejemplo contra la actualización recursiva y la acotación:</strong> Mostrar un proceso operativo cuyo estado presente sea totalmente independiente de cualquier condición o historial previo y que sostenga estabilidad sin requerir acotación ni reajuste.</li>
-              <li><strong>Contraejemplo empírico o de simulación:</strong> Obtener mediciones o resultados de simulación que contradigan sistemáticamente las predicciones de degradación, margen de viabilidad o acotación formuladas por los modelos del Corpus (como <code>Ignición</code>, <code>TGEO</code> o <code>Fase A</code>).</li>
-            </ul>
-          </details>
-
-          <!-- DESPLEGABLE 4 -->
-          <details class="guide-details">
-            <summary>4. Fundamento Ontológico (Principio G), alcance de pruebas y notas (1–7)</summary>
+            <summary>3. Fundamento Ontológico (Principio G), alcance de pruebas y notas (1–7)</summary>
             <h3>Del <em>Operium</em> al Operador Relacional G (Hipótesis y formalización inicial)</h3>
             <ul>
               <li><strong>Fase 0 (<em>Operium</em> — postulado generativo):</strong> Espacio generativo no clausurado previo a las entidades, restricciones o leyes activas de un régimen determinado.</li>
@@ -404,11 +384,11 @@
 
           <!-- DESPLEGABLE METODOLÓGICO -->
           <details class="guide-details">
-            <summary>5. Desplegar marco metodológico completo (Popper, Gödel, P ≠ NP y Estratificación)</summary>
+            <summary>4. Marco metodológico ampliado (Popper, Gödel, P ≠ NP y Estratificación)</summary>
 
             <h3>1. Epistemología: Verdad contextual frente a Popper</h3>
             <ul>
-              <li><strong>Principio G:</strong> Complementando al falsacionismo clásico (que evalúa cuándo una hipótesis es refutada por los hechos), define la validez como viabilidad operativa dentro de un régimen acotado (<code>Contexto 1.0</code>). Al mutar las condiciones o ampliar la resolución (<code>Contexto 2.0</code>), el modelo exige una reformulación adaptativa.</li>
+              <li><strong>Contextos 1.0 y 2.0:</strong> Complementando al falsacionismo clásico (que evalúa cuándo una hipótesis es refutada por los hechos), la validez se trata como viabilidad operativa dentro de un régimen acotado (<code>Contexto 1.0</code>). Al mutar las condiciones o ampliar la resolución (<code>Contexto 2.0</code>), el modelo exige reformulación adaptativa.</li>
               <li><strong>Evolución de paradigmas en ciencia:</strong> Se ilustra mediante el paso histórico desde el fluido calórico de Carnot hasta la mecánica estadística de Boltzmann y el principio de Landauer sobre el coste de borrado de información, mostrando cómo el valor explicativo de un fenómeno muta al ampliar su contexto.</li>
             </ul>
 
@@ -451,20 +431,11 @@
           </ul>
 
           <details class="guide-details">
-            <summary>1. Core Claims, Implications &amp; Limit Case (Chance)</summary>
-            <h3>Core Claims &amp; Framework Novelties</h3>
+            <summary>1. Operational Implications &amp; Limit Case (Chance)</summary>
             <ul>
-              <li><strong>Immanence and emergence of the observer:</strong> The observer does not inspect the system from an absolute outside; it emerges within it and its cut or actuation parameter participates in recursive updating.</li>
-              <li><strong>Present as conditioned bounding:</strong> What operates in the present is neither a closed totality nor a neutral given, but a viable bounding conditioned by the past over an open horizon.</li>
-              <li><strong>ECA as a functional viability criterion:</strong> Operational persistence of a unit is evaluated through Structure (support/components), Coherence (internal rule consistency), and Action (latent or active transformation capacity). If an axis breaks or degrades, operational viability is compromised: without structural support (E) there is no sustained substrate; without internal coherence (C) dynamics disperse or conflict; without action capacity (A) there is no effective coupling or response.</li>
-              <li><strong>Coupled resultant and control limit:</strong> Intervening in the system does not equate to unilaterally fixing outcomes; results emerge as a coupled resultant between observer intervention/cut and system causality and constraints.</li>
-            </ul>
-
-            <h3>Operational Implications</h3>
-            <ul>
-              <li>The future, as an open horizon of possibilities, does not mean lawless chaos: it remains conditioned by prior possibility and underlying causal/logical constraints.</li>
-              <li>Mistaking the present bounding or a local scale for the whole system is a scale error.</li>
-              <li>Separating <em>postulate/hypothesis</em>, <em>formal model or simulation</em>, and <em>measurement/testing</em> is essential so a generative framework is never conflated with a closed theorem.</li>
+              <li><strong>ECA axes and degradation:</strong> If an axis breaks or degrades, operational viability is compromised: without structural support (E) there is no sustained substrate; without internal coherence (C) dynamics disperse or conflict; without action capacity (A) there is no effective coupling or response.</li>
+              <li><strong>Rule and margin in an open horizon:</strong> The future, as an open horizon of possibilities, does not mean lawless chaos: it remains conditioned by prior possibility and underlying causal/logical constraints.</li>
+              <li><strong>Level hygiene:</strong> Separating <em>postulate/hypothesis</em>, <em>formal model or simulation</em>, and <em>measurement/testing</em> is essential so a generative framework is never conflated with a closed theorem.</li>
             </ul>
 
             <div class="example-note">
@@ -484,18 +455,7 @@
           </details>
 
           <details class="guide-details">
-            <summary>3. Falsifiability Criteria &amp; Counterexamples (Stress-Testing the Framework)</summary>
-            <p style="font-size:0.92rem; color:var(--text-soft); margin:8px 0;">To subject the framework to real scrutiny and avoid rhetorical insulation, these are the counterexamples —formal, empirical, or simulation-based— that would refute it or bound its scope:</p>
-            <ul>
-              <li><strong>Counterexample against the ECA filter:</strong> Exhibiting a system or phenomenon sustaining verifiable operational persistence over time while completely lacking structural support (E), internal coherence (C), or action capacity (A, latent or active), without scale tricks or <em>ad hoc</em> redefinition.</li>
-              <li><strong>Counterexample against the coupled resultant and control limit:</strong> Demonstrating a real or simulated case where an internal observer or controller fixes exact outputs deterministically and without cost or coupling despite unobservable environmental perturbations or coupling constraints.</li>
-              <li><strong>Counterexample against recursive update and bounding:</strong> Showing an operational process whose present state is completely independent of prior conditions or history and sustains stability without bounding or readjustment.</li>
-              <li><strong>Empirical or simulation counterexample:</strong> Obtaining measurements or simulation outcomes that systematically contradict degradation, viability-margin, or bounding predictions formulated by Corpus models (such as <code>Ignition</code>, <code>TGEO</code>, or <code>Phase A</code>).</li>
-            </ul>
-          </details>
-
-          <details class="guide-details">
-            <summary>4. Ontological Foundation (Principle G), Evidentiary Scope &amp; Notes (1–7)</summary>
+            <summary>3. Ontological Foundation (Principle G), Evidentiary Scope &amp; Notes (1–7)</summary>
             <h3>From <em>Operium</em> to Relational Operator G (Hypothesis &amp; Initial Formalization)</h3>
             <ul>
               <li><strong>Phase 0 (<em>Operium</em> — generative postulate):</strong> Non-closed generative space prior to entities, constraints, or active laws of a given regime.</li>
@@ -528,11 +488,11 @@
           </details>
 
           <details class="guide-details">
-            <summary>5. Expand full methodological framework (Popper, Gödel, P ≠ NP &amp; Stratification)</summary>
+            <summary>4. Expanded Methodological Framework (Popper, Gödel, P ≠ NP &amp; Stratification)</summary>
 
             <h3>1. Epistemology: Contextual Truth vs. Popper</h3>
             <ul>
-              <li><strong>Principle G:</strong> Complementing classical falsificationism (which evaluates when a hypothesis is refuted by empirical facts), validity is defined as operational viability within a bounded regime (<code>Context 1.0</code>). When conditions shift or resolution expands (<code>Context 2.0</code>), the model requires adaptive reformulation.</li>
+              <li><strong>Contexts 1.0 and 2.0:</strong> Complementing classical falsificationism (which evaluates when a hypothesis is refuted by empirical facts), validity is treated as operational viability within a bounded regime (<code>Context 1.0</code>). When conditions shift or resolution expands (<code>Context 2.0</code>), the model requires adaptive reformulation.</li>
               <li><strong>Paradigm evolution in science:</strong> Illustrated through the historical transition from Carnot's caloric fluid to Boltzmann's statistical mechanics and Landauer's principle on the thermodynamic cost of information erasure, showing how the explanatory value of a phenomenon shifts as its context widens.</li>
             </ul>
 
@@ -689,7 +649,8 @@
   title = {Corpus IGLV — Lo común a todo lo diferenciado},
   year = {2026},
   url = {https://ignaciolopezvillanueva.github.io/},
-  note = {Edición canónica bilingüe centrada en Lo común a todo lo diferenciado: Persistencia, Cyber-synekia, Ontesis G, Ignición (3 estratos), Sistema Cian y TGEO / Fase A v2}
+  note = {Edición canónica bilingüe: Persistencia, Cyber-synekia,
+          Ontesis G, Ignición (3 estratos), Sistema Cian y TGEO / Fase A v2}
 }</pre>
         <button class="copy-btn" onclick="copyBibtex(this)" data-lang="es">Copiar BibTeX</button>
         <button class="copy-btn" onclick="copyBibtex(this)" data-lang="en">Copy BibTeX</button>
@@ -712,7 +673,7 @@
             <li><strong>Sobre las simulaciones y el registro simbólico (laboratorio vs. síntesis):</strong>
               <ul>
                 <li><strong>Pruebas de laboratorio controlado:</strong> Los guiones en Python y simulaciones Monte Carlo (como <em>Fase A</em>) contrastan comportamiento y consistencia interna bajo estrés sintético; constituyen el paso previo necesario antes de aplicar o poner a prueba métricas frente a datos empíricos externos (redes eléctricas, sistemas biológicos o dinámicas sociales).</li>
-                <li><strong>Síntesis filosófica:</strong> Los aforismos del Principio Operativo (Sección 6) condensan el horizonte ético, sistémico y ontológico del modelo en lenguaje simbólico; funcionan como brújula conceptual y no deben leerse como ecuaciones literales.</li>
+                <li><strong>Síntesis filosófica:</strong> Los aforismos del Principio Operativo condensan el horizonte ético, sistémico y ontológico del modelo en lenguaje simbólico; funcionan como brújula conceptual y no deben leerse como ecuaciones literales.</li>
               </ul>
             </li>
           </ol>
