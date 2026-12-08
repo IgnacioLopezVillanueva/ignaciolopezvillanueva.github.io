@@ -34,6 +34,7 @@ keywords:
   - Ignition
   - Cyan System
   - LPAC
+  - MI*-SAT
   - Phase A
   - falsifiability
 license: CC-BY-NC-4.0
@@ -80,7 +81,7 @@ references:
         given-names: Ignacio
         orcid: "https://orcid.org/0009-0008-4817-5228"
     doi: "10.5281/zenodo.24861393"
-- type: software
+  - type: software
     title: "Evaluación empírica y análisis de ramificación en MI*-SAT v0.4 sobre fórmulas modulares permutadas"
     authors:
       - family-names: López Villanueva
