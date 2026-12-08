@@ -1,67 +1,80 @@
 cff-version: 1.2.0
-title: "Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural"
-message: "Si utiliza este corpus, sus marcos conceptuales, sus especificaciones o sus scripts de simulación, por favor cítelo utilizando los siguientes metadatos."
+title: >-
+  Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural
+  (Lo común a todo lo diferenciado)
+message: >-
+  If you cite or use this repository, its documentation, or its reproducible
+  simulation scripts, please cite the canonical IGLV Corpus entry and the
+  relevant archived Zenodo records.
 type: software
+version: "2026.12-canonical"
+date-released: "2026-12-08"
 authors:
-  - family-names: "López Villanueva"
-    given-names: "Ignacio"
+  - family-names: López Villanueva
+    given-names: Ignacio
     orcid: "https://orcid.org/0009-0008-4817-5228"
-    city: "A Coruña"
-    country: "ES"
-repository-code: "https://github.com/IgnacioLopezVillanueva/ignaciolopezvillanueva.github.io"
+repository-code: "https://github.com/ignaciolopezvillanueva/ignaciolopezvillanueva.github.io"
 url: "https://ignaciolopezvillanueva.github.io/"
 abstract: >-
-  Edición canónica curada y bilingüe (ES/EN) del Corpus IGLV, articulada en torno
-  a Lo común a todo lo diferenciado (evolución de Una teoría de todo. Operativa.
-  Desde dentro): realidad operativa acotada, espacio generativo no clausurado
-  (Operium), criterio funcional ECA, persistencia relacional (Cyber-synekia),
-  clausura ontésica (IGNATIUM-ONTESIS-ONTESIA-ONTESIS G), arquitectura Ignición
-  en tres estratos, coherencia estructural (Sistema Cian / LPAC / MI*) y medición
-  y contraste operativo (TGEO / Operador ECA / corte artificial / Fase A v2).
+  Bilingual (ES/EN) canonical repository and portal for the IGLV Corpus
+  (Lo común a todo lo diferenciado / What Is Common to Everything Differentiated),
+  articulating an operational viability framework across Operium, Principle G,
+  the ECA criterion/operator, Cyan System / LPAC / MI*, TGEO, Ignition, and
+  Phase A Monte Carlo benchmarks, with DOIs archived on Zenodo and notes on
+  PhilArchive.
 keywords:
-  - "Corpus IGLV"
-  - "Lo común a todo lo diferenciado"
-  - "Ontesis G"
-  - "Ignición"
-  - "Operium"
-  - "Cyber-synekia"
-  - "Sistema Cian"
-  - "LPAC"
-  - "Viability Theory"
-  - "Negentropy"
-  - "AI Safety"
-  - "TGEO"
-  - "Operador ECA"
-  - "Corte artificial"
-  - "Fase A"
-license: "CC-BY-4.0"
-version: "2026.12-canonical"
-date-released: "2026-12-07"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24861393"
-    description: "Corpus IGLV — Fase A (v2): Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (benchmark_tgeo_ignicion_v5_v2.py, CC BY-NC 4.0; v1: 10.5281/zenodo.24858950)"
-  - type: doi
-    value: "10.5281/zenodo.24730090"
-    description: "Verificador de corte artificial (contraste_acotacion_reajuste-v4.py)"
-  - type: doi
-    value: "10.5281/zenodo.24635779"
-    description: "Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)"
-  - type: doi
-    value: "10.5281/zenodo.24584195"
-    description: "Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos"
-  - type: doi
-    value: "10.5281/zenodo.24302409"
-    description: "El Operium y la Cascada de Extracción (Motor Ignición V5)"
-  - type: doi
-    value: "10.5281/zenodo.23911868"
-    description: "Corpus IGLV: Especificación Formal del Motor Ignición v5"
-  - type: doi
-    value: "10.5281/zenodo.23852880"
-    description: "Ignición. Iteración de código v5, v6 y v7 (Unificado)"
-  - type: doi
-    value: "10.5281/zenodo.21001680"
-    description: "Ontesis g — Clausura ética y geométrica"
-  - type: doi
-    value: "10.5281/zenodo.18128653"
-    description: "Teoría Unificada de Coherencia Estructural — El Sistema Cian"
+  - IGLV Corpus
+  - structural coherence
+  - viability
+  - Operium
+  - Principle G
+  - ECA operator
+  - TGEO
+  - Ignition
+  - Cyan System
+  - LPAC
+  - Phase A
+license: CC-BY-NC-4.0
+references:
+  - type: article
+    title: "Persistencia."
+    authors:
+      - family-names: López Villanueva
+        given-names: Ignacio
+        orcid: "https://orcid.org/0009-0008-4817-5228"
+    doi: "10.5281/zenodo.23458503"
+  - type: article
+    title: "Cyber-synekia: Tratado de Persistencia Relacional y Máquina de Persistencia en la Dinámica C"
+    authors:
+      - family-names: López Villanueva
+        given-names: Ignacio
+        orcid: "https://orcid.org/0009-0008-4817-5228"
+    doi: "10.5281/zenodo.23853133"
+  - type: article
+    title: "El Operium y la Cascada de Extracción (Motor Ignición V5)"
+    authors:
+      - family-names: López Villanueva
+        given-names: Ignacio
+        orcid: "https://orcid.org/0009-0008-4817-5228"
+    doi: "10.5281/zenodo.24302409"
+  - type: article
+    title: "Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos"
+    authors:
+      - family-names: López Villanueva
+        given-names: Ignacio
+        orcid: "https://orcid.org/0009-0008-4817-5228"
+    doi: "10.5281/zenodo.24584195"
+  - type: article
+    title: "Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)"
+    authors:
+      - family-names: López Villanueva
+        given-names: Ignacio
+        orcid: "https://orcid.org/0009-0008-4817-5228"
+    doi: "10.5281/zenodo.24635779"
+  - type: software
+    title: "Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (v2)"
+    authors:
+      - family-names: López Villanueva
+        given-names: Ignacio
+        orcid: "https://orcid.org/0009-0008-4817-5228"
+    doi: "10.5281/zenodo.24861393"
