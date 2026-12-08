@@ -37,10 +37,9 @@
   * **Level separation:** always distinguish starting *postulates/hypotheses*, *formal models or simulations*, and specific *measurements or tests*, avoiding mistaking a cut or intervention parameter for the whole system.
 
 ---
-> **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV, articulado en torno a *Lo común a todo lo diferenciado* (evolución de *Una teoría de todo. Operativa. Desde dentro*). Antes de recorrer las piezas, consulte el [**Puente Conceptual y Guía de Lectura**](https://ignaciolopezvillanueva.github.io/#lectura) en el portal web y el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
+> **🇪🇸 Guía rápida:** Este repositorio constituye la **edición canónica curada y bilingüe** del Corpus IGLV, articulado en torno a *Lo común a todo lo diferenciado* (evolución de *Una teoría de todo. Operativa. Desde dentro*). El portal web ([`index.html`](https://ignaciolopezvillanueva.github.io/)) organiza el recorrido en espiral (**0. Observador → 1. Ontología → 2. Ciencia → 3. Laboratorio**), la formalización desplegable (`#formalizacion`) y el catálogo de DOIs (`#publicaciones`). Consulte también el [**Glosario Canónico (`GLOSSARY.md`)**](./GLOSSARY.md).
 >
-> **🇬🇧 Quick Guide:** This repository serves as the **curated, bilingual canonical edition** of the IGLV Corpus, centered on *Lo común a todo lo diferenciado* (evolved from *Una teoría de todo. Operativa. Desde dentro*). Before exploring the works, please refer to the [**Conceptual Bridge & Reading Guide**](https://ignaciolopezvillanueva.github.io/#lectura) on the web portal and the [**Canonical Glossary (`GLOSSARY.md`)**](./GLOSSARY.md).
-
+> **🇬🇧 Quick Guide:** This repository serves as the **curated, bilingual canonical edition** of the IGLV Corpus, centered on *Lo común a todo lo diferenciado* (evolved from *Una teoría de todo. Operativa. Desde dentro*). The web portal ([`index.html`](https://ignaciolopezvillanueva.github.io/)) structures a spiral path (**0. Observer → 1. Ontology → 2. Science → 3. Laboratory**), expandable formalization (`#formalizacion`), and the DOI catalog (`#publicaciones`). Please also refer to the [**Canonical Glossary (`GLOSSARY.md`)**](./GLOSSARY.md).
 ---
 
 ## 2. Índice Maestro de Piezas Verificadas (DOIs Zenodo) / Master Index of Verified Works
@@ -93,26 +92,25 @@
 #### Utilidad práctica y límites honestos — Fase A (`v2`)
 * **Anticipación útil:** ante desgaste interno acumulado o cortes de entrada (como la sequía del escenario D), estimar el horizonte ($t^*$) y reajustar el estado (`_metacierre`) ayuda a sostener mejor la viabilidad que esperar a un umbral tardío o seguir una rutina fija.
 * **Límite honesto del coste:** cuando cada intervención sale cara (`reg_cost` alto), el coste acumulado de regular se come la ganancia; ubicar ese punto de cruce evita aplicar ajustes costosos donde no compensan.
-* **Alcance del modelo:** funciona como herramienta de contraste y criterio de regulación acotada, no como garantía absoluta frente a entornos sin reposición o choques extremos[cite: 5].
-
+* **Alcance del modelo:** funciona como herramienta de contraste y criterio de regulación acotada, no como garantía absoluta frente a entornos sin reposición o choques extremos.
 ---
 
 ## 3. Estructura del Repositorio / Repository Structure
 
-* [`index.html`](./index.html) — Portal web bilingüe (`ES / EN`) publicado en GitHub Pages, incluyendo el *Puente Conceptual y Guía de Lectura* (Popper, Gödel, $P \neq NP$) y los criterios de contraste/contraejemplos.
+* [`index.html`](./index.html) — Portal web bilingüe (`ES / EN`) publicado en GitHub Pages, organizado en recorrido en espiral (**0. Observador → 1. Ontología → 2. Ciencia → 3. Laboratorio**), formalización desplegable (`#formalizacion` con Operador G, Popper, Gödel, $P \neq NP$ y Notas 1–7) y catálogo de DOIs (`#publicaciones`).
 * [`GLOSSARY.md`](./GLOSSARY.md) — Diccionario terminológico oficial español-inglés.
 * [`CITATION.cff`](./CITATION.cff) — Metadatos normalizados para citación académica.
-* [`docs/`](./docs) — Documentación complementaria y notas históricas de evolución.
-* [`src/`](./src) — Scripts ejecutables y *benchmarks* reproducibles en Python (incluido `benchmark_tgeo_ignicion_v5_v2.py` con lectura didáctica de utilidad y exportación a CSV bajo `CC BY-NC 4.0`)[cite: 5].
+* [`docs/`](./docs) — Documentación complementaria, notas históricas y materiales de referencia (incluido `INDEX_DOCS.md`).
+* [`src/`](./src) — Scripts ejecutables y *benchmarks* reproducibles en Python (`operium_cascade.py`, `motor_ignicion_v5.py`, `cyber_synekia_normativa.py`, `mi_star_sat_v0_3.py`, `contraste_acotacion_reajuste_v4.py` y `benchmark_tgeo_ignicion_v5_v2.py` bajo `CC BY-NC 4.0`).
 
 ---
 
 ## 4. Ecosistema Completo / Full Ecosystem
 
-* **Archivo Histórico Completo (Zenodo — Comunidad General):** [zenodo.org/communities/ignacio-lopez-villanueva](https://zenodo.org/communities/ignacio-lopez-villanueva)[cite: 5]
-* **Colección Monográfica Sistema Cian (Zenodo):** [zenodo.org/communities/corpus-ignaciano](https://zenodo.org/communities/corpus-ignaciano)[cite: 5]
-* **Archivo Exploratorio y Difusión Filosófica (PhilArchive / PhilPeople):** [philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva](https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva)[cite: 5]
+* **Archivo Histórico Completo (Zenodo — Comunidad General):** [zenodo.org/communities/ignacio-lopez-villanueva](https://zenodo.org/communities/ignacio-lopez-villanueva)
+* **Colección Monográfica Sistema Cian (Zenodo):** [zenodo.org/communities/corpus-ignaciano](https://zenodo.org/communities/corpus-ignaciano)
+* **Archivo Exploratorio y Difusión Filosófica (PhilArchive / PhilPeople):** [philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva](https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva)
 
 ---
 
-**Autor / Author:** Ignacio López Villanueva · ORCID: [`0009-0008-4817-5228`](https://orcid.org/0009-0008-4817-5228) · A Coruña, España[cite: 5].
+**Autor / Author:** Ignacio López Villanueva · ORCID: [`0009-0008-4817-5228`](https://orcid.org/0009-0008-4817-5228) · A Coruña, España.
