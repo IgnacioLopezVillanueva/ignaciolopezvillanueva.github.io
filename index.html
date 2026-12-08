@@ -40,8 +40,9 @@
     nav a:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
     main section { margin-bottom: 22px; padding: 20px; background: var(--bg-panel); border-radius: 10px; border: 1px solid var(--border); }
     main section h2 { margin: 0 0 12px; font-size: 1.22rem; }
-    ul { margin: 8px 0 0; padding-left: 18px; }
-    li { margin: 9px 0; color: var(--text-soft); }
+    main section h3 { margin: 16px 0 6px; font-size: 1.04rem; color: var(--text); }
+    ul, ol { margin: 8px 0 0; padding-left: 20px; }
+    li { margin: 8px 0; color: var(--text-soft); }
     .core-quote {
       font-size: 1.04rem;
       color: var(--text);
@@ -49,7 +50,7 @@
       padding-left: 16px;
       margin: 0 0 16px;
     }
-    .chain-box {
+    .chain-box, .formula-box {
       background: #f0f6ff;
       border: 1px solid #c6defc;
       border-radius: 8px;
@@ -80,6 +81,7 @@
     details.guide-details h3 { margin: 16px 0 6px; font-size: 1.02rem; color: var(--text); }
     .example-note { margin-top: 10px; padding: 10px 14px; background: var(--accent-soft); border-radius: 6px; font-size: 0.92rem; color: var(--text); }
     .reading-guide-list { font-size: 0.88rem; }
+    blockquote { margin: 10px 0; padding: 10px 16px; border-left: 3px solid var(--cyan); background: #f8fafc; border-radius: 0 6px 6px 0; color: var(--text); }
     pre { background: #f8fafc; border: 1px solid var(--border); border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 0.84rem; color: var(--text); }
     .copy-btn { margin-top: 6px; padding: 5px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg-panel); color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
     .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -89,7 +91,8 @@
     [data-lang="en"] { display: none; }
     body.en [data-lang="es"] { display: none; }
     body.en [data-lang="en"] { display: block; }
-    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"], body.en button[data-lang="en"] { display: inline-block; }
+    body [data-lang="es"].inline-lang, body.en [data-lang="en"].inline-lang { display: inline; }
   </style>
 </head>
 <body>
@@ -105,25 +108,140 @@
           <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
         </div>
       </div>
+
       <h1 data-lang="es">Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural</h1>
       <h1 data-lang="en">IGLV Corpus — Formal Architecture for Viability &amp; Structural Coherence</h1>
-      <p data-lang="es">Edición canónica curada y bilingüe de la obra de <strong>Ignacio López Villanueva</strong>, articulada en torno a <strong>Lo común a todo lo diferenciado</strong> (evolución de <em>Una teoría de todo. Operativa. Desde dentro</em>): ingeniería ontológica, persistencia relacional, viabilidad disipativa (<strong>Ignición</strong>), medición operativa (<strong>TGEO / Fase A</strong>) y coherencia estructural (<strong>Sistema Cian / LPAC</strong>).</p>
-      <p data-lang="en">Curated bilingual canonical edition of the work of <strong>Ignacio López Villanueva</strong>, centered on <strong>Lo común a todo lo diferenciado</strong> (evolved from <em>Una teoría de todo. Operativa. Desde dentro</em>): ontological engineering, relational persistence, dissipative viability (<strong>Ignition</strong>), operational measurement (<strong>TGEO / Phase A</strong>), and structural coherence (<strong>Cyan System / LPAC</strong>).</p>
+
+      <p data-lang="es">Edición canónica curada y bilingüe de la obra de <strong>Ignacio López Villanueva</strong>, articulada en torno a <strong>Lo común a todo lo diferenciado</strong> (evolución de <em>Una teoría de todo. Operativa. Desde dentro</em>): recorrido en espiral desde el observador encapsulado hasta el <em>Operium</em>, el criterio <strong>ECA</strong>, <strong>Ignición</strong>, <strong>Sistema Cian / LPAC</strong> y <strong>TGEO / Fase A</strong>.</p>
+      <p data-lang="en">Curated bilingual canonical edition of the work of <strong>Ignacio López Villanueva</strong>, centered on <strong>Lo común a todo lo diferenciado</strong> (evolved from <em>Una teoría de todo. Operativa. Desde dentro</em>): a spiral path from the encapsulated observer to the <em>Operium</em>, the <strong>ECA</strong> criterion, <strong>Ignition</strong>, <strong>Cyan System / LPAC</strong>, and <strong>TGEO / Phase A</strong>.</p>
+
       <nav>
-        <a href="#lectura" data-lang="es">Guía de Lectura</a><a href="#lectura" data-lang="en">Reading Guide</a>
-        <a href="#cimientos" data-lang="es">Cimientos</a><a href="#cimientos" data-lang="en">Foundations</a>
-        <a href="#ontesia" data-lang="es">Núcleo Ontésico</a><a href="#ontesia" data-lang="en">Ontesic Core</a>
-        <a href="#ignicion" data-lang="es">Ignición</a><a href="#ignicion" data-lang="en">Ignition</a>
-        <a href="#cian" data-lang="es">Sistema Cian</a><a href="#cian" data-lang="en">Cyan System</a>
-        <a href="#eca" data-lang="es">Operador ECA</a><a href="#eca" data-lang="en">ECA Operator</a>
+        <a href="#bloque-0" data-lang="es">0. Observador</a><a href="#bloque-0" data-lang="en">0. Observer</a>
+        <a href="#bloque-1" data-lang="es">1. Ontología</a><a href="#bloque-1" data-lang="en">1. Ontology</a>
+        <a href="#bloque-2" data-lang="es">2. Ciencia</a><a href="#bloque-2" data-lang="en">2. Science</a>
+        <a href="#bloque-3" data-lang="es">3. Laboratorio</a><a href="#bloque-3" data-lang="en">3. Laboratory</a>
+        <a href="#formalizacion" data-lang="es">Formalización</a><a href="#formalizacion" data-lang="en">Formalization</a>
+        <a href="#publicaciones" data-lang="es">DOIs y Catálogo</a><a href="#publicaciones" data-lang="en">DOIs &amp; Catalog</a>
+        <a href="#principio" data-lang="es">Principio</a><a href="#principio" data-lang="en">Principle</a>
         <a href="#citacion" data-lang="es">Citación</a><a href="#citacion" data-lang="en">Citation</a>
+        <a href="#nota-autor" data-lang="es">Nota del Autor</a><a href="#nota-autor" data-lang="en">Author's Note</a>
       </nav>
     </header>
 
     <main>
-      <section class="corpus-quote" aria-label="Declaración del Corpus IGLV">
-        <!-- BLOQUE ESPAÑOL -->
+      <!-- BLOQUE 0 -->
+      <section id="bloque-0" class="spiral-block">
         <div data-lang="es">
+          <h2>0. El observador encapsulado</h2>
+          <p>En la vida cotidiana solemos hablar de las cosas como si estuvieran ahí fuera tal y como las vemos, en un mundo amplio y compartido. Pero si nos detenemos a mirar cómo operamos de verdad, cada uno de nosotros funciona como un <strong>observador encapsulado</strong> dentro de su propio margen de percepción, comprensión y actuación: como un <em>ignacio</em>, un <em>pablino</em>, un <em>paulino</em> o un <em>kevin</em>, cada cual operando desde su propia cápsula.</p>
+          <p>Para notar esa frontera basta una prueba sencilla: no tienes una lata real dentro de la cabeza, sino una imagen mental suya, una representación simbólica, interpretativa y singular de lo que cruza tu límite. El entorno actúa sobre ti y tú respondes desde dentro.</p>
+          <p>Desde ese punto de partida —y con la honestidad intelectual de distinguir siempre entre intuición conceptual, modelo formal y prueba empírica— este proyecto aborda <strong>Lo común a todo lo diferenciado</strong>: cómo se sostiene lo que existe y actúa en un sistema del que formamos parte.</p>
+        </div>
+
+        <div data-lang="en">
+          <h2>0. The Encapsulated Observer</h2>
+          <p>In everyday life we tend to speak of things as if they were out there just as we see them, inside a broad, shared world. Yet if we pause to look at how we actually operate, each of us functions as an <strong>encapsulated observer</strong> within a bounded margin of perception, comprehension, and action: like an <em>ignacio</em>, a <em>pablino</em>, a <em>paulino</em>, or a <em>kevin</em>, each operating from their own capsule.</p>
+          <p>To notice that boundary, a simple check suffices: you do not have an actual tin can inside your head, but rather a mental image of it—a singular, symbolic, interpretive representation of whatever crosses your limit. The environment acts upon you and you respond from within.</p>
+          <p>From that starting point—and with the intellectual honesty to always distinguish conceptual intuition, formal model, and empirical test—this project addresses <strong>What Is Common to Everything Differentiated</strong>: how what exists and acts sustains itself within a system of which we are part.</p>
+        </div>
+      </section>
+      <!-- BLOQUE 1 -->
+      <section id="bloque-1" class="spiral-block">
+        <div data-lang="es">
+          <h2>1. Ontología: ¿Qué es, qué existe y qué hace todo esto?</h2>
+          <p>Si soy un observador acotado que no tiene una lata real dentro de la cabeza, sino una imagen mental suya, y es desde dentro desde donde opero —construyendo una representación singular, simbólica, interpretativa y subjetiva (o <em>qualia</em>) de lo que cruza mi frontera—, entonces me relaciono con algo exterior, pero es mi propia interacción con ello la que determina la impresión que formo. <strong>Siendo esto así —y comprobable en nuestra propia experiencia—, ¿qué tiene que pasar más allá de mi frontera para que existamos tanto yo como todo lo demás?</strong></p>
+
+          <h3>¿Qué es «todo» esto?</h3>
+          <p>La realidad no es ni un bloque terminado ni una colección de piezas fijas. En su base hay un campo abierto de posibilidad previa —lo que aquí llamamos el <em><strong>Operium</strong></em>—, un espacio generativo no clausurado de antemano, pero donde tampoco vale «todo». Es el suelo fértil del que puede surgir cualquier diferencia. Dicho de otro modo: <strong>las cosas tienen que «poder ser» antes de manifestarse como «siendo».</strong> Esa posibilidad condicionada es el requisito previo de toda existencia. Es lo que acabamos interpretando como «lógico» y consistente ahí fuera: <strong>cuando algo está causado por algo, es real; por eso, solo la verdad —aquello que tiene soporte causal efectivo— logra sostenerse en el tiempo</strong>.</p>
+
+          <h3>¿Qué «es» en todo esto?</h3>
+          <p>Cuando algo da ese salto —dejando de ser mera posibilidad para actualizarse como realidad efectiva—, aparecen unidades concretas que logran separarse del fondo y sostenerse en el tiempo sin deshacerse. Todo lo que «es» operando en el presente —desde una partícula o una célula hasta un pensamiento o una red eléctrica— cumple tres condiciones mínimas de viabilidad (<strong>criterio ECA</strong>):</p>
+          <ul>
+            <li><strong>Estructura (E):</strong> Un soporte físico o lógico que le da consistencia.</li>
+            <li><strong>Coherencia (C):</strong> Una regla interna o cohesión que evita que se disperse o contradiga.</li>
+            <li><strong>Acción (A):</strong> Capacidad real —activa o latente— para responder y relacionarse con su entorno.</li>
+          </ul>
+
+          <h3>¿Qué «hace» todo esto? ¿Qué causa conlleva? ¿Qué implica?</h3>
+          <p>Lo que existe no es estático; se actualiza de continuo. Como todas las unidades viables (<strong>ECAs</strong>) operan a la vez, el despliegue de sus respectivas capacidades de <strong>Acción (A)</strong> sobre el entorno se traduce en una <strong>actualización recursiva constante</strong>, transformando el estado anterior en uno nuevo (<strong>Principio G</strong>). De ello se desprenden tres implicaciones directas:</p>
+          <ol>
+            <li><strong>El presente está condicionado por el pasado</strong>, mientras el futuro permanece como un horizonte abierto de posibilidades.</li>
+            <li><strong>Nadie tiene control absoluto, y cada actualización es única e irrepetible:</strong> igual que los genes fijan una predisposición interna pero el resultado real depende de cómo se crucen con un entorno exterior que no controlamos, intervenir en un sistema nunca garantiza fijar su desenlace. Como ocurre al tirar los dados, cada resultado es una <strong>resultante acoplada</strong> entre la estructura previa, nuestra intervención y las condiciones cambiantes del entorno, haciendo que cada actualización recursiva sea singular e irrepetible. <strong>Eso no impide «entrenar la muñeca» ni aprender cada vez más sobre las incontables variables que condicionan cómo «bailan los dados»; simplemente descarta el dominio total. Podemos operar con mayor precisión, pero nunca bajo control absoluto.</strong></li>
+            <li><strong>Tomar nuestra cápsula local por la totalidad</strong> es un error de escala.</li>
+          </ol>
+        </div>
+        <div data-lang="en">
+          <h2>1. Ontology: What Is It, What Exists, and What Does All of This Do?</h2>
+          <p>If I am a bounded observer who does not hold a physical tin can inside my head, but rather a mental image of it, and if I operate from within—building a singular, symbolic, interpretive, and subjective representation (or <em>qualia</em>) of whatever crosses my boundary—then I relate to something external, yet my own interaction with it shapes the impression I form. <strong>Given this—and verifiable in our own experience—what must happen beyond my boundary for both me and everything else to exist?</strong></p>
+
+          <h3>What Is "All" of This?</h3>
+          <p>Reality is neither a finished block nor a collection of fixed parts. At its base lies an open field of prior possibility—what we call here the <em><strong>Operium</strong></em>—a generative space not closed in advance, yet not a place where "anything goes." It is the fertile ground from which any distinction can emerge. Put simply: <strong>things must "be able to be" before manifesting as "being."</strong> That conditioned possibility is the prerequisite of all existence. It is what we end up interpreting as "logical" and consistent out there: <strong>when something is caused by something, it is real; therefore, only truth—that which has effective causal support—can sustain itself over time</strong>.</p>
+
+          <h3>What "Is" Within All of This?</h3>
+          <p>When something makes that leap—moving from mere possibility to effective actualization—concrete units emerge that manage to separate from the background and persist over time without dissolving. Everything that "is" operating in the present—from a particle or a cell to a thought or a power grid—satisfies three minimal viability conditions (the <strong>ECA criterion</strong>):</p>
+          <ul>
+            <li><strong>Structure (E):</strong> A physical or logical support that gives it consistency.</li>
+            <li><strong>Coherence (C):</strong> An internal rule or cohesion that prevents it from dispersing or contradicting itself.</li>
+            <li><strong>Action (A):</strong> Real capacity—active or latent—to respond and relate to its environment.</li>
+          </ul>
+
+          <h3>What Does All of This "Do"? What Causation Does It Carry? What Does It Imply?</h3>
+          <p>What exists is not static; it updates continuously. Because all viable units (<strong>ECAs</strong>) operate simultaneously, the deployment of their respective <strong>Action (A)</strong> capacities upon the environment translates into <strong>constant recursive updating</strong>, transforming the prior state into a new one (<strong>Principle G</strong>). Three direct implications follow:</p>
+          <ol>
+            <li><strong>The present is conditioned by the past</strong>, while the future remains an open horizon of possibilities.</li>
+            <li><strong>No one holds absolute control, and each update is unique and unrepeatable:</strong> just as genes set an internal predisposition while the actual outcome depends on how they intersect with an external environment we do not control, intervening in a system never guarantees fixing its outcome. Just as when rolling dice, each result is a <strong>coupled resultant</strong> between prior structure, our intervention, and changing environmental conditions, making every recursive update singular and unrepeatable. <strong>That does not prevent "training the wrist" or learning ever more about the countless variables that condition how "the dice dance"; it simply rules out total mastery. We can operate with greater precision, yet never under absolute control.</strong></li>
+            <li><strong>Mistaking our local capsule for the whole</strong> is a scale error.</li>
+          </ol>
+        </div>
+      </section>
+      <!-- BLOQUE 2 -->
+      <section id="bloque-2" class="spiral-block">
+        <div data-lang="es">
+          <h2>2. Ciencia: ¿Cómo se mide y se contrasta todo esto?</h2>
+          <p>Pasar de la intuición ontológica al contraste científico exige no confundir un marco generativo con un teorema cerrado ni tomar un parámetro de intervención por la totalidad del sistema. Aquí entran el <strong>criterio/operador ECA</strong>, <strong>TGEO</strong>, <strong>Sistema Cian / LPAC</strong>, <strong>Ignición</strong> y <strong>Fase A</strong>: cada pieza acota cómo observar, medir y poner a prueba la viabilidad sin perder de vista los límites de control.</p>
+          <ul>
+            <li><strong>Medición operativa y regímenes de observabilidad (TGEO / ECA):</strong> Se evalúan Estructura (<em>E</em>), Coherencia (<em>C</em>) y Acción (<em>A</em>) con consistencia dimensional ([<em>A</em>] = [<em>E</em>]), distinguiendo observabilidad en <em>caja negra</em> (<em>C</em><sub>eff</sub> = <em>A</em>/<em>E</em>) y <em>caja blanca</em> (<em>A</em><sub>viable</sub> = <em>C</em> &middot; <em>E</em>), además de la constancia del corte (<em>distinctum constans</em>) entre tramos y capas anidadas.</li>
+            <li><strong>Coherencia estructural y regulación (Sistema Cian / LPAC / MI*):</strong> Se analiza cómo un sistema sostiene su banda estable frente a perturbaciones y fricción sin colapsar en zonas de degradación, incluso cuando existen tensiones o contradicciones locales.</li>
+            <li><strong>Dinámica disipativa, horizonte de colapso y reajuste (Ignición / Fase A):</strong> Mediante simulaciones controladas y contraste Monte Carlo (como en <em>Fase A</em>), se estima la degradación, el horizonte de colapso (<em>t*</em>), la irreversibilidad acotada (&Omega;<sub>irr</sub>) y el efecto del reajuste (<code>_metacierre</code>) frente a su coste (<code>reg_cost</code>), siempre como laboratorio previo a cualquier contraste empírico externo.</li>
+          </ul>
+        </div>
+
+        <div data-lang="en">
+          <h2>2. Science: How Is All of This Measured and Tested?</h2>
+          <p>Moving from ontological intuition to scientific scrutiny requires never conflating a generative framework with a closed theorem, nor mistaking an intervention parameter for the whole system. Here come the <strong>ECA criterion/operator</strong>, <strong>TGEO</strong>, <strong>Cyan System / LPAC</strong>, <strong>Ignition</strong>, and <strong>Phase A</strong>: each piece bounds how viability is observed, measured, and stress-tested while keeping control limits in view.</p>
+          <ul>
+            <li><strong>Operational measurement &amp; observability regimes (TGEO / ECA):</strong> Structure (<em>E</em>), Coherence (<em>C</em>), and Action (<em>A</em>) are evaluated with dimensional consistency ([<em>A</em>] = [<em>E</em>]), distinguishing <em>black-box</em> observability (<em>C</em><sub>eff</sub> = <em>A</em>/<em>E</em>) and <em>white-box</em> observability (<em>A</em><sub>viable</sub> = <em>C</em> &middot; <em>E</em>), alongside cut constancy (<em>distinctum constans</em>) across slices and nested layers.</li>
+            <li><strong>Structural coherence &amp; regulation (Cyan System / LPAC / MI*):</strong> Examines how a system sustains a stable operating band under perturbation and friction without collapsing into degradation zones, even amid local tensions or contradictions.</li>
+            <li><strong>Dissipative dynamics, collapse horizon &amp; readjustment (Ignition / Phase A):</strong> Through controlled simulations and Monte Carlo benchmarks (as in <em>Phase A</em>), degradation, collapse horizon (<em>t*</em>), bounded irreversibility (&Omega;<sub>irr</sub>), and the effect of readjustment (<code>_metacierre</code>) versus cost (<code>reg_cost</code>) are estimated—always as a preliminary step before any external empirical testing.</li>
+          </ul>
+        </div>
+      </section>
+      <!-- BLOQUE 3 -->
+      <section id="bloque-3" class="spiral-block">
+        <div data-lang="es">
+          <h2>3. Laboratorio y contraste: ¿Dónde está el código, los datos y la prueba?</h2>
+          <p>Todo el andamiaje teórico se contrasta en experimentos reproducibles en Python (<code>src/</code>), documentos técnicos y archivos de referencia (<code>docs/</code>), y depósitos permanentes en Zenodo y PhilArchive.</p>
+          <ul>
+            <li><strong>Simulaciones y benchmarks en <code>src/</code>:</strong> <code>operium_cascade.py</code>, <code>motor_ignicion_v5.py</code>, <code>cyber_synekia_normativa.py</code>, <code>mi_star_sat_v0_3.py</code>, <code>contraste_acotacion_reajuste_v4.py</code> y <code>benchmark_tgeo_ignicion_v5_v2.py</code> (licencia <code>CC BY-NC 4.0</code> y exportación a <code>resultados_fase_a_v2.csv</code>).</li>
+            <li><strong>Documentos y notas en <code>docs/</code> y repositorio:</strong> <a href="./GLOSSARY.md"><code>GLOSSARY.md</code></a>, <a href="./CITATION.cff"><code>CITATION.cff</code></a>, <a href="./README.md"><code>README.md</code></a> y los materiales reunidos en <code>docs/</code> (incluyendo <code>INDEX_DOCS.md</code>).</li>
+            <li><strong>Criterios de falsabilidad y contraejemplos:</strong> el marco queda expuesto a contraste mediante condiciones claras que lo refutarían o delimitarían su alcance—como un sistema con persistencia verificable sin soporte (E), coherencia interna (C) ni capacidad de acción (A); un observador o controlador que fije salidas exactas sin coste ni acoplamiento pese a perturbaciones; un estado operativo totalmente independiente de su historial y sin acotación; o resultados empíricos/de simulación que contradigan sistemáticamente las predicciones de los modelos del Corpus.</li>
+          </ul>
+        </div>
+
+        <div data-lang="en">
+          <h2>3. Laboratory &amp; Contrast: Where Are the Code, Data, and Tests?</h2>
+          <p>All theoretical scaffolding is stress-tested through reproducible Python experiments (<code>src/</code>), technical documents and reference notes (<code>docs/</code>), and permanent archives on Zenodo and PhilArchive.</p>
+          <ul>
+            <li><strong>Simulations &amp; benchmarks in <code>src/</code>:</strong> <code>operium_cascade.py</code>, <code>motor_ignicion_v5.py</code>, <code>cyber_synekia_normativa.py</code>, <code>mi_star_sat_v0_3.py</code>, <code>contraste_acotacion_reajuste_v4.py</code>, and <code>benchmark_tgeo_ignicion_v5_v2.py</code> (<code>CC BY-NC 4.0</code> license and CSV export to <code>resultados_fase_a_v2.csv</code>).</li>
+            <li><strong>Documents &amp; notes in <code>docs/</code> and repository:</strong> <a href="./GLOSSARY.md"><code>GLOSSARY.md</code></a>, <a href="./CITATION.cff"><code>CITATION.cff</code></a>, <a href="./README.md"><code>README.md</code></a>, and the materials collected under <code>docs/</code> (including <code>INDEX_DOCS.md</code>).</li>
+            <li><strong>Falsifiability criteria &amp; counterexamples:</strong> the framework is open to test through explicit conditions that would refute or bound its scope—such as a system with verifiable persistence lacking structure (E), internal coherence (C), or action capacity (A); an observer or controller fixing exact outputs deterministically with zero cost or coupling despite perturbations; an operational state completely independent of history and bounding; or empirical/simulation results that systematically contradict predictions from Corpus models.</li>
+          </ul>
+        </div>
+      </section>
+      <!-- FORMALIZACIÓN DESPLEGABLE -->
+      <section id="formalizacion">
+        <div data-lang="es">
+          <h2>Formalización, Marco Metodológico y Referencias de Notas (1–7)</h2>
           <div class="core-quote">
             <p style="margin:0;">«El Corpus IGLV aborda la <strong>realidad operativa</strong> (el dominio acotado de lo existente que persiste y actúa ante un observador)<sup>1</sup> como un sistema relacionado<sup>2</sup>, generativo y complejo ante el observador<sup>3</sup> —emergente del propio sistema— que opera por actualización recursiva de causalidad subyacente desde el <em>Operium</em><sup>4</sup>: el espacio generativo no clausurado que sustenta la posibilidad previa a la actualización efectiva (sin clausura fija a priori ni equivalencia trivial a "todo vale"), del cual se extraen o delimitan, mediante diferenciación y acotación<sup>5</sup>, unidades que satisfacen el criterio funcional <strong>ECA</strong><sup>6</sup> (Estructura o soporte, Coherencia o regla interna, y capacidad consecuente, latente o activa, de Acción)», por lo que el presente es una acotación condicionada por el pasado, y el futuro un horizonte abierto de posibilidades<sup>7</sup>.</p>
           </div>
@@ -133,77 +251,41 @@
             Operium &nbsp;──▶&nbsp; &#8631; 1.ª ECA (1.ª diferencia) &nbsp;──▶&nbsp; &#8631; ECAs &nbsp;──▶&nbsp; &#8631; Observador
           </div>
 
-          <!-- DESPLEGABLE 1 -->
           <details class="guide-details">
-            <summary>1. Declaraciones fuertes, implicaciones y caso límite (el azar)</summary>
+            <summary>Desplegar Operador G, Popper, Gödel, P ≠ NP, Estratificación y Notas (1–7)</summary>
 
-            <h3>Declaraciones fuertes y novedades del marco</h3>
+            <h3>1. Del <em>Operium</em> al Operador Relacional G</h3>
             <ul>
-              <li><strong>Inmanencia y emergencia del observador:</strong> El observador no inspecciona el sistema desde un exterior absoluto; emerge dentro de él y su corte o parámetro de actuación forma parte de la actualización recursiva.</li>
-              <li><strong>Presente como acotación condicionada:</strong> Lo que opera en el presente no es una totalidad cerrada ni un dato neutral, sino una acotación viable condicionada por el pasado sobre un horizonte abierto.</li>
-              <li><strong>ECA como criterio funcional de viabilidad:</strong> La persistencia operativa de una unidad se evalúa por la articulación de Estructura (soporte/componentes), Coherencia (consistencia interna de regla) y Acción (capacidad de transformación latente o activa). Si falta o se degrada un eje, la viabilidad operativa se compromete: sin soporte estructural (E) no hay sustrato sostenido; sin coherencia interna (C) la dinámica se dispersa o contradice; sin capacidad de acción (A) no hay acoplamiento ni respuesta efectiva.</li>
-              <li><strong>Resultante acoplada y límite de control:</strong> Intervenir sobre el sistema no equivale a fijar unilateralmente el desenlace; el resultado es una resultante acoplada entre la intervención/corte del observador y la causalidad y restricciones del sistema.</li>
+              <li><strong>Fase 0 (<em>Operium</em>):</strong> Espacio generativo no clausurado previo a las entidades, restricciones o leyes activas de un régimen determinado.</li>
+              <li><strong>Evento de Corte:</strong> En un espacio amplio de configuraciones posibles sin clausura fija, la ausencia permanente de distinción es solo una configuración entre muchas; bajo las condiciones del modelo, la aparición de una primera distinción activa el proceso.</li>
+              <li><strong>Fase 1 (Principio G):</strong> Con la primera diferenciación (1.ª ECA) se instaura una distinción o agente (<em>a</em>) en un dominio o contexto (<em>b</em>) y se articula la sintaxis relacional mínima:</li>
             </ul>
-
-            <h3>Implicaciones operativas</h3>
-            <ul>
-              <li>El futuro, como horizonte abierto de posibilidades, no equivale a caos sin ley: permanece condicionado por la posibilidad previa y por las restricciones y coherencia causal subyacentes.</li>
-              <li>Tomar la acotación presente o una escala local por la totalidad del sistema constituye un error de escala.</li>
-              <li>La distinción entre <em>postulado/hipótesis</em>, <em>modelo formal o simulación</em> y <em>medición/contraste</em> es obligatoria para no confundir un marco generativo con un teorema cerrado.</li>
-            </ul>
-
-            <div class="example-note">
-              <strong>Caso límite de ejemplo (el azar):</strong> Estructura con coherencia no controlada ni gobernada en la escala del operador. Los dados abren un espacio acotado de configuraciones posibles (estructura y condiciones físicas), pero la salida concreta no está bajo control unívoco del operador. Las leyes y restricciones subyacentes siguen operando en su régimen, y el desenlace emerge como una resultante acoplada entre la dinámica del sistema y la intervención/lanzamiento del observador.
+            <div class="formula-box">
+              <span class="chain-label">Operador Relacional G</span>
+              G : &forall;a &isin; b &rArr; exec(c &rarr; d)
             </div>
-          </details>
+            <p>«Para todo <strong>a</strong> (agente/elemento) en <strong>b</strong> (contexto/dominio), ejecuta <strong>c</strong> (transformación) sobre <strong>d</strong> (sustrato receptor)». Lectura ECA: <strong>a</strong> y <strong>b</strong> aportan la <strong>Estructura</strong>; la implicación (<em>&forall;a &isin; b &rArr;</em>) expresa la <strong>Coherencia</strong>; y la ejecución (<em>c &rarr; d</em>) representa la <strong>Acción</strong>, con retorno recursivo (<em>d &rarr; b'</em>).</p>
 
-          <!-- DESPLEGABLE 2 -->
-          <details class="guide-details">
-            <summary>2. Diálogo y contraste con otros marcos (Benchmark conceptual)</summary>
+            <h3>2. Ampliación operativa frente a Popper, Gödel y P ≠ NP</h3>
             <ul>
-              <li><strong>Ontología clásica del ser estático y sustancialismo:</strong> Frente a sustancias cerradas o esencias fijas previas a toda relación, aquí la realidad operativa se trata como actualización recursiva y acotación desde un espacio generativo no clausurado, evaluada bajo el criterio funcional ECA.</li>
-              <li><strong>Realismo ingenuo y observador externo:</strong> Donde se presupone un observador separado contemplando el mundo desde fuera, este marco sitúa un observador emergente e implicado en el sistema, sujeto a escala, recorte y límite de control.</li>
-              <li><strong>Límites formales clásicos (Gödel, Tarski, Popper):</strong> En lugar de pretender refutar o anular teoremas dentro de su dominio formal discreto, se busca ampliar y precisar cómo un sistema acotado gestiona viabilidad, cierre operativo y contraste bajo incertidumbre.</li>
-              <li><strong>Cibernética de segundo orden y teoría de sistemas (Ashby, Von Foerster, Luhmann, Spencer-Brown):</strong> Dialoga con la distinción, la clausura operativa y la variedad requerida, aportando el anclaje en el <em>Operium</em>, la extracción por acotación, el criterio ECA y los límites explícitos de control.</li>
-              <li><strong>Determinismo estricto vs. azar absoluto:</strong> Frente al determinismo que ignora el margen acotado y la indeterminación del corte, y frente al azar absoluto que niega toda estructura o restricción subyacente, el marco modela la resultante acoplada entre causalidad del sistema e intervención del observador.</li>
-            </ul>
-          </details>
-
-          <!-- DESPLEGABLE 3 -->
-          <details class="guide-details">
-            <summary>3. Criterios de falsabilidad y contraejemplos (puesta a prueba del marco)</summary>
-            <p style="font-size:0.92rem; color:var(--text-soft); margin:8px 0;">Para someter el marco a contraste real y evitar blindajes retóricos, estos son los contraejemplos —formales, empíricos o de simulación— que lo refutarían o acotarían su alcance:</p>
-            <ul>
-              <li><strong>Contraejemplo contra el filtro ECA:</strong> Exhibir un sistema o fenómeno que mantenga persistencia operativa estable y verificable en el tiempo careciendo por completo de soporte estructural (E), de coherencia interna (C) o de capacidad de acción (A, latente o activa), sin truco de escala ni redefinición <em>ad hoc</em>.</li>
-              <li><strong>Contraejemplo contra la resultante acoplada y el límite de control:</strong> Demostrar un caso real o simulado donde un observador o controlador interno fije salidas exactas de forma determinista y sin coste ni acoplamiento, a pesar de perturbaciones no observables del entorno o restricciones de acoplamiento.</li>
-              <li><strong>Contraejemplo contra la actualización recursiva y la acotación:</strong> Mostrar un proceso operativo cuyo estado presente sea totalmente independiente de cualquier condición o historial previo y que sostenga estabilidad sin requerir acotación ni reajuste.</li>
-              <li><strong>Contraejemplo empírico o de simulación:</strong> Obtener mediciones o resultados de simulación que contradigan sistemáticamente las predicciones de degradación, margen de viabilidad o acotación formuladas por los modelos del Corpus (como <code>Ignición</code>, <code>TGEO</code> o <code>Fase A</code>).</li>
-            </ul>
-          </details>
-
-          <!-- DESPLEGABLE 4 -->
-          <details class="guide-details">
-            <summary>4. Fundamento Ontológico (Principio G), alcance de pruebas y notas (1–7)</summary>
-            <h3>Del <em>Operium</em> al Operador Relacional G (Hipótesis y formalización inicial)</h3>
-            <ul>
-              <li><strong>Fase 0 (<em>Operium</em> — postulado generativo):</strong> Espacio generativo no clausurado previo a las entidades, restricciones o leyes activas de un régimen determinado.</li>
-              <li><strong>Evento de Corte (hipótesis de diferenciación):</strong> En un espacio amplio de configuraciones posibles sin clausura fija, la ausencia permanente de distinción es solo una configuración entre muchas; bajo las condiciones del modelo, la aparición de una primera distinción activa el proceso.</li>
-              <li><strong>Fase 1 (co-originariedad del Principio G):</strong> Con la primera diferenciación (1.ª ECA) se instaura una distinción/entidad (<em>a</em>) en un dominio o contexto (<em>b</em>) y se articula la sintaxis relacional mínima:</li>
+              <li><strong>Verdad contextual frente a Popper:</strong> Evalúa la validez como viabilidad operativa dentro de un régimen acotado (<code>Contexto 1.0</code>), reformulable al mutar las condiciones o ampliar la resolución (<code>Contexto 2.0</code>), sin anular el falsacionismo clásico en su dominio.</li>
+              <li><strong>Profundidad generativa frente a Gödel:</strong> Reconoce la persistencia de un resto y acota un dominio de exploración con resolución operativa pendiente mediante ajuste dinámico, sin invalidar los teoremas de incompletitud en sistemas formales discretos.</li>
+              <li><strong>Cierre no es completitud matemática absoluta:</strong> La clausura operativa delimita las reglas y márgenes para sostener estabilidad dentro de una frontera acotada, sin pretender abarcar la totalidad sin resto en sentido formal absoluto.</li>
+              <li><strong>Complejidad computacional (P &ne; NP como ley de diseño):</strong> Asume la asimetría entre verificar y descubrir, organizando el estado mediante reducción de fricción y descomposición incremental en dominios estructurados (como en <code>MI*-SAT v0.3</code>), sin violar los límites en espacios puramente aleatorios.</li>
             </ul>
             <div class="example-note">
-              <strong>Operador Relacional G:</strong> <code>G : &forall;a &isin; b &rArr; exec(c &rarr; d)</code><br>
-              «Para todo <strong>a</strong> (agente/elemento) en <strong>b</strong> (contexto/dominio), ejecuta <strong>c</strong> (transformación) sobre <strong>d</strong> (sustrato receptor)».<br>
-              <em>Lectura ECA como criterio funcional:</em> <strong>a</strong> y <strong>b</strong> aportan la <strong>Estructura</strong>; la regla condicional (<em>&forall;a &isin; b &rArr;</em>) expresa la <strong>Coherencia</strong>; y la ejecución (<em>c &rarr; d</em>) representa la <strong>Acción</strong>, con retorno recursivo (<em>d &rarr; b'</em>).
+              <strong>Ejemplo operativo (la paradoja del mentiroso):</strong> Ante <em>«todos los cretenses son mentirosos»</em>, el bloqueo autorreferencial se disuelve al atender al emisor y su contexto (<em>«¿tú eres cretense?»</em>), convirtiendo la paradoja en información diagnóstica sobre el límite y la fiabilidad de la fuente.
             </div>
 
-            <h3>Alcance de las pruebas en el Corpus</h3>
+            <h3>3. Estratificación de Referencia</h3>
             <ul>
-              <li><strong>Postulados e hipótesis:</strong> Definen el marco conceptual y las condiciones de partida (<em>Operium</em>, diferenciación, acotación, criterio ECA).</li>
-              <li><strong>Modelos formales y simulaciones:</strong> Exploran reglas, invariantes y dinámicas en entornos acotados o sintéticos (por ejemplo, simulaciones de viabilidad, reajuste y contraste Monte Carlo).</li>
-              <li><strong>Mediciones y aplicaciones:</strong> Evalúan métricas operativas de Estructura, Coherencia y Acción en sistemas concretos o casos de prueba bajo sus límites declarados.</li>
+              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Estrato 1 (Génesis y Extracción):</strong> Marco teórico base (Ignición)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Estrato 1 (Arquitectura):</strong> El Operium y la Cascada de Extracción</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Estrato 2 (Invariantes):</strong> Iteraciones de código v5, v6 y v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Estrato 3 (Dinámica Disipativa):</strong> Motor Ignición v5 sin subsidio externo</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
             </ul>
 
-            <h3>Anclaje de notas (1–7) en el Corpus</h3>
+            <h3>4. Anclaje de Notas (1–7) en el Corpus</h3>
             <ul class="reading-guide-list">
               <li><strong>1. Realidad operativa:</strong> Dominio acotado de persistencia y operación — <a href="https://doi.org/10.5281/zenodo.23458503" target="_blank">Persistencia</a> y tratado consolidado <em>Ignición</em>.</li>
               <li><strong>2. Sistema relacionado:</strong> Principio G (<code>&forall;a &isin; b &rArr; exec(c &rarr; d)</code>), sintaxis relacional mínima tras la primera distinción.</li>
@@ -215,9 +297,8 @@
             </ul>
           </details>
         </div>
-
-        <!-- ENGLISH BLOCK -->
         <div data-lang="en">
+          <h2>Formalization, Methodological Framework &amp; Reference Notes (1–7)</h2>
           <div class="core-quote">
             <p style="margin:0;">«The IGLV Corpus addresses <strong>operational reality</strong> (the bounded domain of what exists that persists and acts before an observer)<sup>1</sup> as a relational<sup>2</sup>, generative, and complex system before the observer<sup>3</sup> —emergent from the system itself— operating via recursive updates of underlying causality from the <em>Operium</em><sup>4</sup>: the non-closed generative space sustaining prior possibility before effective actualization (without fixed prior closure or trivial equivalence to "anything goes"), from which units satisfying the functional <strong>ECA</strong> criterion<sup>6</sup> (Structure or support, Coherence or internal rule, and consequent —latent or active— capacity for Action) are extracted or delimited through differentiation and bounding<sup>5</sup>», so that the present is a bounding conditioned by the past, and the future is an open horizon of possibilities<sup>7</sup>.</p>
           </div>
@@ -228,71 +309,40 @@
           </div>
 
           <details class="guide-details">
-            <summary>1. Core Claims, Implications &amp; Limit Case (Chance)</summary>
-            <h3>Core Claims &amp; Framework Novelties</h3>
-            <ul>
-              <li><strong>Immanence and emergence of the observer:</strong> The observer does not inspect the system from an absolute outside; it emerges within it and its cut or actuation parameter participates in recursive updating.</li>
-              <li><strong>Present as conditioned bounding:</strong> What operates in the present is neither a closed totality nor a neutral given, but a viable bounding conditioned by the past over an open horizon.</li>
-              <li><strong>ECA as a functional viability criterion:</strong> Operational persistence of a unit is evaluated through Structure (support/components), Coherence (internal rule consistency), and Action (latent or active transformation capacity). If an axis breaks or degrades, operational viability is compromised: without structural support (E) there is no sustained substrate; without internal coherence (C) dynamics disperse or conflict; without action capacity (A) there is no effective coupling or response.</li>
-              <li><strong>Coupled resultant and control limit:</strong> Intervening in the system does not equate to unilaterally fixing outcomes; results emerge as a coupled resultant between observer intervention/cut and system causality and constraints.</li>
-            </ul>
+            <summary>Expand Operator G, Popper, Gödel, P ≠ NP, Stratification &amp; Notes (1–7)</summary>
 
-            <h3>Operational Implications</h3>
+            <h3>1. From <em>Operium</em> to Relational Operator G</h3>
             <ul>
-              <li>The future, as an open horizon of possibilities, does not mean lawless chaos: it remains conditioned by prior possibility and underlying causal/logical constraints.</li>
-              <li>Mistaking the present bounding or a local scale for the whole system is a scale error.</li>
-              <li>Separating <em>postulate/hypothesis</em>, <em>formal model or simulation</em>, and <em>measurement/testing</em> is essential so a generative framework is never conflated with a closed theorem.</li>
+              <li><strong>Phase 0 (<em>Operium</em>):</strong> Non-closed generative space prior to entities, constraints, or active laws of a given regime.</li>
+              <li><strong>Cut Event:</strong> Within a wide space of possible configurations without fixed closure, permanent absence of distinction is just one configuration among many; under model conditions, a first distinction initiates the process.</li>
+              <li><strong>Phase 1 (Principle G):</strong> With the first differentiation (1st ECA), a distinction or agent (<em>a</em>) is established within a domain or context (<em>b</em>), articulating minimal relational syntax:</li>
             </ul>
-
-            <div class="example-note">
-              <strong>Limit-case example (chance):</strong> Structure with coherence uncontrolled or ungoverned at the operator's scale. Dice open a bounded space of possible configurations (structure and physical conditions), yet the concrete outcome is not under the operator's unilateral control. Underlying laws and constraints continue operating in their regime, and the outcome emerges as a coupled resultant between system dynamics and observer intervention/throw.
+            <div class="formula-box">
+              <span class="chain-label">Relational Operator G</span>
+              G : &forall;a &isin; b &rArr; exec(c &rarr; d)
             </div>
-          </details>
+            <p>"For every <strong>a</strong> (agent/element) in <strong>b</strong> (context/domain), execute <strong>c</strong> (transformation) on <strong>d</strong> (receiving substrate)." ECA reading: <strong>a</strong> and <strong>b</strong> provide <strong>Structure</strong>; the conditional (<em>&forall;a &isin; b &rArr;</em>) expresses <strong>Coherence</strong>; and execution (<em>c &rarr; d</em>) represents <strong>Action</strong>, with recursive return (<em>d &rarr; b'</em>).</p>
 
-          <details class="guide-details">
-            <summary>2. Dialogue &amp; Contrast with Other Frameworks (Conceptual Benchmark)</summary>
+            <h3>2. Operational Extension vs. Popper, Gödel &amp; P ≠ NP</h3>
             <ul>
-              <li><strong>Classical ontology of static being &amp; substantialism:</strong> Rather than closed substances or fixed essences prior to relation, operational reality is treated here as recursive update and bounding from a non-closed generative space, evaluated under the functional ECA criterion.</li>
-              <li><strong>Naive realism &amp; external observer:</strong> Where a detached observer is assumed to view the world from outside, this framework posits an emergent observer embedded in the system, subject to scale, bounding, and control limits.</li>
-              <li><strong>Classical formal limits (Gödel, Tarski, Popper):</strong> Rather than claiming to refute or invalidate theorems within their discrete formal domains, this work seeks to extend and sharpen how a bounded system manages viability, operational closure, and testing under uncertainty.</li>
-              <li><strong>Second-order cybernetics &amp; systems theory (Ashby, Von Foerster, Luhmann, Spencer-Brown):</strong> Engages closely with distinction, operational closure, and requisite variety, adding grounding in the <em>Operium</em>, extraction by bounding, the ECA criterion, and explicit control limits.</li>
-              <li><strong>Strict determinism vs. pure randomness:</strong> Between determinism ignoring bounded margins and cut indeterminacy, and pure randomness denying underlying structure or constraints, the model locates the coupled resultant between system causality and observer intervention.</li>
-            </ul>
-          </details>
-
-          <details class="guide-details">
-            <summary>3. Falsifiability Criteria &amp; Counterexamples (Stress-Testing the Framework)</summary>
-            <p style="font-size:0.92rem; color:var(--text-soft); margin:8px 0;">To subject the framework to real scrutiny and avoid rhetorical insulation, these are the counterexamples —formal, empirical, or simulation-based— that would refute it or bound its scope:</p>
-            <ul>
-              <li><strong>Counterexample against the ECA filter:</strong> Exhibiting a system or phenomenon sustaining verifiable operational persistence over time while completely lacking structural support (E), internal coherence (C), or action capacity (A, latent or active), without scale tricks or <em>ad hoc</em> redefinition.</li>
-              <li><strong>Counterexample against the coupled resultant and control limit:</strong> Demonstrating a real or simulated case where an internal observer or controller fixes exact outputs deterministically and without cost or coupling despite unobservable environmental perturbations or coupling constraints.</li>
-              <li><strong>Counterexample against recursive update and bounding:</strong> Showing an operational process whose present state is completely independent of prior conditions or history and sustains stability without bounding or readjustment.</li>
-              <li><strong>Empirical or simulation counterexample:</strong> Obtaining measurements or simulation outcomes that systematically contradict degradation, viability-margin, or bounding predictions formulated by Corpus models (such as <code>Ignition</code>, <code>TGEO</code>, or <code>Phase A</code>).</li>
-            </ul>
-          </details>
-
-          <details class="guide-details">
-            <summary>4. Ontological Foundation (Principle G), Evidentiary Scope &amp; Notes (1–7)</summary>
-            <h3>From <em>Operium</em> to Relational Operator G (Hypothesis &amp; Initial Formalization)</h3>
-            <ul>
-              <li><strong>Phase 0 (<em>Operium</em> — generative postulate):</strong> Non-closed generative space prior to entities, constraints, or active laws of a given regime.</li>
-              <li><strong>Cut Event (differentiation hypothesis):</strong> Within a wide space of possible configurations without fixed closure, permanent absence of distinction is just one configuration among many; under model conditions, a first distinction initiates the process.</li>
-              <li><strong>Phase 1 (co-originary status of Principle G):</strong> With the first differentiation (1st ECA), a distinction/entity (<em>a</em>) is established within a domain or context (<em>b</em>), articulating minimal relational syntax:</li>
+              <li><strong>Contextual truth vs. Popper:</strong> Evaluates validity as operational viability within a bounded regime (<code>Context 1.0</code>), reformulable as conditions shift or resolution expands (<code>Context 2.0</code>), without invalidating classical falsificationism in its domain.</li>
+              <li><strong>Generative depth vs. Gödel:</strong> Acknowledges a persistent remainder while bounding an exploratory domain with pending operational resolution via dynamic adjustment, without invalidating incompleteness theorems in discrete formal systems.</li>
+              <li><strong>Closure is not absolute mathematical completeness:</strong> Operational closure bounds the rules and margins needed to sustain stability within a bounded frontier, without claiming to encompass a totality without remainder in a strict formal sense.</li>
+              <li><strong>Computational complexity (P &ne; NP as a design law):</strong> Assumes the asymmetry between verifying and discovering, organizing state via friction reduction and incremental decomposition in structured domains (as in <code>MI*-SAT v0.3</code>), without violating limits in purely random search spaces.</li>
             </ul>
             <div class="example-note">
-              <strong>Relational Operator G:</strong> <code>G : &forall;a &isin; b &rArr; exec(c &rarr; d)</code><br>
-              "For every <strong>a</strong> (agent/element) in <strong>b</strong> (context/domain), execute <strong>c</strong> (transformation) on <strong>d</strong> (receiving substrate)."<br>
-              <em>ECA reading as a functional criterion:</em> <strong>a</strong> and <strong>b</strong> provide <strong>Structure</strong>; the conditional (<em>&forall;a &isin; b &rArr;</em>) expresses <strong>Coherence</strong>; and execution (<em>c &rarr; d</em>) represents <strong>Action</strong>, with recursive return (<em>d &rarr; b'</em>).
+              <strong>Operational example (the liar paradox):</strong> Faced with <em>"all Cretans are liars,"</em> the self-referential deadlock dissolves by turning to the emitter and context (<em>"are you a Cretan?"</em>), turning the paradox into diagnostic information on the source's boundary and reliability.
             </div>
 
-            <h3>Evidentiary Scope Across the Corpus</h3>
+            <h3>3. Reference Stratification</h3>
             <ul>
-              <li><strong>Postulates and hypotheses:</strong> Define the conceptual framework and starting conditions (<em>Operium</em>, differentiation, bounding, ECA criterion).</li>
-              <li><strong>Formal models and simulations:</strong> Explore rules, invariants, and dynamics in bounded or synthetic settings (e.g., viability, readjustment, and Monte Carlo contrast simulations).</li>
-              <li><strong>Measurements and applications:</strong> Evaluate operational metrics of Structure, Coherence, and Action in concrete systems or test cases within stated limits.</li>
+              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Layer 1 (Genesis &amp; Extraction):</strong> Foundational theoretical framework (Ignition)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Layer 1 (Architecture):</strong> The Operium and Extraction Cascade</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Layer 2 (Invariants):</strong> Code iterations v5, v6 &amp; v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Layer 3 (Dissipative Dynamics):</strong> Ignition Engine v5 without external subsidy</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
             </ul>
 
-            <h3>Reference Notes (1–7) in the Corpus</h3>
+            <h3>4. Reference Notes (1–7) in the Corpus</h3>
             <ul class="reading-guide-list">
               <li><strong>1. Operational reality:</strong> Bounded domain of persistence and operation — <a href="https://doi.org/10.5281/zenodo.23458503" target="_blank">Persistence</a> and consolidated treatise <em>Ignition</em>.</li>
               <li><strong>2. Relational system:</strong> Principle G (<code>&forall;a &isin; b &rArr; exec(c &rarr; d)</code>), minimal relational syntax following the first distinction.</li>
@@ -305,310 +355,249 @@
           </details>
         </div>
       </section>
-      <section id="lectura">
-        <h2 data-lang="es">0. Puente Conceptual y Guía de Lectura</h2>
-        <h2 data-lang="en">0. Conceptual Bridge &amp; Reading Guide</h2>
-
-        <!-- BLOQUE ESPAÑOL -->
+      <!-- CATÁLOGO COMPLETO DE DOIs -->
+      <section id="publicaciones">
         <div data-lang="es">
-          <div class="notice-box">
-            <p><strong>Nota de honestidad intelectual y voluntad de diálogo:</strong> Todo este trabajo nace de una intuición personal y de una investigación desarrollada en solitario, al margen de los circuitos académicos institucionales y sin una formación formal estándar en todas las disciplinas que aquí se cruzan.</p>
-            <p>Por ello, pido al lector distinguir entre el <strong>núcleo conceptual</strong> de la propuesta y su <strong>exposición formal</strong>. En la formulación técnica o en el uso de términos heredados de otras tradiciones puedo cometer —y cometo— imprecisiones. No pretendo trasladar al lector la carga de adivinar lo que quise decir más allá de lo que está escrito, ni justificar errores expositivos bajo la ambigüedad. Sin embargo, por encima de cualquier rigorismo terminológico pesa aquí la <strong>voluntad genuina de diálogo, contraste y entendimiento</strong>. Bajo el espíritu del <em>Sapere aude</em>, este corpus se ofrece abierto a la revisión, la precisión y el debate honesto.</p>
-          </div>
+          <h2>Catálogo Verificado de Obras y DOIs (Zenodo)</h2>
 
-          <ul>
-            <li><strong>Ampliación no es invalidación:</strong> Cuando en este marco se habla de <em>ampliar</em>, <em>precisar</em> o <em>superar operativamente</em> un límite clásico (como Gödel, Tarski o Popper), no se pretende refutar ni anular la validez de dichos teoremas dentro de su dominio formal discreto. Se emplea en sentido evolutivo y operativo: integrar el límite, acotar un dominio viable y desplazar la operación a un régimen dinámico donde ese límite no paralice el sistema.</li>
-            <li><strong>Cierre no es completitud matemática absoluta:</strong> La <em>clausura</em> o <em>cierre estructural</em> no afirma abarcar la totalidad sin resto en sentido formal absoluto, sino la capacidad de un sistema delimitado para sostener su estabilidad, coherencia y autonomía operativa dentro de su frontera acotada.</li>
-          </ul>
-
-          <details class="guide-details">
-            <summary>Desplegar marco metodológico completo (Popper, Gödel, P ≠ NP y Estratificación)</summary>
-
-            <h3>1. Epistemología: Verdad contextual frente a Popper</h3>
+          <details class="guide-details" open>
+            <summary>1. Cimientos Formales y Persistencia</summary>
             <ul>
-              <li><strong>Principio G:</strong> Complementando al falsacionismo clásico (que evalúa cuándo una hipótesis es refutada por los hechos), define la validez como viabilidad operativa dentro de un régimen acotado (<code>Contexto 1.0</code>). Al mutar las condiciones o ampliar la resolución (<code>Contexto 2.0</code>), el modelo exige una reformulación adaptativa.</li>
-              <li><strong>Evolución de paradigmas en ciencia:</strong> Se ilustra mediante el paso histórico desde el fluido calórico de Carnot hasta la mecánica estadística de Boltzmann y el principio de Landauer sobre el coste de borrado de información, mostrando cómo el valor explicativo de un fenómeno muta al ampliar su contexto.</li>
-            </ul>
-
-            <h3>2. Metamatemática: Profundidad generativa y Operium frente a Gödel</h3>
-            <ul>
-              <li><strong>Acotación frente a incompletitud estática:</strong> Frente a las limitaciones de los sistemas axiomáticos estáticos descritas por Gödel (donde la existencia del límite es binaria), el modelo reconoce la persistencia de un resto pero acota un dominio de exploración con resolución operativa pendiente, permitiendo reducir el impacto práctico de ese resto mediante ajuste dinámico continuo.</li>
-              <li><strong>Arquitectura Operium:</strong> Transforma la incompletitud en capacidad adaptativa continua: su frontera operativa es acotada, mientras su espacio de configuraciones y ajustes permanece explorable dinámicamente sin colapso.</li>
-            </ul>
-            <div class="example-note">
-              <strong>Ejemplo operativo (la paradoja del mentiroso):</strong> Ante la afirmación aislada <em>«todos los cretenses son mentirosos»</em>, la lógica estática choca contra un muro autorreferencial sin salida. Al desplazar el foco hacia el emisor y su contexto (<em>«¿tú eres cretense?»</em>), el bloqueo desaparece y la paradoja se transforma en información operable sobre la frontera y la fiabilidad de la fuente.
-            </div>
-
-            <h3>3. Complejidad Computacional: P ≠ NP como ley de diseño</h3>
-            <ul>
-              <li><strong>Asimetría estructural:</strong> Se asume desde la partida que <strong>P ≠ NP</strong> (verificar no es descubrir): la búsqueda a ciegas en espacios desordenados es intratable, mientras que la verificación sobre estructuras ordenadas es eficiente.</li>
-              <li><strong>Tratabilidad por diseño:</strong> Los sistemas organizan su espacio de estados mediante reducción de fricción y descomposición incremental (ejemplificado en <code>MI*-SAT v0.3</code>) para operar dentro de regímenes ya estructurados con un coste cercano al de verificación, sin violar el límite teórico en espacios puramente aleatorios.</li>
-            </ul>
-
-            <h3>4. Estratificación y Ecosistema</h3>
-            <ul>
-              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Estrato 1 (Génesis y Extracción):</strong> Marco teórico base (Ignición)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Estrato 1 (Arquitectura):</strong> El Operium y la Cascada de Extracción</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Estrato 2 (Invariantes):</strong> Iteraciones de código v5, v6 y v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Estrato 3 (Dinámica Disipativa):</strong> Motor Ignición v5 sin subsidio externo</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23458503" target="_blank"><strong>Persistencia.</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23458503</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23853133" target="_blank"><strong>Cyber-synekia: Tratado de Persistencia Relacional</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23853133</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852995" target="_blank"><strong>Separabilidad aditiva</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852995</span></li>
             </ul>
           </details>
-          <p style="margin-top: 12px;">Consulte también el <a href="./GLOSSARY.md"><strong>Glosario Canónico ES/EN (GLOSSARY.md)</strong></a>.</p>
+
+          <details class="guide-details">
+            <summary>2. Núcleo Ontésico y Clausura Ético-Geométrica</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.20527435" target="_blank"><strong>IGNATIUM LEX EXISTENTIAE</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20527435</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.20670809" target="_blank"><strong>ONTESIA: Teoría General de la Existencia Capaz</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20670809</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.20916867" target="_blank"><strong>Invariancia Estructural y Lectura Generativa del Límite de Gödel</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20916867</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.21001680" target="_blank"><strong>Ontesis g</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21001680</span></li>
+            </ul>
+          </details>
+
+          <details class="guide-details">
+            <summary>3. Arquitectura Ignición (Tres Estratos) y Operium</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Estrato 1 · IGNICIÓN — Teoría consolidada (Libros I–IV)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Estrato 1 · El Operium y la Cascada de Extracción (Motor V5)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Estrato 2 · Ignición. Iteración de código v5, v6 y v7 (Unificado)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Estrato 3 · Motor Ignición v5: Especificación Formal</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+            </ul>
+          </details>
+
+          <details class="guide-details">
+            <summary>4. Sistema Cian, Lógica LPAC y Complejidad Computacional (MI*)</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.18128653" target="_blank"><strong>Teoría Unificada de Coherencia Estructural — El Sistema Cian</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.18128653</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.18076505" target="_blank"><strong>El Problema P vs NP como Condición de Diseño</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.18076505</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23881112" target="_blank"><strong>MI*-SAT v0.3: Educational SAT Solver with Incremental Structures</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23881112</span></li>
+            </ul>
+          </details>
+
+          <details class="guide-details">
+            <summary>5. Medición Operativa, Operador ECA y Verificación de Corte (TGEO / Fase A)</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.24584195" target="_blank"><strong>Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24584195</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24635779" target="_blank"><strong>Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24635779</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24730090" target="_blank"><strong>Verificador de corte artificial (contraste_acotacion_reajuste-v4)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24730090</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24861393" target="_blank"><strong>Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (v2)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24861393</span> — Simulación Monte Carlo (N=500, T=300, seed=42) del acoplamiento TGEO + Motor Ignición v5 (_metacierre, t*, Omega_irr, R_ingreso=4.2 y barrido de reg_cost de 0.00 a 6.00) frente a vigilancia reactiva, regla fija y alarma simple; la versión v2 (<code>benchmark_tgeo_ignicion_v5_v2.py</code>) incorpora lectura didáctica centrada en la utilidad, exportación a CSV y licencia CC BY-NC 4.0 (DOI v1: 10.5281/zenodo.24858950).</li>
+            </ul>
+          </details>
         </div>
 
-        <!-- ENGLISH BLOCK -->
         <div data-lang="en">
-          <div class="notice-box">
-            <p><strong>Note on intellectual honesty and commitment to dialogue:</strong> All of this work stems from personal intuition and independent research conducted outside institutional academic circuits, without standard formal training across all the disciplines intersecting here.</p>
-            <p>Therefore, I ask the reader to distinguish between the <strong>conceptual core</strong> of the proposal and its <strong>formal exposition</strong>. In technical phrasing or when borrowing terms from established traditions, I can—and do—make imprecisions. I do not wish to place upon the reader the burden of guessing what I meant beyond what is written, nor excuse expositional flaws through ambiguity. Above any terminological strictness, however, stands a <strong>genuine commitment to dialogue, scrutiny, and mutual understanding</strong>. In the spirit of <em>Sapere aude</em>, this corpus is offered openly for review, refinement, and honest debate.</p>
-          </div>
+          <h2>Verified Catalog of Works &amp; DOIs (Zenodo)</h2>
 
-          <ul>
-            <li><strong>Extension is not invalidation:</strong> When this framework speaks of extending, sharpening, or operationally transcending classical limits (such as Gödel, Tarski, or Popper), it does not claim to refute or invalidate those theorems within their discrete formal domains. Rather, it is used in an evolutionary and operational sense: integrating the limit, bounding a viable domain, and shifting operation to a dynamic regime where that limit no longer stalls the system.</li>
-            <li><strong>Closure (<em>Cierre</em>) is not absolute mathematical completeness:</strong> Structural closure does not claim to encompass a totality without remainder in a strict formal sense, but rather the capacity of a bounded system to sustain operational stability, coherence, and autonomy within its boundary.</li>
-          </ul>
-
-          <details class="guide-details">
-            <summary>Expand full methodological framework (Popper, Gödel, P ≠ NP &amp; Stratification)</summary>
-
-            <h3>1. Epistemology: Contextual Truth vs. Popper</h3>
+          <details class="guide-details" open>
+            <summary>1. Formal Foundations &amp; Persistence</summary>
             <ul>
-              <li><strong>Principle G:</strong> Complementing classical falsificationism (which evaluates when a hypothesis is refuted by empirical facts), validity is defined as operational viability within a bounded regime (<code>Context 1.0</code>). When conditions shift or resolution expands (<code>Context 2.0</code>), the model requires adaptive reformulation.</li>
-              <li><strong>Paradigm evolution in science:</strong> Illustrated through the historical transition from Carnot's caloric fluid to Boltzmann's statistical mechanics and Landauer's principle on the thermodynamic cost of information erasure, showing how the explanatory value of a phenomenon shifts as its context widens.</li>
-            </ul>
-
-            <h3>2. Metamathematics: Generative Depth &amp; Operium vs. Gödel</h3>
-            <ul>
-              <li><strong>Bounding vs. static incompleteness:</strong> Addressing the limitations of static axiomatic systems described by Gödel (where the existence of the limit is binary), the model acknowledges a persistent remainder while bounding an exploratory domain with pending operational resolution, progressively reducing the practical weight of that remainder through continuous dynamic adjustment.</li>
-              <li><strong>Operium Architecture:</strong> Turns incompleteness into continuous adaptive capacity: its operational boundary is bounded, while its configuration and adjustment space remains dynamically explorable without collapse.</li>
-            </ul>
-            <div class="example-note">
-              <strong>Operational example (the liar paradox):</strong> Faced with the isolated statement <em>"all Cretans are liars,"</em> static logic hits a self-referential dead end. By shifting focus toward the emitter and its context (<em>"are you a Cretan?"</em>), the deadlock dissolves and the paradox becomes actionable diagnostic information regarding the source's boundary and reliability.
-            </div>
-
-            <h3>3. Computational Complexity: P ≠ NP as a Design Law</h3>
-            <ul>
-              <li><strong>Structural asymmetry:</strong> Assumes from the outset that <strong>P ≠ NP</strong> (verifying is not discovering): blind search in disordered spaces is intractable, whereas verification over ordered structures is efficient.</li>
-              <li><strong>Tractability by design:</strong> Systems organize their state space via friction reduction and incremental decomposition (exemplified in <code>MI*-SAT v0.3</code>) so that, within already structured regimes, the system operates thereafter at a cost close to verification, without violating the theoretical limit in purely random search spaces.</li>
-            </ul>
-
-            <h3>4. Stratification &amp; Ecosystem</h3>
-            <ul>
-              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Layer 1 (Genesis &amp; Extraction):</strong> Foundational theoretical framework (Ignition)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Layer 1 (Architecture):</strong> The Operium and Extraction Cascade</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Layer 2 (Invariants):</strong> Code iterations v5, v6 &amp; v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Layer 3 (Dissipative Dynamics):</strong> Ignition Engine v5 without external subsidy</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23458503" target="_blank"><strong>Persistence.</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23458503</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23853133" target="_blank"><strong>Cyber-synekia: Treatise on Relational Persistence</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23853133</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852995" target="_blank"><strong>Additive Separability</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852995</span></li>
             </ul>
           </details>
 
-          <p style="margin-top: 12px;">Consult also the <a href="./GLOSSARY.md"><strong>Canonical ES/EN Glossary (GLOSSARY.md)</strong></a>.</p>
+          <details class="guide-details">
+            <summary>2. Ontesic Core &amp; Ethical-Geometric Closure</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.20527435" target="_blank"><strong>IGNATIUM LEX EXISTENTIAE</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20527435</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.20670809" target="_blank"><strong>ONTESIA: General Theory of Capable Existence</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20670809</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.20916867" target="_blank"><strong>Structural Invariance &amp; Generative Reading of Gödel's Limit</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20916867</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.21001680" target="_blank"><strong>Ontesis g</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21001680</span></li>
+            </ul>
+          </details>
+
+          <details class="guide-details">
+            <summary>3. Ignition Architecture (Three Layers) &amp; Operium</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Layer 1 · IGNITION — Consolidated Theory (Books I–IV)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Layer 1 · The Operium &amp; Extraction Cascade (Engine V5)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Layer 2 · Ignition. Code Iteration v5, v6 &amp; v7 (Unified)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Layer 3 · Ignition Engine v5: Formal Specification</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+            </ul>
+          </details>
+
+          <details class="guide-details">
+            <summary>4. Cyan System, LPAC Logic &amp; Computational Complexity (MI*)</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.18128653" target="_blank"><strong>Unified Theory of Structural Coherence — The Cyan System</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.18128653</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.18076505" target="_blank"><strong>The P vs NP Problem as a Design Condition</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.18076505</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23881112" target="_blank"><strong>MI*-SAT v0.3: Educational SAT Solver with Incremental Structures</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23881112</span></li>
+            </ul>
+          </details>
+
+          <details class="guide-details">
+            <summary>5. Operational Measurement, ECA Operator &amp; Cut Verification (TGEO / Phase A)</summary>
+            <ul>
+              <li><a href="https://doi.org/10.5281/zenodo.24584195" target="_blank"><strong>Measurement of Structure, Coherence &amp; Action in TGEO and Complex Systems</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24584195</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24635779" target="_blank"><strong>Applied Methodological Framework: Operator O_t(E_t, C_t, A_t), Nested Layers &amp; Plausible Bounded Estimates (v4)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24635779</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24730090" target="_blank"><strong>Artificial Cut Verifier (contraste_acotacion_reajuste-v4)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24730090</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24861393" target="_blank"><strong>IGLV Corpus — Phase A: Degradation Prediction, Collapse Horizon (t*) &amp; Bounded Self-Regulation (v2)</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.24861393</span> — Monte Carlo simulation (N=500, T=300, seed=42) of TGEO + Ignition Engine v5 coupling (_metacierre, t*, Omega_irr, R_ingreso=4.2, and reg_cost sweep from 0.00 to 6.00) against reactive monitoring, fixed rule, and simple coherence alarm; v2 (<code>benchmark_tgeo_ignicion_v5_v2.py</code>) adds utility-focused didactic takeaways, CSV export, and CC BY-NC 4.0 license (v1 DOI: 10.5281/zenodo.24858950).</li>
+            </ul>
+          </details>
+        </div>
+      </section>
+      <!-- PRINCIPIO OPERATIVO -->
+      <section id="principio">
+        <div data-lang="es">
+          <h2>Principio Operativo</h2>
+          <blockquote>«Actuar con cuidado, sin forzar, buscando el punto en que la estructura se sostiene y permite avanzar».</blockquote>
+        </div>
+
+        <div data-lang="en">
+          <h2>Operational Principle</h2>
+          <blockquote>"Act with care, without forcing, seeking the point where structure holds and allows forward movement."</blockquote>
         </div>
       </section>
 
-      <section id="cimientos">
-        <h2 data-lang="es">1. Cimientos Formales y Persistencia</h2>
-        <h2 data-lang="en">1. Formal Foundations &amp; Persistence</h2>
-        <ul>
-          <li><a href="https://doi.org/10.5281/zenodo.23458503" target="_blank"><strong>Persistencia.</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23458503</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.23853133" target="_blank"><strong>Cyber-synekia: Tratado de Persistencia Relacional</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23853133</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.23852995" target="_blank"><strong>Separabilidad aditiva</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852995</span></li>
-        </ul>
-      </section>
-
-      <section id="ontesia">
-        <h2 data-lang="es">2. Núcleo Ontésico y Clausura Ético-Geométrica</h2>
-        <h2 data-lang="en">2. Ontesic Core &amp; Ethical-Geometric Closure</h2>
-        <ul>
-          <li><a href="https://doi.org/10.5281/zenodo.20527435" target="_blank"><strong>IGNATIUM LEX EXISTENTIAE</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20527435</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.20670809" target="_blank"><strong>ONTESIA: Teoría General de la Existencia Capaz</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20670809</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.20916867" target="_blank"><strong>Invariancia Estructural y Lectura Generativa del Límite de Gödel</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20916867</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.21001680" target="_blank"><strong>Ontesis g</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21001680</span></li>
-        </ul>
-      </section>
-
-      <section id="ignicion">
-        <h2 data-lang="es">3. Arquitectura Ignición (Tres Estratos) y Operium</h2>
-        <h2 data-lang="en">3. Ignition Architecture (Three Layers) &amp; Operium</h2>
-        <ul>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Estrato 1 · IGNICIÓN — Teoría consolidada (Libros I–IV)</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Estrato 1 · El Operium y la Cascada de Extracción (Motor V5)</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Estrato 2 · Ignición. Iteración de código v5, v6 y v7 (Unificado)</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Estrato 3 · Motor Ignición v5: Especificación Formal</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span>
-          </li>
-        </ul>
-      </section>
-
-      <section id="cian">
-        <h2 data-lang="es">4. Sistema Cian, Lógica LPAC y Complejidad Computacional (MI*)</h2>
-        <h2 data-lang="en">4. Cyan System, LPAC Logic &amp; Computational Complexity (MI*)</h2>
-        <ul>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.18128653" target="_blank"><strong>Teoría Unificada de Coherencia Estructural — El Sistema Cian</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.18128653</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.18076505" target="_blank"><strong>El Problema P vs NP como Condición de Diseño</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.18076505</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.23881112" target="_blank"><strong>MI*-SAT v0.3: Educational SAT Solver with Incremental Structures</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.23881112</span>
-          </li>
-        </ul>
-      </section>
-
-      <section id="eca">
-        <h2 data-lang="es">5. Medición Operativa, Operador ECA y Verificación de Corte (TGEO)</h2>
-        <h2 data-lang="en">5. Operational Measurement, ECA Operator &amp; Cut Verification (TGEO)</h2>
-        <ul>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank"><strong>Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.24584195</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.24635779" target="_blank"><strong>Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.24635779</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.24730090" target="_blank"><strong>Verificador de corte artificial (contraste_acotacion_reajuste-v4)</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.24730090</span>
-          </li>
-          <li>
-            <a href="https://doi.org/10.5281/zenodo.24861393" target="_blank"><strong>Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (v2)</strong></a>
-            <span class="doi-tag">DOI: 10.5281/zenodo.24861393</span>
-            <span data-lang="es"> — Simulación Monte Carlo (N=500, T=300, seed=42) del acoplamiento TGEO + Motor Ignición v5 (_metacierre, t*, Omega_irr, R_ingreso=4.2 y barrido de reg_cost de 0.00 a 6.00) frente a vigilancia reactiva, regla fija y alarma simple; la versión v2 (<code>benchmark_tgeo_ignicion_v5_v2.py</code>) incorpora lectura didáctica centrada en la utilidad, exportación a CSV y licencia CC BY-NC 4.0 (DOI v1: 10.5281/zenodo.24858950).</span>
-            <span data-lang="en"> — Monte Carlo simulation (N=500, T=300, seed=42) of TGEO + Ignition Engine v5 coupling (_metacierre, t*, Omega_irr, R_ingreso=4.2, and reg_cost sweep from 0.00 to 6.00) against reactive monitoring, fixed rule, and simple coherence alarm; v2 (<code>benchmark_tgeo_ignicion_v5_v2.py</code>) adds utility-focused didactic takeaways, CSV export, and CC BY-NC 4.0 license (v1 DOI: 10.5281/zenodo.24858950).</span>
-          </li>
-        </ul>
-      </section>
-
-      <section id="principio">
-        <h2 data-lang="es">6. Principio Operativo</h2>
-        <h2 data-lang="en">6. Operational Principle</h2>
-        <blockquote data-lang="es">
-          <p>En la ciencia de la viabilidad, la mentira solo tiene un adyacente: la reentrada.</p>
-          <p>La economía negentrópica es catalizador de su absorción.</p>
-          <p>Ignición corrige. Ontesis clausura.</p>
-          <p>El objetivo común fija la convergencia hacia el cian, incluso cuando el entorno está caliente y tiende a desacoplar.</p>
-        </blockquote>
-        <blockquote data-lang="en">
-          <p>In the science of viability, falsehood has only one adjacent state: reentry.</p>
-          <p>Negentropic economy acts as the catalyst for its absorption.</p>
-          <p>Ignition corrects. Ontesis closes.</p>
-          <p>The shared objective locks convergence toward cyan, even when the environment is hot and tends to decouple.</p>
-        </blockquote>
-      </section>
-
+      <!-- CITACIÓN -->
       <section id="citacion">
-        <h2 data-lang="es">7. Citación y Archivo Completo</h2>
-        <h2 data-lang="en">7. Citation &amp; Full Archive</h2>
-        <p data-lang="es">
-          Archivo histórico completo:
-          <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank">Zenodo (General)</a> ·
-          <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank">Zenodo (Sistema Cian)</a> ·
-          <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank">PhilArchive</a>
-        </p>
-        <p data-lang="en">
-          Full historical archive:
-          <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank">Zenodo (General)</a> ·
-          <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank">Zenodo (Cyan System)</a> ·
-          <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank">PhilArchive</a>
-        </p>
-        <pre id="bibtex-code">@misc{IGLV2026,
-  author = {Ignacio López Villanueva},
-  title = {Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural},
-  year = {2026},
-  url = {https://ignaciolopezvillanueva.github.io/},
-  note = {Edición canónica bilingüe centrada en Lo común a todo lo diferenciado: Persistencia, Cyber-synekia, Ontesis G, Ignición (3 estratos), Sistema Cian y TGEO / Fase A v2}
+        <div data-lang="es">
+          <h2>Citación Recomendada / Recommended Citation</h2>
+          <p><strong>Formato de cita:</strong> López Villanueva, Ignacio (2026). <em>Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural (Lo común a todo lo diferenciado)</em>. Edición canónica 2026. ORCID: 0009-0008-4817-5228. Disponible en: <a href="https://ignaciolopezvillanueva.github.io/" target="_blank">https://ignaciolopezvillanueva.github.io/</a></p>
+          <pre id="bibtex-es">@misc{lopezvillanueva2026corpusiglv,
+  author       = {L{\'o}pez Villanueva, Ignacio},
+  title        = {{Corpus IGLV --- Arquitectura Formal de Viabilidad y Coherencia Estructural (Lo com{\'u}n a todo lo diferenciado)}},
+  year         = {2026},
+  note         = {Edici{\'o}n can{\'o}nica 2026. ORCID: 0009-0008-4817-5228},
+  url          = {https://ignaciolopezvillanueva.github.io/}
 }</pre>
-        <button class="copy-btn" onclick="copyBibtex(this)" data-lang="es">Copiar BibTeX</button>
-        <button class="copy-btn" onclick="copyBibtex(this)" data-lang="en">Copy BibTeX</button>
+          <button class="copy-btn" onclick="copyBibtex('bibtex-es', this)">Copiar BibTeX</button>
+        </div>
+
+        <div data-lang="en">
+          <h2>Recommended Citation</h2>
+          <p><strong>Citation format:</strong> López Villanueva, Ignacio (2026). <em>IGLV Corpus — Formal Architecture for Viability &amp; Structural Coherence (Lo común a todo lo diferenciado)</em>. 2026 canonical edition. ORCID: 0009-0008-4817-5228. Available at: <a href="https://ignaciolopezvillanueva.github.io/" target="_blank">https://ignaciolopezvillanueva.github.io/</a></p>
+          <pre id="bibtex-en">@misc{lopezvillanueva2026corpusiglv_en,
+  author       = {L{\'o}pez Villanueva, Ignacio},
+  title        = {{IGLV Corpus --- Formal Architecture for Viability and Structural Coherence (Lo com{\'u}n a todo lo diferenciado)}},
+  year         = {2026},
+  note         = {2026 canonical edition. ORCID: 0009-0008-4817-5228},
+  url          = {https://ignaciolopezvillanueva.github.io/}
+}</pre>
+          <button class="copy-btn" onclick="copyBibtex('bibtex-en', this)">Copy BibTeX</button>
+        </div>
+      </section>
+
+      <!-- NOTA DEL AUTOR -->
+      <section id="nota-autor">
+        <div data-lang="es">
+          <h2>Nota del Autor: Cuatro Claves para Leer y Colaborar</h2>
+          <p>Este trabajo no se presenta como una verdad cerrada ni como un sistema de autoridad, sino como una propuesta abierta, honesta y sometida a revisión continua. Quien se acerque a estas páginas encontrará una arquitectura que busca unir profundidad conceptual, rigor formal y utilidad práctica. Para leerlo y trabajar sobre él con provecho, conviene tener presentes cuatro claves:</p>
+          <ol>
+            <li><strong>Distinguir planos:</strong> Separar siempre la intuición o el marco filosófico general, la formulación matemática o computacional y la verificación empírica o experimental. Que una idea resulte sugerente o coherente en un plano no equivale a darla por demostrada en otro.</li>
+            <li><strong>Revisar sin complacencia:</strong> Buscar fallos, límites, supuestos ocultos o puntos donde el modelo deje de funcionar. Una arquitectura gana solidez cuando resiste la crítica exigente y se corrige donde hace falta, no cuando se defiende a toda costa.</li>
+            <li><strong>Probar en la práctica:</strong> Llevar los conceptos a casos reales, simulaciones, códigos o problemas concretos para comprobar qué aporta, dónde se queda corta y qué ajustes exige el contacto con el entorno.</li>
+            <li><strong>Colaborar con rigor y apertura:</strong> Sumar miradas desde distintas disciplinas —filosofía, matemáticas, física, computación, ingeniería o ciencias aplicadas— manteniendo la claridad de términos, la trazabilidad de las ideas y el respeto por el trabajo compartido.</li>
+          </ol>
+          <div class="notice-box">
+            <p><strong>Llamada a la colaboración y revisión:</strong> Si este marco despierta tu interés, detectas inconsistencias o ves vías para contrastarlo, formalizarlo o aplicarlo, tu lectura crítica y tu aportación son bienvenidas. Puedes explorar el repositorio, los archivos en <a href="./docs/"><code>docs/</code></a> y <a href="./src/"><code>src/</code></a>, los depósitos en Zenodo y el perfil <a href="https://orcid.org/0009-0008-4817-5228" target="_blank">ORCID 0009-0008-4817-5228</a>, y compartir observaciones, réplicas o propuestas de trabajo conjunto.</p>
+          </div>
+        </div>
+
+        <div data-lang="en">
+          <h2>Author's Note: Four Keys to Reading and Collaborating</h2>
+          <p>This work is not presented as a closed truth or a system of authority, but as an open, honest proposal subject to continuous review. Anyone approaching these pages will find an architecture aimed at bringing together conceptual depth, formal rigor, and practical utility. To read and work with it fruitfully, four keys are worth keeping in mind:</p>
+          <ol>
+            <li><strong>Distinguish levels:</strong> Always separate intuition or the general philosophical frame, mathematical or computational formulation, and empirical or experimental verification. An idea being suggestive or coherent on one level does not mean it is proven on another.</li>
+            <li><strong>Review without complacency:</strong> Look for flaws, limits, hidden assumptions, or points where the model stops working. An architecture grows stronger when it withstands demanding critique and is corrected where needed, not when defended at all costs.</li>
+            <li><strong>Test in practice:</strong> Bring the concepts to real cases, simulations, code, or concrete problems to see what they contribute, where they fall short, and what adjustments contact with the environment requires.</li>
+            <li><strong>Collaborate with rigor and openness:</strong> Bring together perspectives from different disciplines—philosophy, mathematics, physics, computer science, engineering, or applied sciences—while preserving clarity of terms, traceability of ideas, and respect for shared work.</li>
+          </ol>
+          <div class="notice-box">
+            <p><strong>Call for collaboration and review:</strong> If this framework sparks your interest, if you spot inconsistencies, or if you see ways to test, formalize, or apply it, your critical reading and contribution are welcome. You can explore the repository, the files in <a href="./docs/"><code>docs/</code></a> and <a href="./src/"><code>src/</code></a>, the Zenodo archives, and <a href="https://orcid.org/0009-0008-4817-5228" target="_blank">ORCID 0009-0008-4817-5228</a>, and share observations, replications, or proposals for joint work.</p>
+          </div>
+        </div>
       </section>
     </main>
-      <section id="nota-autor">
-        <h2 data-lang="es">8. Nota del Autor: Proceso en Espiral, Objeciones Frecuentes y Llamada a la Colaboración</h2>
-        <h2 data-lang="en">8. Author’s Note: Spiral Process, Common Objections &amp; Call for Collaboration</h2>
 
-        <!-- BLOQUE ESPAÑOL -->
-        <div data-lang="es">
-          <p>Este corpus no es un monumento acabado, sino un flujo iterativo en perfeccionamiento no lineal. Es fruto de una investigación desarrollada en solitario, lo que explica tanto su libertad conceptual como sus posibles aristas expositivas. Lejos de ser un sistema cerrado en círculo vicioso, avanza en espiral: cada vuelta incorpora contraste, corrige imprecisiones y amplía su resolución.</p>
-
-          <p>Para facilitar una lectura honesta y anticipar las objeciones más habituales desde la filosofía, la física o la ingeniería, dejo aquí cuatro claves de lectura:</p>
-
-          <ol>
-            <li><strong>Sobre la aparente circularidad y la acción latente («la edad fértil»):</strong> Evaluar la Acción (<em>A</em>) como capacidad latente antes de que ocurra un evento no es una petición de principio. Al igual que la edad fértil o la energía potencial, una capacidad latente es una disposición estructural o física real, observable y evaluable aquí y ahora por las condiciones que la sostienen, sin depender <em>a posteriori</em> del desenlace.</li>
-            <li><strong>Sobre el origen de la primera diferencia («dado que pasan cosas»):</strong> El tránsito desde el <em>Operium</em> hacia la primera unidad ECA no se postula como un salto mágico desde la nada, sino por inferencia retrospectiva: dado que se observan sistemas diferenciados operando, la aparición de una distinción es una condición compatible y necesaria en el marco del modelo para explicar los hechos presentes.</li>
-            <li><strong>Sobre el orden frente al caos y la complejidad («la aguja en el pajar»):</strong> El marco no pretende resolver el caos puro de un solo golpe ni sortear límites computacionales como <em>P</em> &ne; <em>NP</em>. Plantea que los sistemas viables organizan orden de forma incremental, apoyándose en estructura local y reduciendo fricción paso a paso dentro de dominios acotados.</li>
-            <li><strong>Sobre las simulaciones y el registro simbólico (laboratorio vs. síntesis):</strong>
-              <ul>
-                <li><strong>Pruebas de laboratorio controlado:</strong> Los guiones en Python y simulaciones Monte Carlo (como <em>Fase A</em>) contrastan comportamiento y consistencia interna bajo estrés sintético; constituyen el paso previo necesario antes de aplicar o poner a prueba métricas frente a datos empíricos externos (redes eléctricas, sistemas biológicos o dinámicas sociales).</li>
-                <li><strong>Síntesis filosófica:</strong> Los aforismos del Principio Operativo (Sección 6) condensan el horizonte ético, sistémico y ontológico del modelo en lenguaje simbólico; funcionan como brújula conceptual y no deben leerse como ecuaciones literales.</li>
-              </ul>
-            </li>
-          </ol>
-
-          <div class="notice-box">
-            <p><strong>Llamada a la colaboración:</strong> Precisamente porque este trabajo se ha gestado en solitario, está abierto de par en par. Si eres físico, matemático, ingeniero, filósofo o desarrollador y detectas una falla, quieres poner a prueba el operador <em>O<sub>t</sub>(E<sub>t</sub>, C<sub>t</sub>, A<sub>t</sub>)</em> con datos reales o deseas ayudar a precisar su formalismo, eres bienvenido a contrastar, criticar o colaborar a través del repositorio de GitHub o los canales de contacto.</p>
-          </div>
-        </div>
-
-        <!-- ENGLISH BLOCK -->
-        <div data-lang="en">
-          <p>This corpus is not a finished monument, but an iterative flow undergoing non-linear refinement. It is the product of independent, solo research—which accounts for both its conceptual freedom and any expositional rough edges. Rather than spinning in a vicious circle, the work advances in a spiral: each pass integrates feedback, corrects imprecisions, and sharpens resolution.</p>
-
-          <p>To support a transparent reading and address the most frequent objections from philosophy, physics, or engineering upfront, here are four key clarifications:</p>
-
-          <ol>
-            <li><strong>On apparent circularity and latent action ("fertile age"):</strong> Evaluating Action (<em>A</em>) as a latent capacity prior to an event is not circular reasoning. Much like fertile age or potential energy, latent capacity is a real structural or physical disposition, observable and assessable here and now through the conditions that sustain it, without relying <em>a posteriori</em> on the outcome.</li>
-            <li><strong>On the origin of the first distinction ("given that things happen"):</strong> The transition from the <em>Operium</em> to the first ECA unit is not postulated as a magical leap from nothing, but by retrospective inference: given that differentiated systems are observed operating, the emergence of a distinction is a necessary condition within the model's framing to account for present facts.</li>
-            <li><strong>On order vs. chaos and complexity ("needle in a haystack"):</strong> The framework does not claim to solve pure chaos in a single stroke or bypass computational limits such as <em>P</em> &ne; <em>NP</em>. Instead, viable systems build order incrementally, leveraging local structure and reducing friction step by step within bounded domains.</li>
-            <li><strong>On simulations and symbolic register (controlled lab vs. synthesis):</strong>
-              <ul>
-                <li><strong>Controlled laboratory tests:</strong> Python scripts and Monte Carlo simulations (such as <em>Phase A</em>) test internal consistency and behavior under synthetic stress; they represent the mandatory preliminary step before applying or evaluating metrics against real-world empirical datasets (power grids, biological systems, or social dynamics).</li>
-                <li><strong>Philosophical synthesis:</strong> The aphorisms in the Operational Principle (Section 6) condense the ethical, systemic, and ontological horizon of the model in symbolic language; they serve as a conceptual compass and should not be read as literal equations.</li>
-              </ul>
-            </li>
-          </ol>
-
-          <div class="notice-box">
-            <p><strong>Call for collaboration:</strong> Precisely because this work was built solo, its doors are wide open. If you are a physicist, mathematician, engineer, philosopher, or developer and spot a flaw, wish to stress-test the <em>O<sub>t</sub>(E<sub>t</sub>, C<sub>t</sub>, A<sub>t</sub>)</em> operator on real-world data, or want to help sharpen its formalism, you are warmly invited to test, critique, or collaborate via the GitHub repository or contact channels.</p>
-          </div>
-        </div>
-      </section>
-  </main>
-    
     <footer>
-      <p><strong>Ignacio López Villanueva</strong> · ORCID: <a href="https://orcid.org/0009-0008-4817-5228" target="_blank">0009-0008-4817-5228</a> · A Coruña, España.</p>
+      <div data-lang="es">
+        <strong>Corpus IGLV</strong> · Autor: <strong>Ignacio López Villanueva</strong> · ORCID: <a href="https://orcid.org/0009-0008-4817-5228" target="_blank">0009-0008-4817-5228</a> · Portal: <a href="https://ignaciolopezvillanueva.github.io/" target="_blank">ignaciolopezvillanueva.github.io</a> · Archivos: <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank">Zenodo General</a> · <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank">Zenodo Sistema Cian</a> · <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank">PhilArchive</a> · Referencias: <a href="./README.md">README.md</a> · <a href="./GLOSSARY.md">GLOSSARY.md</a> · <a href="./CITATION.cff">CITATION.cff</a>
+      </div>
+      <div data-lang="en">
+        <strong>IGLV Corpus</strong> · Author: <strong>Ignacio López Villanueva</strong> · ORCID: <a href="https://orcid.org/0009-0008-4817-5228" target="_blank">0009-0008-4817-5228</a> · Portal: <a href="https://ignaciolopezvillanueva.github.io/" target="_blank">ignaciolopezvillanueva.github.io</a> · Archives: <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank">Zenodo General</a> · <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank">Zenodo Cyan System</a> · <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank">PhilArchive</a> · References: <a href="./README.md">README.md</a> · <a href="./GLOSSARY.md">GLOSSARY.md</a> · <a href="./CITATION.cff">CITATION.cff</a>
+      </div>
     </footer>
   </div>
 
   <script>
     function setLang(lang) {
-      document.body.classList.toggle('en', lang === 'en');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      var isEn = (lang === 'en');
+      document.body.classList.toggle('en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'es';
+      var btnEs = document.getElementById('btn-es');
+      var btnEn = document.getElementById('btn-en');
+      if (btnEs) btnEs.classList.toggle('active', !isEn);
+      if (btnEn) btnEn.classList.toggle('active', isEn);
+      try { localStorage.setItem('iglv_lang', lang); } catch (e) {}
     }
-    function copyBibtex(btn) {
-      const code = document.getElementById('bibtex-code').textContent;
-      navigator.clipboard.writeText(code).then(() => {
-        const isEn = btn.getAttribute('data-lang') === 'en';
-        btn.textContent = isEn ? 'Copied!' : '¡Copiado!';
-        setTimeout(() => {
-          btn.textContent = isEn ? 'Copy BibTeX' : 'Copiar BibTeX';
-        }, 2000);
-      });
+
+    function copyBibtex(elementId, btn) {
+      var el = document.getElementById(elementId);
+      if (!el) return;
+      var text = el.innerText;
+      var originalLabel = btn.innerText;
+      var doneLabel = document.body.classList.contains('en') ? 'Copied' : 'Copiado';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function() {
+          btn.innerText = doneLabel;
+          setTimeout(function() { btn.innerText = originalLabel; }, 1800);
+        }).catch(function() {
+          fallbackCopy(text, btn, originalLabel, doneLabel);
+        });
+      } else {
+        fallbackCopy(text, btn, originalLabel, doneLabel);
+      }
     }
+
+    function fallbackCopy(text, btn, originalLabel, doneLabel) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        btn.innerText = doneLabel;
+        setTimeout(function() { btn.innerText = originalLabel; }, 1800);
+      } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    (function() {
+      try {
+        var saved = localStorage.getItem('iglv_lang');
+        if (saved === 'en' || saved === 'es') {
+          setLang(saved);
+        }
+      } catch (e) {}
+    })();
   </script>
 </body>
 </html>
