@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Corpus IGLV — Arquitectura Formal de Viabilidad y Coherencia Estructural</title>
+  <title>Corpus IGLV — Lo común a todo lo diferenciado</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
     :root {
@@ -71,7 +71,7 @@
       font-weight: 700;
       margin-bottom: 4px;
     }
-    .doi-tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; background: #eef2f7; padding: 2px 6px; border-radius: 4px; color: #2c3545; }
+    .doi-tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; background: #eef2f7; padding: 2px 6px; border-radius: 4px; color: #2c3545; white-space: nowrap; }
     .notice-box { background: #f8fafc; border-left: 3px solid var(--cyan); padding: 12px 14px; border-radius: 6px; margin: 12px 0; font-size: 0.94rem; color: var(--text-soft); }
     .notice-box p { margin: 0 0 8px; }
     .notice-box p:last-child { margin-bottom: 0; }
@@ -523,8 +523,7 @@
           <p style="margin-top: 12px;">Consult also the <a href="./GLOSSARY.md"><strong>Canonical ES/EN Glossary (GLOSSARY.md)</strong></a>.</p>
         </div>
       </section>
-
-      <section id="cimientos">
+<section id="cimientos">
         <h2 data-lang="es">Cimientos Formales y Persistencia</h2>
         <h2 data-lang="en">Formal Foundations &amp; Persistence</h2>
         <ul>
@@ -585,10 +584,10 @@
             <span class="doi-tag">DOI: 10.5281/zenodo.23881112</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.24982054" target="_blank"><strong>MI*-SAT v0.4: Evaluación empírica y análisis de ramificación sobre fórmulas modulares permutadas</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.24982054" target="_blank" rel="noopener noreferrer"><strong>MI*-SAT v0.4: Evaluación empírica y análisis de ramificación sobre fórmulas modulares permutadas</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.24982054</span>
-            <span data-lang="es"> — Prototipo DPLL experimental sin CDCL (<code>docs/mi v4.py</code> e informe <code>docs/mi v4.pdf</code>, licencia CC BY-NC 4.0) evaluado en 10 permutaciones (<code>shuffle_cnf</code>) sobre instancias modulares de 40–60 variables: con <code>cv_threshold = 0.27</code> sobre vecinos únicos, <code>adaptive</code> reduce un 65,4 % las llamadas a Tarjan frente a <code>mistar</code> (9,0 vs. 26,0), mientras <code>activity</code> logra el menor tiempo total (0,0179 s) por el coste de <code>_choose()</code> en Python puro.</span>
-            <span data-lang="en"> — Experimental DPLL prototype without CDCL (<code>docs/mi v4.py</code> and report <code>docs/mi v4.pdf</code>, CC BY-NC 4.0 license) tested across 10 permutations (<code>shuffle_cnf</code>) on 40–60 variable modular instances: with <code>cv_threshold = 0.27</code> over unique neighbors, <code>adaptive</code> cuts Tarjan calls by 65.4% vs. <code>mistar</code> (9.0 vs. 26.0), while <code>activity</code> keeps the lowest total time (0.0179 s) due to <code>_choose()</code> overhead in pure Python.</span>
+            <span data-lang="es"> — Prototipo DPLL experimental sin CDCL (script <code>docs/mi v4.py</code> e informe <code>docs/mi v4.pdf</code>, licencia CC BY-NC 4.0) evaluado en 10 permutaciones (<code>shuffle_cnf</code>) sobre instancias modulares de 40–60 variables: con <code>cv_threshold = 0.27</code> sobre vecinos únicos, <code>adaptive</code> reduce un 65,4 % las llamadas a Tarjan frente a <code>mistar</code> (9,0 vs. 26,0), mientras <code>activity</code> logra el menor tiempo total (0,0179 s) por el coste de <code>_choose()</code> en Python puro.</span>
+            <span data-lang="en"> — Experimental DPLL prototype without CDCL (script <code>docs/mi v4.py</code> and report <code>docs/mi v4.pdf</code>, CC BY-NC 4.0 license) tested across 10 permutations (<code>shuffle_cnf</code>) on 40–60 variable modular instances: with <code>cv_threshold = 0.27</code> over unique neighbors, <code>adaptive</code> cuts Tarjan calls by 65.4% vs. <code>mistar</code> (9.0 vs. 26.0), while <code>activity</code> achieves the lowest total time (0.0179 s) due to <code>_choose()</code> overhead in pure Python.</span>
           </li>
         </ul>
       </section>
@@ -617,8 +616,7 @@
           </li>
         </ul>
       </section>
-
-      <section id="principio">
+ <section id="principio">
         <h2 data-lang="es">Principio Operativo</h2>
         <h2 data-lang="en">Operational Principle</h2>
         <blockquote data-lang="es">
@@ -656,7 +654,7 @@
   year = {2026},
   url = {https://ignaciolopezvillanueva.github.io/},
   note = {Edición canónica bilingüe: Persistencia, Cyber-synekia,
-          Ontesis G, Ignición (3 estratos), Sistema Cian y TGEO / Fase A v2}
+          Ontesis G, Ignición (3 estratos), Sistema Cian (incl. MI*-SAT v0.4) y TGEO / Fase A v2}
 }</pre>
         <button class="copy-btn" onclick="copyBibtex(this)" data-lang="es">Copiar BibTeX</button>
         <button class="copy-btn" onclick="copyBibtex(this)" data-lang="en">Copy BibTeX</button>
@@ -737,5 +735,6 @@
     }
   </script>
 </body>
-</html>
+</html>     
+      
       
