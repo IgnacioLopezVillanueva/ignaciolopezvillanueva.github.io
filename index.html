@@ -100,7 +100,8 @@
     [data-lang="en"] { display: none; }
     body.en [data-lang="es"] { display: none; }
     body.en [data-lang="en"] { display: block; }
-    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"], body.en code[data-lang="en"] { display: inline; }
+    body.en button[data-lang="en"] { display: inline-block; }
   </style>
 </head>
 <body>
@@ -127,6 +128,7 @@
       </div>
 
       <nav>
+        <a href="#por-donde-empezar" data-lang="es">Inicio rápido</a><a href="#por-donde-empezar" data-lang="en">Quick Start</a>
         <a href="#arranque" data-lang="es">0. Observador</a><a href="#arranque" data-lang="en">0. Observer</a>
         <a href="#ontologia" data-lang="es">1. Ontología</a><a href="#ontologia" data-lang="en">1. Ontology</a>
         <a href="#filosofia-ciencia" data-lang="es">2. Ciencia y Falsabilidad</a><a href="#filosofia-ciencia" data-lang="en">2. Science &amp; Falsifiability</a>
@@ -167,6 +169,31 @@
             <span class="chain-label">Operational Chain (horizontal progression with recursive return)</span>
             Operium &nbsp;──▶&nbsp; &#8631; 1st ECA (1st distinction) &nbsp;──▶&nbsp; &#8631; ECAs &nbsp;──▶&nbsp; &#8631; Observer
           </div>
+        </div>
+      </section>
+
+      <section id="por-donde-empezar">
+        <h2 data-lang="es">Por dónde empezar (Guía rápida por perfil)</h2>
+        <h2 data-lang="en">Where to Start (Quick Guide by Profile)</h2>
+
+        <div data-lang="es">
+          <p>Dado que este corpus abarca desde fundamentos ontológicos hasta código ejecutable en Python, elige tu punto de entrada según lo que busques:</p>
+          <ul>
+            <li><strong>Si vienes desde la Filosofía o la Epistemología:</strong> Empieza por la <a href="#arranque"><strong>Sección 0 (El observador encapsulado)</strong></a> y la <a href="#ontologia"><strong>Sección 1 (Ontología)</strong></a> para entender el marco conceptual. Después, salta a la <a href="#lectura"><strong>Guía de Lectura y Contraste</strong></a> para ver cómo dialoga con Popper, Gödel y la cibernética de segundo orden.</li>
+            <li><strong>Si vienes desde la Física, Sistemas Complejos o Ciencia de Datos:</strong> Ve directo a la <a href="#ingenieria"><strong>Sección 3 (Del concepto al laboratorio)</strong></a> y revisa el bloque de <a href="#eca"><strong>Medición Operativa (TGEO / Fase A)</strong></a>, donde se traduce el criterio ECA a indicadores medibles y simulaciones Monte Carlo en Python.</li>
+            <li><strong>Si buscas Ingeniería de Software o Inteligencia Artificial aplicada:</strong> No necesitas leer la teoría previa para probar las herramientas. Ve directamente a <a href="https://ignaciolopezvillanueva.github.io/eca-guard/" target="_blank" rel="noopener noreferrer"><code>eca-guard</code></a> (controlador preventivo y freno de seguridad para agentes LLM) o a <a href="#cian"><code>MI*-SAT</code></a> (prototipo experimental sobre estructura y complejidad computacional).</li>
+            <li><strong>Si solo quieres una vista panorámica en 2 minutos:</strong> Lee la <a href="#lectura"><strong>Nota de honestidad intelectual</strong></a> y los <a href="#filosofia-ciencia"><strong>Criterios de falsabilidad (Sección 2)</strong></a> para comprobar qué afirma exactamente este proyecto y qué escenarios lo refutarían.</li>
+          </ul>
+        </div>
+
+        <div data-lang="en">
+          <p>Since this corpus spans from ontological foundations to executable Python code, choose your entry point based on your background:</p>
+          <ul>
+            <li><strong>If you come from Philosophy or Epistemology:</strong> Start with <a href="#arranque"><strong>Section 0 (The Encapsulated Observer)</strong></a> and <a href="#ontologia"><strong>Section 1 (Ontology)</strong></a> to grasp the conceptual framework. Then jump to the <a href="#lectura"><strong>Reading Guide &amp; Contrast</strong></a> to see how it engages with Popper, Gödel, and second-order cybernetics.</li>
+            <li><strong>If you come from Physics, Complex Systems, or Data Science:</strong> Go straight to <a href="#ingenieria"><strong>Section 3 (From Concept to Lab)</strong></a> and check the <a href="#eca"><strong>Operational Measurement (TGEO / Phase A)</strong></a> section, where the ECA criterion is translated into measurable indicators and Python Monte Carlo simulations.</li>
+            <li><strong>If you are looking for Software Engineering or Applied AI:</strong> You do not need to read the underlying theory to test the tools. Go directly to <a href="https://ignaciolopezvillanueva.github.io/eca-guard/" target="_blank" rel="noopener noreferrer"><code>eca-guard</code></a> (preventive controller and safety brake for LLM agents) or <a href="#cian"><code>MI*-SAT</code></a> (experimental prototype on structure and computational complexity).</li>
+            <li><strong>If you just want a 2-minute overview:</strong> Read the <a href="#lectura"><strong>Note on Intellectual Honesty</strong></a> and the <a href="#filosofia-ciencia"><strong>Falsifiability Criteria (Section 2)</strong></a> to see what this project claims and what scenarios would refute it.</li>
+          </ul>
         </div>
       </section>
 
@@ -372,13 +399,13 @@
 
             <h3>Anclaje de notas (1–7) en el Corpus</h3>
             <ul class="reading-guide-list">
-              <li><strong>1. Realidad operativa:</strong> Dominio acotado de persistencia y operación — <a href="https://doi.org/10.5281/zenodo.23458503" target="_blank">Persistencia</a> y tratado consolidado <em>Ignición</em>.</li>
+              <li><strong>1. Realidad operativa:</strong> Dominio acotado de persistencia y operación — <a href="https://doi.org/10.5281/zenodo.23458503" target="_blank" rel="noopener noreferrer">Persistencia</a> y tratado consolidado <em>Ignición</em>.</li>
               <li><strong>2. Sistema relacionado:</strong> Principio G (<code>&forall;a &isin; b &rArr; exec(c &rarr; d)</code>), sintaxis relacional mínima tras la primera distinción.</li>
-              <li><strong>3. Observador emergente y complejo:</strong> Observador acotado y capas de escala — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank">TGEO Empirical</a> y <a href="https://doi.org/10.5281/zenodo.24635779" target="_blank">Nested Scale-Layer</a>.</li>
-              <li><strong>4. Operium:</strong> Espacio generativo no clausurado previo a restricciones activas — <a href="https://doi.org/10.5281/zenodo.24302409" target="_blank">El Operium y la Cascada de Extracción</a>.</li>
-              <li><strong>5. Diferenciación y acotación:</strong> Regiones viables y ajuste de márgenes — <a href="https://doi.org/10.5281/zenodo.23911868" target="_blank">Motor Ignición v5</a> y <a href="https://doi.org/10.5281/zenodo.24730090" target="_blank">Contraste de acotación y reajuste</a>.</li>
-              <li><strong>6. Criterio ECA:</strong> Estructura, Coherencia y Acción y su operativa de evaluación — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank">Operador ECA / TGEO</a>.</li>
-              <li><strong>7. Temporalidad acotada y azar:</strong> Margen de viabilidad, acoplamiento y límites de control — <a href="https://doi.org/10.5281/zenodo.23852880" target="_blank">Ignición v5–v7</a>, <a href="https://doi.org/10.5281/zenodo.23852995" target="_blank">Separabilidad Aditiva</a> y <a href="https://doi.org/10.5281/zenodo.23853133" target="_blank">Cyber-Synekia</a>.</li>
+              <li><strong>3. Observador emergente y complejo:</strong> Observador acotado y capas de escala — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank" rel="noopener noreferrer">TGEO Empirical</a> y <a href="https://doi.org/10.5281/zenodo.24635779" target="_blank" rel="noopener noreferrer">Nested Scale-Layer</a>.</li>
+              <li><strong>4. Operium:</strong> Espacio generativo no clausurado previo a restricciones activas — <a href="https://doi.org/10.5281/zenodo.24302409" target="_blank" rel="noopener noreferrer">El Operium y la Cascada de Extracción</a>.</li>
+              <li><strong>5. Diferenciación y acotación:</strong> Regiones viables y ajuste de márgenes — <a href="https://doi.org/10.5281/zenodo.23911868" target="_blank" rel="noopener noreferrer">Motor Ignición v5</a> y <a href="https://doi.org/10.5281/zenodo.24730090" target="_blank" rel="noopener noreferrer">Contraste de acotación y reajuste</a>.</li>
+              <li><strong>6. Criterio ECA:</strong> Estructura, Coherencia y Acción y su operativa de evaluación — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank" rel="noopener noreferrer">Operador ECA / TGEO</a>.</li>
+              <li><strong>7. Temporalidad acotada y azar:</strong> Margen de viabilidad, acoplamiento y límites de control — <a href="https://doi.org/10.5281/zenodo.23852880" target="_blank" rel="noopener noreferrer">Ignición v5–v7</a>, <a href="https://doi.org/10.5281/zenodo.23852995" target="_blank" rel="noopener noreferrer">Separabilidad Aditiva</a> y <a href="https://doi.org/10.5281/zenodo.23853133" target="_blank" rel="noopener noreferrer">Cyber-Synekia</a>.</li>
             </ul>
           </details>
 
@@ -409,10 +436,10 @@
 
             <h3>4. Estratificación y Ecosistema</h3>
             <ul>
-              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Estrato 1 (Génesis y Extracción):</strong> Marco teórico base (Ignición)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Estrato 1 (Arquitectura):</strong> El Operium y la Cascada de Extracción</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Estrato 2 (Invariantes):</strong> Iteraciones de código v5, v6 y v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Estrato 3 (Dinámica Disipativa):</strong> Motor Ignición v5 sin subsidio externo</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank" rel="noopener noreferrer"><strong>Estrato 1 (Génesis y Extracción):</strong> Marco teórico base (Ignición)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank" rel="noopener noreferrer"><strong>Estrato 1 (Arquitectura):</strong> El Operium y la Cascada de Extracción</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank" rel="noopener noreferrer"><strong>Estrato 2 (Invariantes):</strong> Iteraciones de código v5, v6 y v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank" rel="noopener noreferrer"><strong>Estrato 3 (Dinámica Disipativa):</strong> Motor Ignición v5 sin subsidio externo</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
             </ul>
           </details>
           <p style="margin-top: 12px;">Consulte también el <a href="./GLOSSARY.md"><strong>Glosario Canónico ES/EN (GLOSSARY.md)</strong></a>.</p>
@@ -477,13 +504,13 @@
 
             <h3>Reference Notes (1–7) in the Corpus</h3>
             <ul class="reading-guide-list">
-              <li><strong>1. Operational reality:</strong> Bounded domain of persistence and operation — <a href="https://doi.org/10.5281/zenodo.23458503" target="_blank">Persistence</a> and consolidated treatise <em>Ignition</em>.</li>
+              <li><strong>1. Operational reality:</strong> Bounded domain of persistence and operation — <a href="https://doi.org/10.5281/zenodo.23458503" target="_blank" rel="noopener noreferrer">Persistence</a> and consolidated treatise <em>Ignition</em>.</li>
               <li><strong>2. Relational system:</strong> Principle G (<code>&forall;a &isin; b &rArr; exec(c &rarr; d)</code>), minimal relational syntax following the first distinction.</li>
-              <li><strong>3. Emergent and complex observer:</strong> Bounded observer and scale layers — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank">TGEO Empirical</a> and <a href="https://doi.org/10.5281/zenodo.24635779" target="_blank">Nested Scale-Layer</a>.</li>
-              <li><strong>4. Operium:</strong> Non-closed generative space prior to active constraints — <a href="https://doi.org/10.5281/zenodo.24302409" target="_blank">The Operium and Extraction Cascade</a>.</li>
-              <li><strong>5. Differentiation and bounding:</strong> Viable regions and margin adjustment — <a href="https://doi.org/10.5281/zenodo.23911868" target="_blank">Ignition Engine v5</a> and <a href="https://doi.org/10.5281/zenodo.24730090" target="_blank">Bounding vs. Readjustment Contrast</a>.</li>
-              <li><strong>6. ECA criterion:</strong> Structure, Coherence, and Action and their evaluation toolkit — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank">ECA Operator / TGEO</a>.</li>
-              <li><strong>7. Bounded temporality and chance:</strong> Viability margin, coupling, and control limits — <a href="https://doi.org/10.5281/zenodo.23852880" target="_blank">Ignition v5–v7</a>, <a href="https://doi.org/10.5281/zenodo.23852995" target="_blank">Additive Separability</a>, and <a href="https://doi.org/10.5281/zenodo.23853133" target="_blank">Cyber-Synekia</a>.</li>
+              <li><strong>3. Emergent and complex observer:</strong> Bounded observer and scale layers — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank" rel="noopener noreferrer">TGEO Empirical</a> and <a href="https://doi.org/10.5281/zenodo.24635779" target="_blank" rel="noopener noreferrer">Nested Scale-Layer</a>.</li>
+              <li><strong>4. Operium:</strong> Non-closed generative space prior to active constraints — <a href="https://doi.org/10.5281/zenodo.24302409" target="_blank" rel="noopener noreferrer">The Operium and Extraction Cascade</a>.</li>
+              <li><strong>5. Differentiation and bounding:</strong> Viable regions and margin adjustment — <a href="https://doi.org/10.5281/zenodo.23911868" target="_blank" rel="noopener noreferrer">Ignition Engine v5</a> and <a href="https://doi.org/10.5281/zenodo.24730090" target="_blank" rel="noopener noreferrer">Bounding vs. Readjustment Contrast</a>.</li>
+              <li><strong>6. ECA criterion:</strong> Structure, Coherence, and Action and their evaluation toolkit — <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank" rel="noopener noreferrer">ECA Operator / TGEO</a>.</li>
+              <li><strong>7. Bounded temporality and chance:</strong> Viability margin, coupling, and control limits — <a href="https://doi.org/10.5281/zenodo.23852880" target="_blank" rel="noopener noreferrer">Ignition v5–v7</a>, <a href="https://doi.org/10.5281/zenodo.23852995" target="_blank" rel="noopener noreferrer">Additive Separability</a>, and <a href="https://doi.org/10.5281/zenodo.23853133" target="_blank" rel="noopener noreferrer">Cyber-Synekia</a>.</li>
             </ul>
           </details>
 
@@ -513,23 +540,24 @@
 
             <h3>4. Stratification &amp; Ecosystem</h3>
             <ul>
-              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Layer 1 (Genesis &amp; Extraction):</strong> Foundational theoretical framework (Ignition)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Layer 1 (Architecture):</strong> The Operium and Extraction Cascade</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Layer 2 (Invariants):</strong> Code iterations v5, v6 &amp; v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
-              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Layer 3 (Dissipative Dynamics):</strong> Ignition Engine v5 without external subsidy</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.21670117" target="_blank" rel="noopener noreferrer"><strong>Layer 1 (Genesis &amp; Extraction):</strong> Foundational theoretical framework (Ignition)</a> <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.24302409" target="_blank" rel="noopener noreferrer"><strong>Layer 1 (Architecture):</strong> The Operium and Extraction Cascade</a> <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23852880" target="_blank" rel="noopener noreferrer"><strong>Layer 2 (Invariants):</strong> Code iterations v5, v6 &amp; v7</a> <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span></li>
+              <li><a href="https://doi.org/10.5281/zenodo.23911868" target="_blank" rel="noopener noreferrer"><strong>Layer 3 (Dissipative Dynamics):</strong> Ignition Engine v5 without external subsidy</a> <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span></li>
             </ul>
           </details>
 
           <p style="margin-top: 12px;">Consult also the <a href="./GLOSSARY.md"><strong>Canonical ES/EN Glossary (GLOSSARY.md)</strong></a>.</p>
         </div>
       </section>
-<section id="cimientos">
+
+      <section id="cimientos">
         <h2 data-lang="es">Cimientos Formales y Persistencia</h2>
         <h2 data-lang="en">Formal Foundations &amp; Persistence</h2>
         <ul>
-          <li><a href="https://doi.org/10.5281/zenodo.23458503" target="_blank"><strong>Persistencia.</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23458503</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.23853133" target="_blank"><strong>Cyber-synekia: Tratado de Persistencia Relacional</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23853133</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.23852995" target="_blank"><strong>Separabilidad aditiva</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852995</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.23458503" target="_blank" rel="noopener noreferrer"><strong>Persistencia.</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23458503</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.23853133" target="_blank" rel="noopener noreferrer"><strong>Cyber-synekia: Tratado de Persistencia Relacional</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23853133</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.23852995" target="_blank" rel="noopener noreferrer"><strong>Separabilidad aditiva</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.23852995</span></li>
         </ul>
       </section>
 
@@ -537,10 +565,10 @@
         <h2 data-lang="es">Núcleo Ontésico y Clausura Ético-Geométrica</h2>
         <h2 data-lang="en">Ontesic Core &amp; Ethical-Geometric Closure</h2>
         <ul>
-          <li><a href="https://doi.org/10.5281/zenodo.20527435" target="_blank"><strong>IGNATIUM LEX EXISTENTIAE</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20527435</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.20670809" target="_blank"><strong>ONTESIA: Teoría General de la Existencia Capaz</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20670809</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.20916867" target="_blank"><strong>Invariancia Estructural y Lectura Generativa del Límite de Gödel</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20916867</span></li>
-          <li><a href="https://doi.org/10.5281/zenodo.21001680" target="_blank"><strong>Ontesis g</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21001680</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.20527435" target="_blank" rel="noopener noreferrer"><strong>IGNATIUM LEX EXISTENTIAE</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20527435</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.20670809" target="_blank" rel="noopener noreferrer"><strong>ONTESIA: Teoría General de la Existencia Capaz</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20670809</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.20916867" target="_blank" rel="noopener noreferrer"><strong>Invariancia Estructural y Lectura Generativa del Límite de Gödel</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.20916867</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.21001680" target="_blank" rel="noopener noreferrer"><strong>Ontesis g</strong></a> <span class="doi-tag">DOI: 10.5281/zenodo.21001680</span></li>
         </ul>
       </section>
 
@@ -549,19 +577,19 @@
         <h2 data-lang="en">Ignition Architecture (Three Layers) &amp; Operium</h2>
         <ul>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.21670117" target="_blank"><strong>Estrato 1 · IGNICIÓN — Teoría consolidada (Libros I–IV)</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.21670117" target="_blank" rel="noopener noreferrer"><strong>Estrato 1 · IGNICIÓN — Teoría consolidada (Libros I–IV)</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.21670117</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.24302409" target="_blank"><strong>Estrato 1 · El Operium y la Cascada de Extracción (Motor V5)</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.24302409" target="_blank" rel="noopener noreferrer"><strong>Estrato 1 · El Operium y la Cascada de Extracción (Motor V5)</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.24302409</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.23852880" target="_blank"><strong>Estrato 2 · Ignición. Iteración de código v5, v6 y v7 (Unificado)</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.23852880" target="_blank" rel="noopener noreferrer"><strong>Estrato 2 · Ignición. Iteración de código v5, v6 y v7 (Unificado)</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.23852880</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.23911868" target="_blank"><strong>Estrato 3 · Motor Ignición v5: Especificación Formal</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.23911868" target="_blank" rel="noopener noreferrer"><strong>Estrato 3 · Motor Ignición v5: Especificación Formal</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.23911868</span>
           </li>
         </ul>
@@ -572,15 +600,15 @@
         <h2 data-lang="en">Cyan System, LPAC Logic &amp; Computational Complexity (MI*)</h2>
         <ul>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.18128653" target="_blank"><strong>Teoría Unificada de Coherencia Estructural — El Sistema Cian</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.18128653" target="_blank" rel="noopener noreferrer"><strong>Teoría Unificada de Coherencia Estructural — El Sistema Cian</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.18128653</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.18076505" target="_blank"><strong>El Problema P vs NP como Condición de Diseño</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.18076505" target="_blank" rel="noopener noreferrer"><strong>El Problema P vs NP como Condición de Diseño</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.18076505</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.23881112" target="_blank"><strong>MI*-SAT v0.3: Educational SAT Solver with Incremental Structures</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.23881112" target="_blank" rel="noopener noreferrer"><strong>MI*-SAT v0.3: Educational SAT Solver with Incremental Structures</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.23881112</span>
           </li>
           <li>
@@ -597,26 +625,27 @@
         <h2 data-lang="en">Operational Measurement, ECA Operator &amp; Cut Verification (TGEO)</h2>
         <ul>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank"><strong>Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.24584195" target="_blank" rel="noopener noreferrer"><strong>Medición de Estructura, Coherencia y Acción en el marco TGEO y sistemas complejos</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.24584195</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.24635779" target="_blank"><strong>Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.24635779" target="_blank" rel="noopener noreferrer"><strong>Marco metodológico aplicado: Operador O_t(E_t, C_t, A_t), capas anidadas y estimaciones acotadas plausibles (v4)</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.24635779</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.24730090" target="_blank"><strong>Verificador de corte artificial (contraste_acotacion_reajuste-v4)</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.24730090" target="_blank" rel="noopener noreferrer"><strong>Verificador de corte artificial (contraste_acotacion_reajuste-v4)</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.24730090</span>
           </li>
           <li>
-            <a href="https://doi.org/10.5281/zenodo.24861393" target="_blank"><strong>Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (v2)</strong></a>
+            <a href="https://doi.org/10.5281/zenodo.24861393" target="_blank" rel="noopener noreferrer"><strong>Corpus IGLV — Fase A: Predicción de degradación, horizonte de colapso (t*) y autorregulación acotada (v2)</strong></a>
             <span class="doi-tag">DOI: 10.5281/zenodo.24861393</span>
             <span data-lang="es"> — Simulación Monte Carlo (N=500, T=300, seed=42) del acoplamiento TGEO + Motor Ignición v5 (_metacierre, t*, Omega_irr, R_ingreso=4.2 y barrido de reg_cost de 0.00 a 6.00) frente a vigilancia reactiva, regla fija y alarma simple; la versión v2 (<code>benchmark_tgeo_ignicion_v5_v2.py</code>) incorpora lectura didáctica centrada en la utilidad, exportación a CSV y licencia CC BY-NC 4.0 (DOI v1: 10.5281/zenodo.24858950).</span>
             <span data-lang="en"> — Monte Carlo simulation (N=500, T=300, seed=42) of TGEO + Ignition Engine v5 coupling (_metacierre, t*, Omega_irr, R_ingreso=4.2, and reg_cost sweep from 0.00 to 6.00) against reactive monitoring, fixed rule, and simple coherence alarm; v2 (<code>benchmark_tgeo_ignicion_v5_v2.py</code>) adds utility-focused didactic takeaways, CSV export, and CC BY-NC 4.0 license (v1 DOI: 10.5281/zenodo.24858950).</span>
           </li>
         </ul>
       </section>
- <section id="principio">
+
+      <section id="principio">
         <h2 data-lang="es">Principio Operativo</h2>
         <h2 data-lang="en">Operational Principle</h2>
         <blockquote data-lang="es">
@@ -638,15 +667,15 @@
         <h2 data-lang="en">Citation &amp; Full Archive</h2>
         <p data-lang="es">
           Archivo histórico completo:
-          <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank">Zenodo (General)</a> ·
-          <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank">Zenodo (Sistema Cian)</a> ·
-          <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank">PhilArchive</a>
+          <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank" rel="noopener noreferrer">Zenodo (General)</a> ·
+          <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank" rel="noopener noreferrer">Zenodo (Sistema Cian)</a> ·
+          <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank" rel="noopener noreferrer">PhilArchive</a>
         </p>
         <p data-lang="en">
           Full historical archive:
-          <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank">Zenodo (General)</a> ·
-          <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank">Zenodo (Cyan System)</a> ·
-          <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank">PhilArchive</a>
+          <a href="https://zenodo.org/communities/ignacio-lopez-villanueva" target="_blank" rel="noopener noreferrer">Zenodo (General)</a> ·
+          <a href="https://zenodo.org/communities/corpus-ignaciano" target="_blank" rel="noopener noreferrer">Zenodo (Cyan System)</a> ·
+          <a href="https://philarchive.org/s/Ignacio%20L%C3%B3pez%20Villanueva" target="_blank" rel="noopener noreferrer">PhilArchive</a>
         </p>
         <pre id="bibtex-code">@misc{IGLV2026,
   author = {Ignacio López Villanueva},
@@ -713,7 +742,7 @@
     </main>
 
     <footer>
-      <p><strong>Ignacio López Villanueva</strong> · ORCID: <a href="https://orcid.org/0009-0008-4817-5228" target="_blank">0009-0008-4817-5228</a> · A Coruña, España.</p>
+      <p><strong>Ignacio López Villanueva</strong> · ORCID: <a href="https://orcid.org/0009-0008-4817-5228" target="_blank" rel="noopener noreferrer">0009-0008-4817-5228</a> · A Coruña, España.</p>
     </footer>
   </div>
 
@@ -726,7 +755,7 @@
     function copyBibtex(btn) {
       const code = document.getElementById('bibtex-code').textContent;
       navigator.clipboard.writeText(code).then(() => {
-        const isEn = btn.getAttribute('data-lang') === 'en';
+        const isEn = document.body.classList.contains('en');
         btn.textContent = isEn ? 'Copied!' : '¡Copiado!';
         setTimeout(() => {
           btn.textContent = isEn ? 'Copy BibTeX' : 'Copiar BibTeX';
@@ -735,6 +764,4 @@
     }
   </script>
 </body>
-</html>     
-      
-      
+</html>
