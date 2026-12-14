@@ -54,15 +54,14 @@
 **🇪🇸 Dado que este repositorio reúne desde fundamentos ontológicos hasta código ejecutable en Python, elige tu entrada según lo que busques:**
 - **Filosofía o Epistemología:** Empieza por la **Sección 1 (Fundamento Ontológico)** y revisa el [**Puente Conceptual y Guía de Lectura**](https://ignaciolopezvillanueva.github.io/#lectura) en el portal web para ver el diálogo con Popper, Gödel y la cibernética de segundo orden.
 - **Física, Sistemas Complejos o Ciencia de Datos:** Ve directo al **Apartado E (Medición Operativa, `ECA` y `TGEO`)** de la Sección 2 y al script `benchmark_tgeo_ignicion_v5_v2.py` (simulación Monte Carlo en Python y análisis de horizonte `t*` y coste de regulación).
-- **Ingeniería de Software o IA aplicada:** No hace falta leer la teoría previa para probar las herramientas. Revisa [`eca-guard`](https://ignaciolopezvillanueva.github.io/eca-guard/) (controlador preventivo y freno de seguridad para agentes LLM) o los prototipos `MI*-SAT` en el **Apartado D** (`v0.3` y `v0.4`).
+- **Ingeniería de Software o IA aplicada:** No hace falta leer la teoría previa para probar las herramientas. Revisa [`eca-guard`](https://ignaciolopezvillanueva.github.io/eca-guard/) 1.2.0 (controlador preventivo y freno de seguridad para agentes LLM, con dinámica de deriva acumulada, Protocolo ECA / Ignición v1–v7, DOI [10.5281/zenodo.25181499](https://zenodo.org/records/25181499)) o los prototipos `MI*-SAT` en el **Apartado D** (`v0.3` y `v0.4`).
 - **Vista panorámica rápida:** Lee la **Sección 3 (Criterios de falsabilidad y contraejemplos)** y la subsección de **Utilidad práctica y límites honestos — Fase A (`v2`)** para ver qué afirma el marco y qué escenarios lo refutarían o acotarían.
 
 **🇬🇧 Since this repository brings together everything from ontological foundations to executable Python code, choose your entry point based on your background:**
 - **Philosophy or Epistemology:** Start with **Section 1 (Ontological Foundation)** and check the [**Conceptual Bridge & Reading Guide**](https://ignaciolopezvillanueva.github.io/#lectura) on the web portal to see how it engages with Popper, Gödel, and second-order cybernetics.
 - **Physics, Complex Systems, or Data Science:** Go straight to **Part E (Operational Measurement, `ECA` & `TGEO`)** in Section 2 and the `benchmark_tgeo_ignicion_v5_v2.py` script (Python Monte Carlo simulation, collapse horizon `t*`, and regulation cost sweep).
-- **Software Engineering or Applied AI:** You do not need to read the theory beforehand to inspect the tools. Check [`eca-guard`](https://ignaciolopezvillanueva.github.io/eca-guard/) (preventive controller and safety brake for LLM agents) or the `MI*-SAT` prototypes in **Part D** (`v0.3` and `v0.4`).
+- **Software Engineering or Applied AI:** You do not need to read the theory beforehand to inspect the tools. Check [`eca-guard`](https://ignaciolopezvillanueva.github.io/eca-guard/) 1.2.0 (preventive controller and safety brake for LLM agents, with accumulated-drift dynamics, ECA Protocol / Ignición v1–v7, DOI [10.5281/zenodo.25181499](https://zenodo.org/records/25181499)) or the `MI*-SAT` prototypes in **Part D** (`v0.3` and `v0.4`).
 - **Quick 2-minute overview:** Read **Section 3 (Falsifiability Criteria & Counterexamples)** and **Practical Utility & Honest Limits — Phase A (`v2`)** to see what the framework claims and what scenarios would refute or bound it.
-
 
 ## 2. Índice Maestro de Piezas Verificadas (DOIs Zenodo) / Master Index of Verified Works
 
